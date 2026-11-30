@@ -1,5 +1,5 @@
 {
-  "last_updated": "November 30, 2026 - 09:00 PM",
+  "last_updated": "November 30, 2026 - 11:00 PM",
   "year": 2026,
   "races": [
     {
@@ -323,6 +323,18 @@
       "details": "Parx Racing, Race 7, MSW Parx Racing , Monday, November 30, 2026, Race 7 MSW 1 mile $50,000 Fillies 2 yo Dirt SY Sassy Miss Speaker's Corner - Thats Our Princess Always Ours Good Magic - Exotic Bloom Maple Ridge Liam's Map - Newport Breeze View Details"
     },
     {
+      "title": "Zia Park, Race 8, ALW",
+      "details": "Zia Park, Race 8, ALW Zia Park , Monday, November 30, 2026, Race 8 ALW 6 furlongs $62,000 Fillies and Mares 3 yo's up Dirt FT Divine Light Lady Holy Lute - Exotic Beauty Street Mark Marking - Sophronia Unbridled Beauty Right Rigger - Stardust Lady View Details"
+    },
+    {
+      "title": "Zia Park, Race 7, AOC",
+      "details": "Zia Park, Race 7, AOC Zia Park , Monday, November 30, 2026, Race 7 AOC 4 1/2 furlongs $60,000 3 yo's up Dirt FT Bye Bye Liam Bolt d'Oro - Grammajo Pals Wild Liberty Liberty Lover - Wild Cover Tizlightning Stanford - Tizadream View Details"
+    },
+    {
+      "title": "Zia Park, Race 6, ALW",
+      "details": "Zia Park, Race 6, ALW Zia Park , Monday, November 30, 2026, Race 6 ALW 5 1/2 furlongs $50,000 3 yo's up Dirt FT Tom Cat Tuesday Bolt d'Oro - Lake Como Discreet Mob Dads Caps - Noise of the Crowd Leave Them Behind Attila's Storm - Ivy Gimlet View Details"
+    },
+    {
       "title": "Zia Park, Race 4, ALW",
       "details": "Zia Park, Race 4, ALW Zia Park , Monday, November 30, 2026, Race 4 ALW 1 mile $52,500 3 yo's up Dirt FT Circuit Breaker Essential Quality - Coniah Gangster Street Sense - Coming Attraction Smoothwhskygoindwn Dads Caps - Carocuore (ARG) View Details"
     },
@@ -361,18 +373,6 @@
     {
       "title": "Belmont Park, Race 3, AOC",
       "details": "Belmont Park, Race 3, AOC Belmont Park , Sunday, November 29, 2026, Race 3 AOC 1 3/16 miles $108,000 3 yo's up All Weather Track FT Risk Tolerance (IRE) Kingman (GB) - Loving Things (GB) Paros Cairo Prince - Kalabaka Jack and Jim Slumber (GB) - Monette (FR) View Details Watch Replay"
-    },
-    {
-      "title": "Belmont Park, Race 2, AOC",
-      "details": "Belmont Park, Race 2, AOC Belmont Park , Sunday, November 29, 2026, Race 2 AOC 1 mile $110,000 3 yo's up Dirt FT Senior Officer Into Mischief - Southern Ring Yo Daddy Yoshida (JPN) - Elle Stormin' Reasoned Analysis Upstart - We Love Lucy View Details Watch Replay"
-    },
-    {
-      "title": "Belmont Park, Race 1, AOC",
-      "details": "Belmont Park, Race 1, AOC Belmont Park , Sunday, November 29, 2026, Race 1 AOC 7 1/2 furlongs $108,000 Fillies and Mares 3 yo's up Dirt FT Cassiar City of Light - Nellie Cashman Minute by Minute Not This Time - Desert Duchess Will Not Be Swayed War of Will - Not Swayed View Details Watch Replay"
-    },
-    {
-      "title": "Churchill Downs, Race 12, MSW",
-      "details": "Churchill Downs, Race 12, MSW Churchill Downs , Sunday, November 29, 2026, Race 12 MSW 1 1/16 miles $120,000 Fillies 2 yo Turf GD Rumana Tapit - Mexican Gold Novo Mesto Practical Joke - Durga Devi (IRE) Daddy's Nugget Medaglia d'Oro - Daddy Is a Legend View Details"
     }
   ]
 }
