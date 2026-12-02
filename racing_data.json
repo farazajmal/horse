@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 02, 2026 - 05:00 PM",
+  "last_updated": "December 02, 2026 - 07:00 PM",
   "year": 2026,
   "races": [
     {
@@ -94,6 +94,30 @@
       "dist": "1 1/4 miles (All Weather Track)",
       "purse": "$125,000",
       "date": "12/5",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Prince Lucky S.",
+      "raw_name": "Prince Lucky S.",
+      "track": "Parx Racing",
+      "grade": "Stakes",
+      "dist": "7 furlongs (Dirt)",
+      "purse": "$75,000",
+      "date": "12/8",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Imply S.",
+      "raw_name": "Imply S.",
+      "track": "Parx Racing",
+      "grade": "Stakes",
+      "dist": "7 furlongs (Dirt)",
+      "purse": "$75,000",
+      "date": "12/8",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -314,6 +338,10 @@
     }
   ],
   "recent_results": [
+    {
+      "title": "Mahoning Valley Racecourse, Race 1, MSW",
+      "details": "Mahoning Valley Racecourse, Race 1, MSW MAHONING VALLEY RACECOURSE , Wednesday, December 02, 2026, Race 1 MSW 6 furlongs $24,300 2 yo Dirt GD Rap Sheet Lookin At Lucky - Rithm and Rap Six Seven Cents Goldencents - Peekachica Rotten Core Core Beliefs - Quintile View Details"
+    },
     {
       "title": "Mountaineer, Race 8, MSW",
       "details": "Mountaineer, Race 8, MSW Mountaineer Race Track And Gaming Resort , Tuesday, December 01, 2026, Race 8 MSW 5 1/2 furlongs $19,000 Fillies 2 yo Dirt MY Empress Cookie Win Win Win - Smooth Cookie Oh Bonita Flameaway - Differentiate It's Yesenia Tap Back - Holograeme View Details Watch Replay"
