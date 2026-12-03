@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 03, 2026 - 05:00 PM",
+  "last_updated": "December 03, 2026 - 07:00 PM",
   "year": 2026,
   "races": [
     {
@@ -471,6 +471,18 @@
   ],
   "recent_results": [
     {
+      "title": "Belmont Park, Race 1, MCL",
+      "details": "Belmont Park, Race 1, MCL Belmont Park , Thursday, December 03, 2026, Race 1 MCL 6 furlongs $45,000 Fillies 2 yo Dirt FT Charisma Command Maximus Mischief - Miss Charisma Sophia's Magic Good Magic - Hard Grace Mc Cruiser McKinzie - Navy Cruiser View Details"
+    },
+    {
+      "title": "Gulfstream Park, Race 3, MSW",
+      "details": "Gulfstream Park, Race 3, MSW Gulfstream Park , Thursday, December 03, 2026, Race 3 MSW 5 furlongs $57,000 Fillies and Mares 3 yo's up Turf GD Elusive Ring Knicks Go - Big Rings Delightful Darling Flameaway - Darling's Darling Pebble Beach Uncle Mo - Steph Being Steph View Details"
+    },
+    {
+      "title": "Gulfstream Park, Race 1, MSW",
+      "details": "Gulfstream Park, Race 1, MSW Gulfstream Park , Thursday, December 03, 2026, Race 1 MSW 5 furlongs $57,000 Fillies 2 yo Turf GD No Mo No Nay Never - Babcock Act the Part Oscar Performance - Knit One Purr Too Aloha Lani Aloha West - Thepartyneverends View Details"
+    },
+    {
       "title": "Charles Town, Race 7, ALW",
       "details": "Charles Town, Race 7, ALW Charles Town Races Slots , Wednesday, December 02, 2026, Race 7 ALW 7 furlongs $34,100 Fillies and Mares 3 yo's up Dirt FT Jeannette the Jet Tale of Ekati - Yodelsong Candy Tricks Candygram - Tricky Windsor Can't Deny This Candygram - Won't Be Denied View Details Watch Replay"
     },
@@ -517,18 +529,6 @@
     {
       "title": "Remington Park, Race 7, ALW",
       "details": "Remington Park, Race 7, ALW Remington Park , Wednesday, December 02, 2026, Race 7 ALW 6 1/2 furlongs $39,000 Fillies and Mares 3 yo's up Dirt FT So Jordan Wilburn - So What Lottery Ticket Maximum Security - Zia Josie Ashes and Diamonds Honor A. P. - Regal Passage View Details Watch Replay"
-    },
-    {
-      "title": "Remington Park, Race 6, ALW",
-      "details": "Remington Park, Race 6, ALW Remington Park , Wednesday, December 02, 2026, Race 6 ALW 6 furlongs $39,000 Fillies and Mares 3 yo's up Dirt FT The Cougars Den Den's Legacy - Cat's Kitten Ship Her West Code West - Ship Her Everyone Nos Wendy Affirmatif - Stormy Gulch View Details Watch Replay"
-    },
-    {
-      "title": "Tampa Bay Downs, Race 6, AOC",
-      "details": "Tampa Bay Downs, Race 6, AOC Tampa Bay Downs , Wednesday, December 02, 2026, Race 6 AOC 1 mile 40 Yards $57,000 3 yo's up Dirt FT Straight Arrow Arrogate - Lulu's Number Aegon Targaryen The Factor - The Goddess Lyssa Zeus's Echo By My Standards - Reveille's Echo View Details Watch Replay"
-    },
-    {
-      "title": "Tampa Bay Downs, Race 5, AOC",
-      "details": "Tampa Bay Downs, Race 5, AOC Tampa Bay Downs , Wednesday, December 02, 2026, Race 5 AOC 6 furlongs $56,000 Fillies and Mares 3 yo's up Dirt FT Lady Valor Maxfield - Breathless Precious Cat Curlin's Honor - Catsoutofthebag Fly Life Tunwoo - Mine for Life View Details Watch Replay"
     }
   ]
 }
