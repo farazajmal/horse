@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 03, 2026 - 09:00 PM",
+  "last_updated": "December 03, 2026 - 11:00 PM",
   "year": 2026,
   "races": [
     {
@@ -483,6 +483,10 @@
   ],
   "recent_results": [
     {
+      "title": "Belmont Park, Race 8, MCL",
+      "details": "Belmont Park, Race 8, MCL Belmont Park , Thursday, December 03, 2026, Race 8 MCL 6 furlongs $56,000 Fillies 2 yo All Weather Track FT Sweet Grace Candy Ride (ARG) - Grace's Treasure Lisa Loves Army Mule - Varsity Blonde Wildest Dreams Drain the Clock - Fear This View Details"
+    },
+    {
       "title": "Belmont Park, Race 6, MSW",
       "details": "Belmont Park, Race 6, MSW Belmont Park , Thursday, December 03, 2026, Race 6 MSW 1 1/16 miles $100,000 3 yo's up All Weather Track FT Majority Interest (GB) Dubawi (IRE) - Time Saver (GB) Wall Street Mogul Practical Joke - Aurora's Ride All Cylinders Gun Runner - Off Limits (IRE) View Details"
     },
@@ -493,6 +497,10 @@
     {
       "title": "Belmont Park, Race 1, MCL",
       "details": "Belmont Park, Race 1, MCL Belmont Park , Thursday, December 03, 2026, Race 1 MCL 6 furlongs $45,000 Fillies 2 yo Dirt FT Charisma Command Maximus Mischief - Miss Charisma Sophia's Magic Good Magic - Hard Grace Mc Cruiser McKinzie - Navy Cruiser View Details"
+    },
+    {
+      "title": "Fair Grounds, Race 8, ALW",
+      "details": "Fair Grounds, Race 8, ALW Fair Grounds , Thursday, December 03, 2026, Race 8 ALW 5 1/2 furlongs $53,000 3 yo's up Turf FM Mega Magic Good Magic - Magical Moon Sassi D Sassicaia - Diane C Lafitte's Legacy El Deal - Shytoe Lafeet View Details"
     },
     {
       "title": "Fair Grounds, Race 2, AOC",
@@ -533,14 +541,6 @@
     {
       "title": "Delta Downs, Race 3, MSW",
       "details": "Delta Downs, Race 3, MSW Delta Downs , Wednesday, December 02, 2026, Race 3 MSW 5 furlongs $43,000 2 yo Dirt FT Parole Pass No Parole - Pass Partout Widdle Man One Liner - Widdle Giant Dewey's Doubloon Brave Dave - Beadsinthetrees View Details Watch Replay"
-    },
-    {
-      "title": "Delta Downs, Race 2, AOC",
-      "details": "Delta Downs, Race 2, AOC Delta Downs , Wednesday, December 02, 2026, Race 2 AOC 7 furlongs $46,000 Fillies and Mares 3 yo's up Dirt FT Serious Rock Rock Your World - Serious Steam Magnolia Avenue Tapiture - Quicaria Precious Money Mr. Money - Battle for Tarawa View Details Watch Replay"
-    },
-    {
-      "title": "Mahoning Valley Racecourse, Race 8, ALW",
-      "details": "Mahoning Valley Racecourse, Race 8, ALW MAHONING VALLEY RACECOURSE , Wednesday, December 02, 2026, Race 8 ALW 6 furlongs $33,700 Fillies and Mares 3 yo's up Dirt GD Rivers Angel Rivers Run Deep - Angelsmadisongrace Loco Coco Callide Valley - Caffeine Rush Gypsy Kat William's Kitten - Daylight Katy View Details"
     }
   ]
 }
