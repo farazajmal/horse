@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 03, 2026 - 07:00 PM",
+  "last_updated": "December 03, 2026 - 09:00 PM",
   "year": 2026,
   "races": [
     {
@@ -229,6 +229,18 @@
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
+    },
+    {
+      "name": "Steady Growth S.",
+      "raw_name": "Steady Growth S.",
+      "track": "Woodbine",
+      "grade": "Stakes",
+      "dist": "1 1/16 miles (All Weather Track)",
+      "purse": "$150,000",
+      "date": "12/6",
+      "country": "Canada",
+      "flag": "🇨🇦",
+      "isUsa": false
     },
     {
       "name": "Prince Lucky S.",
@@ -471,8 +483,20 @@
   ],
   "recent_results": [
     {
+      "title": "Belmont Park, Race 6, MSW",
+      "details": "Belmont Park, Race 6, MSW Belmont Park , Thursday, December 03, 2026, Race 6 MSW 1 1/16 miles $100,000 3 yo's up All Weather Track FT Majority Interest (GB) Dubawi (IRE) - Time Saver (GB) Wall Street Mogul Practical Joke - Aurora's Ride All Cylinders Gun Runner - Off Limits (IRE) View Details"
+    },
+    {
+      "title": "Belmont Park, Race 5, MCL",
+      "details": "Belmont Park, Race 5, MCL Belmont Park , Thursday, December 03, 2026, Race 5 MCL 7 furlongs $43,000 Fillies and Mares 3 yo's up Dirt FT Solaia Independence Hall - Shenton Park Immaculate Moon McKinzie - Moon Virginia That's Amore Central Banker - Pride of Saratoga View Details"
+    },
+    {
       "title": "Belmont Park, Race 1, MCL",
       "details": "Belmont Park, Race 1, MCL Belmont Park , Thursday, December 03, 2026, Race 1 MCL 6 furlongs $45,000 Fillies 2 yo Dirt FT Charisma Command Maximus Mischief - Miss Charisma Sophia's Magic Good Magic - Hard Grace Mc Cruiser McKinzie - Navy Cruiser View Details"
+    },
+    {
+      "title": "Fair Grounds, Race 2, AOC",
+      "details": "Fair Grounds, Race 2, AOC Fair Grounds , Thursday, December 03, 2026, Race 2 AOC 5 1/2 furlongs $53,000 Fillies 2 yo Turf FM Second Opinion Upstart - Love This Kitten Celestial Clock Drain the Clock - Kalani Bayou Baddie Jack Christopher - Mominou View Details"
     },
     {
       "title": "Gulfstream Park, Race 3, MSW",
@@ -481,6 +505,10 @@
     {
       "title": "Gulfstream Park, Race 1, MSW",
       "details": "Gulfstream Park, Race 1, MSW Gulfstream Park , Thursday, December 03, 2026, Race 1 MSW 5 furlongs $57,000 Fillies 2 yo Turf GD No Mo No Nay Never - Babcock Act the Part Oscar Performance - Knit One Purr Too Aloha Lani Aloha West - Thepartyneverends View Details"
+    },
+    {
+      "title": "Mahoning Valley Racecourse, Race 8, ALW",
+      "details": "Mahoning Valley Racecourse, Race 8, ALW MAHONING VALLEY RACECOURSE , Thursday, December 03, 2026, Race 8 ALW 1 mile $25,900 3 yo's up Dirt GD Water Into Wine Always Dreaming - Intercoastal Sotto Mo Uncle Mo - Sotto Voce Small Field Field Commission - Small Vices View Details"
     },
     {
       "title": "Charles Town, Race 7, ALW",
@@ -513,22 +541,6 @@
     {
       "title": "Mahoning Valley Racecourse, Race 8, ALW",
       "details": "Mahoning Valley Racecourse, Race 8, ALW MAHONING VALLEY RACECOURSE , Wednesday, December 02, 2026, Race 8 ALW 6 furlongs $33,700 Fillies and Mares 3 yo's up Dirt GD Rivers Angel Rivers Run Deep - Angelsmadisongrace Loco Coco Callide Valley - Caffeine Rush Gypsy Kat William's Kitten - Daylight Katy View Details"
-    },
-    {
-      "title": "Mahoning Valley Racecourse, Race 7, ALW",
-      "details": "Mahoning Valley Racecourse, Race 7, ALW MAHONING VALLEY RACECOURSE , Wednesday, December 02, 2026, Race 7 ALW 1 mile $25,900 Fillies and Mares 3 yo's up Dirt GD Bourbon Serengeti Distorted Humor - Tanzania Road Hot Cocoa Chance It - Edrei Illuminate Tom's d'Etat - Blazing Bling View Details"
-    },
-    {
-      "title": "Mahoning Valley Racecourse, Race 1, MSW",
-      "details": "Mahoning Valley Racecourse, Race 1, MSW MAHONING VALLEY RACECOURSE , Wednesday, December 02, 2026, Race 1 MSW 6 furlongs $24,300 2 yo Dirt GD Rap Sheet Lookin At Lucky - Rithm and Rap Six Seven Cents Goldencents - Peekachica Rotten Core Core Beliefs - Quintile View Details"
-    },
-    {
-      "title": "Parx Racing, Race 8, ALW",
-      "details": "Parx Racing, Race 8, ALW Parx Racing , Wednesday, December 02, 2026, Race 8 ALW 6 furlongs $61,000 3 yo's up Dirt FT Flyin Hawaiian Maximus Mischief - Quiet Virtue Okie Den Den Uptowncharlybrown - Baetykaty Let'smakeitadouble Distorted Humor - Mary Bernice View Details Watch Replay"
-    },
-    {
-      "title": "Remington Park, Race 7, ALW",
-      "details": "Remington Park, Race 7, ALW Remington Park , Wednesday, December 02, 2026, Race 7 ALW 6 1/2 furlongs $39,000 Fillies and Mares 3 yo's up Dirt FT So Jordan Wilburn - So What Lottery Ticket Maximum Security - Zia Josie Ashes and Diamonds Honor A. P. - Regal Passage View Details Watch Replay"
     }
   ]
 }
