@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 03, 2026 - 01:00 PM",
+  "last_updated": "December 03, 2026 - 03:00 PM",
   "year": 2026,
   "races": [
     {
@@ -61,6 +61,42 @@
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
+    },
+    {
+      "name": "Copa Velocidad del Caribe S. (G1)",
+      "raw_name": "Copa Velocidad del Caribe S. (G1)",
+      "track": "Camarero Race Track",
+      "grade": "Grade 1",
+      "dist": "6 furlongs (Dirt)",
+      "purse": "$120,000",
+      "date": "12/5",
+      "country": "Puerto Rico",
+      "flag": "🇵🇷",
+      "isUsa": false
+    },
+    {
+      "name": "Copa Dama del Caribe S. (G1)",
+      "raw_name": "Copa Dama del Caribe S. (G1)",
+      "track": "Camarero Race Track",
+      "grade": "Grade 1",
+      "dist": "1 1/16 miles (Dirt)",
+      "purse": "$110,000",
+      "date": "12/5",
+      "country": "Puerto Rico",
+      "flag": "🇵🇷",
+      "isUsa": false
+    },
+    {
+      "name": "Copa Confraternidad del Caribe S. (G1)",
+      "raw_name": "Copa Confraternidad del Caribe S. (G1)",
+      "track": "Camarero Race Track",
+      "grade": "Grade 1",
+      "dist": "1 1/4 miles (Dirt)",
+      "purse": "$150,000",
+      "date": "12/5",
+      "country": "Puerto Rico",
+      "flag": "🇵🇷",
+      "isUsa": false
     },
     {
       "name": "H. Allen Jerkens H.",
