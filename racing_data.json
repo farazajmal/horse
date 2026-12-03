@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 02, 2026 - 11:00 PM",
+  "last_updated": "December 03, 2026 - 01:00 AM",
   "year": 2026,
   "races": [
     {
@@ -69,6 +69,18 @@
       "grade": "Stakes",
       "dist": "2 miles (Turf)",
       "purse": "$100,000",
+      "date": "12/5",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Starlet S. (G2)",
+      "raw_name": "Starlet S. (G2)",
+      "track": "LOS ALAMITOS RACE COURSE",
+      "grade": "Grade 2",
+      "dist": "1 1/16 miles (Dirt)",
+      "purse": "$200,000",
       "date": "12/5",
       "country": "USA",
       "flag": "🇺🇸",
@@ -423,6 +435,18 @@
   ],
   "recent_results": [
     {
+      "title": "Delta Downs, Race 4, AOC",
+      "details": "Delta Downs, Race 4, AOC Delta Downs , Wednesday, December 02, 2026, Race 4 AOC 7 furlongs $36,000 Fillies and Mares 3 yo's up Dirt FT Spun Up Hard Spun - Whitsunday Ice Cold Blonde Coal Front - Bluegrass Blonde Blue Heavenly Enticed - Cannonballcupcake View Details Watch Replay"
+    },
+    {
+      "title": "Delta Downs, Race 3, MSW",
+      "details": "Delta Downs, Race 3, MSW Delta Downs , Wednesday, December 02, 2026, Race 3 MSW 5 furlongs $43,000 2 yo Dirt FT Parole Pass No Parole - Pass Partout Widdle Man One Liner - Widdle Giant Dewey's Doubloon Brave Dave - Beadsinthetrees View Details Watch Replay"
+    },
+    {
+      "title": "Delta Downs, Race 2, AOC",
+      "details": "Delta Downs, Race 2, AOC Delta Downs , Wednesday, December 02, 2026, Race 2 AOC 7 furlongs $46,000 Fillies and Mares 3 yo's up Dirt FT Serious Rock Rock Your World - Serious Steam Magnolia Avenue Tapiture - Quicaria Precious Money Mr. Money - Battle for Tarawa View Details Watch Replay"
+    },
+    {
       "title": "Mahoning Valley Racecourse, Race 8, ALW",
       "details": "Mahoning Valley Racecourse, Race 8, ALW MAHONING VALLEY RACECOURSE , Wednesday, December 02, 2026, Race 8 ALW 6 furlongs $33,700 Fillies and Mares 3 yo's up Dirt GD Rivers Angel Rivers Run Deep - Angelsmadisongrace Loco Coco Callide Valley - Caffeine Rush Gypsy Kat William's Kitten - Daylight Katy View Details"
     },
@@ -436,15 +460,15 @@
     },
     {
       "title": "Parx Racing, Race 8, ALW",
-      "details": "Parx Racing, Race 8, ALW Parx Racing , Wednesday, December 02, 2026, Race 8 ALW 6 furlongs $61,000 3 yo's up Dirt FT Flyin Hawaiian Maximus Mischief - Quiet Virtue Okie Den Den Uptowncharlybrown - Baetykaty Let'smakeitadouble Distorted Humor - Mary Bernice View Details"
+      "details": "Parx Racing, Race 8, ALW Parx Racing , Wednesday, December 02, 2026, Race 8 ALW 6 furlongs $61,000 3 yo's up Dirt FT Flyin Hawaiian Maximus Mischief - Quiet Virtue Okie Den Den Uptowncharlybrown - Baetykaty Let'smakeitadouble Distorted Humor - Mary Bernice View Details Watch Replay"
     },
     {
       "title": "Tampa Bay Downs, Race 6, AOC",
-      "details": "Tampa Bay Downs, Race 6, AOC Tampa Bay Downs , Wednesday, December 02, 2026, Race 6 AOC 1 mile 40 Yards $57,000 3 yo's up Dirt FT Straight Arrow Arrogate - Lulu's Number Aegon Targaryen The Factor - The Goddess Lyssa Zeus's Echo By My Standards - Reveille's Echo View Details"
+      "details": "Tampa Bay Downs, Race 6, AOC Tampa Bay Downs , Wednesday, December 02, 2026, Race 6 AOC 1 mile 40 Yards $57,000 3 yo's up Dirt FT Straight Arrow Arrogate - Lulu's Number Aegon Targaryen The Factor - The Goddess Lyssa Zeus's Echo By My Standards - Reveille's Echo View Details Watch Replay"
     },
     {
       "title": "Tampa Bay Downs, Race 5, AOC",
-      "details": "Tampa Bay Downs, Race 5, AOC Tampa Bay Downs , Wednesday, December 02, 2026, Race 5 AOC 6 furlongs $56,000 Fillies and Mares 3 yo's up Dirt FT Lady Valor Maxfield - Breathless Precious Cat Curlin's Honor - Catsoutofthebag Fly Life Tunwoo - Mine for Life View Details"
+      "details": "Tampa Bay Downs, Race 5, AOC Tampa Bay Downs , Wednesday, December 02, 2026, Race 5 AOC 6 furlongs $56,000 Fillies and Mares 3 yo's up Dirt FT Lady Valor Maxfield - Breathless Precious Cat Curlin's Honor - Catsoutofthebag Fly Life Tunwoo - Mine for Life View Details Watch Replay"
     },
     {
       "title": "Mountaineer, Race 8, MSW",
@@ -469,14 +493,6 @@
     {
       "title": "Parx Racing, Race 7, ALW",
       "details": "Parx Racing, Race 7, ALW Parx Racing , Tuesday, December 01, 2026, Race 7 ALW 6 1/2 furlongs $50,000 Fillies and Mares 3 yo's up Dirt FT Angie's Reward Warrior's Reward - Awesome Angie Don't Listen Will Take Charge - Game Trail Little Cocoa Bean Poseidon's Warrior - Darn Wild View Details Watch Replay"
-    },
-    {
-      "title": "Zia Park, Race 9, MSW",
-      "details": "Zia Park, Race 9, MSW Zia Park , Tuesday, December 01, 2026, Race 9 MSW 6 furlongs $60,000 Fillies 2 yo Dirt FT Act Naturally Uh Oh Bango - Sashaying Sis Markaschino Marking - Cherry One Bam's Ky Gold Kentucky Summer - Bodie's Gold View Details"
-    },
-    {
-      "title": "Zia Park, Race 2, MSW",
-      "details": "Zia Park, Race 2, MSW Zia Park , Tuesday, December 01, 2026, Race 2 MSW 6 furlongs $45,000 2 yo Dirt FT Cyber Sword Cyberknife - Forest Gamble H M Holy Bad Boy Holy Lute - Citron Attila Is Probable Improbable - Spiritualist View Details"
     }
   ]
 }
