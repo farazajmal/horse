@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 04, 2026 - 09:00 PM",
+  "last_updated": "December 04, 2026 - 11:00 PM",
   "year": 2026,
   "races": [
     {
@@ -543,12 +543,28 @@
   ],
   "recent_results": [
     {
+      "title": "Belmont Park, Race 7, AOC",
+      "details": "Belmont Park, Race 7, AOC Belmont Park , Friday, December 04, 2026, Race 7 AOC 1 1/16 miles $108,000 3 yo's up Dirt FT Quick to Accuse Accelerate - Speightful Affair Shadow Dragon Army Mule - Fire Assay Papa Yo Protonico - My Girl Corey View Details"
+    },
+    {
       "title": "Belmont Park, Race 5, SOC",
       "details": "Belmont Park, Race 5, SOC Belmont Park , Friday, December 04, 2026, Race 5 SOC 1 1/16 miles $75,000 3 yo's up All Weather Track FT Dear Chairman Spun to Run - Aunt Chippy Vintage Vino Vino Rosso - Molly O'Shea Griffin's Wharf Constitution - Autonomous View Details"
     },
     {
       "title": "Belmont Park, Race 1, MSW",
       "details": "Belmont Park, Race 1, MSW Belmont Park , Friday, December 04, 2026, Race 1 MSW 6 furlongs $100,000 2 yo Dirt FT Bubble Market Mystic Guide - Blame the Gods Angelic Angel Pinehurst - Ryan's Rocket Magic 'n' Bird Good Magic - Celtic Honor View Details"
+    },
+    {
+      "title": "Fair Grounds, Race 7, MSW",
+      "details": "Fair Grounds, Race 7, MSW Fair Grounds , Friday, December 04, 2026, Race 7 MSW 1 1/16 miles $52,000 Fillies and Mares 3 yo's up Turf GD Musical Delight Charlatan - April Fifteenth Chair's Coin (IRE) Lope de Vega (IRE) - Rose d'Etoile (IRE) Delta Code Constitution - Colonial Flag View Details"
+    },
+    {
+      "title": "Fair Grounds, Race 6, AOC",
+      "details": "Fair Grounds, Race 6, AOC Fair Grounds , Friday, December 04, 2026, Race 6 AOC 1 1/16 miles $54,000 3 yo's up Dirt FT Reagan's Honor Honor A. P. - Rutile Zat's the One McKinzie - Holders Season Honor Point Honor Code - Limbo Loose (IRE) View Details"
+    },
+    {
+      "title": "Fair Grounds, Race 5, ALW",
+      "details": "Fair Grounds, Race 5, ALW Fair Grounds , Friday, December 04, 2026, Race 5 ALW 5 1/2 furlongs $53,000 Fillies and Mares 3 yo's up Turf GD Geaux Crazy Country Day - Geaux On Rani Omaha Beach - Famous Alice Mo Echos Mo Town - Lucky Mary G. View Details"
     },
     {
       "title": "Fair Grounds, Race 3, ALW",
@@ -561,6 +577,10 @@
     {
       "title": "Los Alamitos Race Course, Race 1, MCL",
       "details": "Los Alamitos Race Course, Race 1, MCL LOS ALAMITOS RACE COURSE , Friday, December 04, 2026, Race 1 MCL 5 1/2 furlongs $30,000 Fillies and Mares 3 yo's up Dirt WF Tokala Yaupon - Comforter Mi Flecha Yaupon - Hippocampus Grape Juice Too Stay Thirsty - Grape Juice View Details"
+    },
+    {
+      "title": "Laurel Park, Race 9, MCL",
+      "details": "Laurel Park, Race 9, MCL Laurel Park , Friday, December 04, 2026, Race 9 MCL 1 mile $43,255 2 yo Dirt FT Herecomesthecptn Game Winner - Slow and Steady Uncle K O Uncle Lino - Get'm Up Pronto Court Night Tiz the Law - Mona Luna View Details"
     },
     {
       "title": "Laurel Park, Race 8, ALW",
@@ -579,28 +599,8 @@
       "details": "Laurel Park, Race 5, ALW Laurel Park , Friday, December 04, 2026, Race 5 ALW 7 furlongs $50,020 Fillies and Mares 3 yo's up Dirt FT Fabia Done Talking - Theatricality Sea Zest Hard Spun - Sea Shadow Miss Ellary Social Inclusion - Lillie's Answer View Details"
     },
     {
-      "title": "Oaklawn Park, Race 1, STR",
-      "details": "Oaklawn Park, Race 1, STR Oaklawn Park , Friday, December 04, 2026, Race 1 STR 6 furlongs $44,000 Fillies and Mares 3 yo's up Dirt MY Tizianna Beau Liam - Radiant Ruby Llamp Mitole - Malibu Gem Muffin Music Maclean's Music - Flashy American View Details"
-    },
-    {
-      "title": "Tampa Bay Downs, Race 4, MSW",
-      "details": "Tampa Bay Downs, Race 4, MSW Tampa Bay Downs , Friday, December 04, 2026, Race 4 MSW 6 furlongs $56,000 3 yo's up Dirt FT Big Beautiful Bill Jafmil - She's a Nasty One Yauprissy Yaupon - Krissy's Candy Da Beau Geaux Beau Liam - Chamade View Details"
-    },
-    {
-      "title": "Belmont Park, Race 8, MCL",
-      "details": "Belmont Park, Race 8, MCL Belmont Park , Thursday, December 03, 2026, Race 8 MCL 6 furlongs $56,000 Fillies 2 yo All Weather Track FT Sweet Grace Candy Ride (ARG) - Grace's Treasure Lisa Loves Army Mule - Varsity Blonde Wildest Dreams Drain the Clock - Fear This View Details Watch Replay"
-    },
-    {
-      "title": "Belmont Park, Race 6, MSW",
-      "details": "Belmont Park, Race 6, MSW Belmont Park , Thursday, December 03, 2026, Race 6 MSW 1 1/16 miles $100,000 3 yo's up All Weather Track FT Majority Interest (GB) Dubawi (IRE) - Time Saver (GB) Wall Street Mogul Practical Joke - Aurora's Ride All Cylinders Gun Runner - Off Limits (IRE) View Details Watch Replay"
-    },
-    {
-      "title": "Belmont Park, Race 5, MCL",
-      "details": "Belmont Park, Race 5, MCL Belmont Park , Thursday, December 03, 2026, Race 5 MCL 7 furlongs $43,000 Fillies and Mares 3 yo's up Dirt FT Solaia Independence Hall - Shenton Park Immaculate Moon McKinzie - Moon Virginia That's Amore Central Banker - Pride of Saratoga View Details Watch Replay"
-    },
-    {
-      "title": "Belmont Park, Race 1, MCL",
-      "details": "Belmont Park, Race 1, MCL Belmont Park , Thursday, December 03, 2026, Race 1 MCL 6 furlongs $45,000 Fillies 2 yo Dirt FT Charisma Command Maximus Mischief - Miss Charisma Sophia's Magic Good Magic - Hard Grace Mc Cruiser McKinzie - Navy Cruiser View Details Watch Replay"
+      "title": "Oaklawn Park, Race 9, AOC",
+      "details": "Oaklawn Park, Race 9, AOC Oaklawn Park , Friday, December 04, 2026, Race 9 AOC 1 1/16 miles $117,000 Fillies and Mares 3 yo's up Dirt MY Athaliah Gun Runner - Divine Elegance Jolly Jolene Girvin - The Shady Lady Rando Vino Rosso - Gas Station Sushi View Details"
     }
   ]
 }
