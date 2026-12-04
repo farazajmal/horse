@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 03, 2026 - 11:00 PM",
+  "last_updated": "December 04, 2026 - 01:01 AM",
   "year": 2026,
   "races": [
     {
@@ -225,6 +225,18 @@
       "grade": "Grade 3",
       "dist": "1 1/8 miles (Dirt)",
       "purse": "$200,000",
+      "date": "12/6",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Soviet Problem S.",
+      "raw_name": "Soviet Problem S.",
+      "track": "LOS ALAMITOS RACE COURSE",
+      "grade": "Stakes",
+      "dist": "1 mile (Dirt)",
+      "purse": "$100,000",
       "date": "12/6",
       "country": "USA",
       "flag": "🇺🇸",
@@ -484,19 +496,23 @@
   "recent_results": [
     {
       "title": "Belmont Park, Race 8, MCL",
-      "details": "Belmont Park, Race 8, MCL Belmont Park , Thursday, December 03, 2026, Race 8 MCL 6 furlongs $56,000 Fillies 2 yo All Weather Track FT Sweet Grace Candy Ride (ARG) - Grace's Treasure Lisa Loves Army Mule - Varsity Blonde Wildest Dreams Drain the Clock - Fear This View Details"
+      "details": "Belmont Park, Race 8, MCL Belmont Park , Thursday, December 03, 2026, Race 8 MCL 6 furlongs $56,000 Fillies 2 yo All Weather Track FT Sweet Grace Candy Ride (ARG) - Grace's Treasure Lisa Loves Army Mule - Varsity Blonde Wildest Dreams Drain the Clock - Fear This View Details Watch Replay"
     },
     {
       "title": "Belmont Park, Race 6, MSW",
-      "details": "Belmont Park, Race 6, MSW Belmont Park , Thursday, December 03, 2026, Race 6 MSW 1 1/16 miles $100,000 3 yo's up All Weather Track FT Majority Interest (GB) Dubawi (IRE) - Time Saver (GB) Wall Street Mogul Practical Joke - Aurora's Ride All Cylinders Gun Runner - Off Limits (IRE) View Details"
+      "details": "Belmont Park, Race 6, MSW Belmont Park , Thursday, December 03, 2026, Race 6 MSW 1 1/16 miles $100,000 3 yo's up All Weather Track FT Majority Interest (GB) Dubawi (IRE) - Time Saver (GB) Wall Street Mogul Practical Joke - Aurora's Ride All Cylinders Gun Runner - Off Limits (IRE) View Details Watch Replay"
     },
     {
       "title": "Belmont Park, Race 5, MCL",
-      "details": "Belmont Park, Race 5, MCL Belmont Park , Thursday, December 03, 2026, Race 5 MCL 7 furlongs $43,000 Fillies and Mares 3 yo's up Dirt FT Solaia Independence Hall - Shenton Park Immaculate Moon McKinzie - Moon Virginia That's Amore Central Banker - Pride of Saratoga View Details"
+      "details": "Belmont Park, Race 5, MCL Belmont Park , Thursday, December 03, 2026, Race 5 MCL 7 furlongs $43,000 Fillies and Mares 3 yo's up Dirt FT Solaia Independence Hall - Shenton Park Immaculate Moon McKinzie - Moon Virginia That's Amore Central Banker - Pride of Saratoga View Details Watch Replay"
     },
     {
       "title": "Belmont Park, Race 1, MCL",
-      "details": "Belmont Park, Race 1, MCL Belmont Park , Thursday, December 03, 2026, Race 1 MCL 6 furlongs $45,000 Fillies 2 yo Dirt FT Charisma Command Maximus Mischief - Miss Charisma Sophia's Magic Good Magic - Hard Grace Mc Cruiser McKinzie - Navy Cruiser View Details"
+      "details": "Belmont Park, Race 1, MCL Belmont Park , Thursday, December 03, 2026, Race 1 MCL 6 furlongs $45,000 Fillies 2 yo Dirt FT Charisma Command Maximus Mischief - Miss Charisma Sophia's Magic Good Magic - Hard Grace Mc Cruiser McKinzie - Navy Cruiser View Details Watch Replay"
+    },
+    {
+      "title": "Delta Downs, Race 3, MSW",
+      "details": "Delta Downs, Race 3, MSW Delta Downs , Thursday, December 03, 2026, Race 3 MSW 5 furlongs $43,000 Fillies 2 yo Dirt SY She's More Wicked Bobby's Wicked One - Morewickedthanless Ericka's Ocean Ocean Knight - Lady of Prayer Korner Stomp No Parole - Throbbin' Heart View Details Watch Replay"
     },
     {
       "title": "Fair Grounds, Race 8, ALW",
@@ -508,15 +524,23 @@
     },
     {
       "title": "Gulfstream Park, Race 3, MSW",
-      "details": "Gulfstream Park, Race 3, MSW Gulfstream Park , Thursday, December 03, 2026, Race 3 MSW 5 furlongs $57,000 Fillies and Mares 3 yo's up Turf GD Elusive Ring Knicks Go - Big Rings Delightful Darling Flameaway - Darling's Darling Pebble Beach Uncle Mo - Steph Being Steph View Details"
+      "details": "Gulfstream Park, Race 3, MSW Gulfstream Park , Thursday, December 03, 2026, Race 3 MSW 5 furlongs $57,000 Fillies and Mares 3 yo's up Turf GD Elusive Ring Knicks Go - Big Rings Delightful Darling Flameaway - Darling's Darling Pebble Beach Uncle Mo - Steph Being Steph View Details Watch Replay"
     },
     {
       "title": "Gulfstream Park, Race 1, MSW",
-      "details": "Gulfstream Park, Race 1, MSW Gulfstream Park , Thursday, December 03, 2026, Race 1 MSW 5 furlongs $57,000 Fillies 2 yo Turf GD No Mo No Nay Never - Babcock Act the Part Oscar Performance - Knit One Purr Too Aloha Lani Aloha West - Thepartyneverends View Details"
+      "details": "Gulfstream Park, Race 1, MSW Gulfstream Park , Thursday, December 03, 2026, Race 1 MSW 5 furlongs $57,000 Fillies 2 yo Turf GD No Mo No Nay Never - Babcock Act the Part Oscar Performance - Knit One Purr Too Aloha Lani Aloha West - Thepartyneverends View Details Watch Replay"
     },
     {
       "title": "Mahoning Valley Racecourse, Race 8, ALW",
       "details": "Mahoning Valley Racecourse, Race 8, ALW MAHONING VALLEY RACECOURSE , Thursday, December 03, 2026, Race 8 ALW 1 mile $25,900 3 yo's up Dirt GD Water Into Wine Always Dreaming - Intercoastal Sotto Mo Uncle Mo - Sotto Voce Small Field Field Commission - Small Vices View Details"
+    },
+    {
+      "title": "Penn National, Race 3, MSW",
+      "details": "Penn National, Race 3, MSW Penn National , Thursday, December 03, 2026, Race 3 MSW 6 furlongs $36,000 3 yo's up Dirt FT Cavallini Liam's Map - Morena (PER) Kid Mo Uncle Mo - American Caviar U Dirty Dog West Coast - Poochy View Details Watch Replay"
+    },
+    {
+      "title": "Turfway Park, Race 2, MSW",
+      "details": "Turfway Park, Race 2, MSW Turfway Park , Thursday, December 03, 2026, Race 2 MSW 1 mile $48,000 Fillies 2 yo All Weather Track FT Away in the Haze Flameaway - Cape Haze Amoaray Army Mule - Its a Ford Take That Girl Early Voting - Perfect Meadow View Details"
     },
     {
       "title": "Charles Town, Race 7, ALW",
@@ -529,18 +553,6 @@
     {
       "title": "Charles Town, Race 5, MSW",
       "details": "Charles Town, Race 5, MSW Charles Town Races Slots , Wednesday, December 02, 2026, Race 5 MSW 4 1/2 furlongs $32,900 Fillies 2 yo Dirt FT Alpenperle Golden Years - Majestic Pic Graciously Paynter - Goodness Gracious Adding Dixie Blofeld - Adding Alpha View Details Watch Replay"
-    },
-    {
-      "title": "Delta Downs, Race 7, AOC",
-      "details": "Delta Downs, Race 7, AOC Delta Downs , Wednesday, December 02, 2026, Race 7 AOC 6 1/2 furlongs $44,000 Fillies 2 yo Dirt FT Louisiana Sis Bobby's Wicked One - She's Got a Job Last Two Dollars Mr. Money - Delta Traveler Maximum Return Aurelius Maximus - Taken View Details Watch Replay"
-    },
-    {
-      "title": "Delta Downs, Race 4, AOC",
-      "details": "Delta Downs, Race 4, AOC Delta Downs , Wednesday, December 02, 2026, Race 4 AOC 7 furlongs $36,000 Fillies and Mares 3 yo's up Dirt FT Spun Up Hard Spun - Whitsunday Ice Cold Blonde Coal Front - Bluegrass Blonde Blue Heavenly Enticed - Cannonballcupcake View Details Watch Replay"
-    },
-    {
-      "title": "Delta Downs, Race 3, MSW",
-      "details": "Delta Downs, Race 3, MSW Delta Downs , Wednesday, December 02, 2026, Race 3 MSW 5 furlongs $43,000 2 yo Dirt FT Parole Pass No Parole - Pass Partout Widdle Man One Liner - Widdle Giant Dewey's Doubloon Brave Dave - Beadsinthetrees View Details Watch Replay"
     }
   ]
 }
