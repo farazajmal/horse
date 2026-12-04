@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 04, 2026 - 07:00 PM",
+  "last_updated": "December 04, 2026 - 09:00 PM",
   "year": 2026,
   "races": [
     {
@@ -313,6 +313,18 @@
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
+    },
+    {
+      "name": "Magic City Classic S.",
+      "raw_name": "Magic City Classic S.",
+      "track": "Fair Grounds",
+      "grade": "Stakes",
+      "dist": "1 mile (Dirt)",
+      "purse": "$100,000",
+      "date": "12/11",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
     }
   ],
   "horses": [
@@ -531,8 +543,48 @@
   ],
   "recent_results": [
     {
+      "title": "Belmont Park, Race 5, SOC",
+      "details": "Belmont Park, Race 5, SOC Belmont Park , Friday, December 04, 2026, Race 5 SOC 1 1/16 miles $75,000 3 yo's up All Weather Track FT Dear Chairman Spun to Run - Aunt Chippy Vintage Vino Vino Rosso - Molly O'Shea Griffin's Wharf Constitution - Autonomous View Details"
+    },
+    {
       "title": "Belmont Park, Race 1, MSW",
       "details": "Belmont Park, Race 1, MSW Belmont Park , Friday, December 04, 2026, Race 1 MSW 6 furlongs $100,000 2 yo Dirt FT Bubble Market Mystic Guide - Blame the Gods Angelic Angel Pinehurst - Ryan's Rocket Magic 'n' Bird Good Magic - Celtic Honor View Details"
+    },
+    {
+      "title": "Fair Grounds, Race 3, ALW",
+      "details": "Fair Grounds, Race 3, ALW Fair Grounds , Friday, December 04, 2026, Race 3 ALW 5 1/2 furlongs $53,000 Fillies and Mares 3 yo's up Turf GD DH- Rietta Temple City - Happy Henrietta DH- Spectacular Joke Practical Joke - Good Shabbos May Gray Caravaggio - By the Book View Details"
+    },
+    {
+      "title": "Gulfstream Park, Race 5, MSW",
+      "details": "Gulfstream Park, Race 5, MSW Gulfstream Park , Friday, December 04, 2026, Race 5 MSW 5 furlongs $57,000 2 yo Turf FM Stromboli Olympiad - Ten Twenty One Chef Curry Nashville - Tough Issie Vekoma City Vekoma - Susay Sixinthecity View Details"
+    },
+    {
+      "title": "Los Alamitos Race Course, Race 1, MCL",
+      "details": "Los Alamitos Race Course, Race 1, MCL LOS ALAMITOS RACE COURSE , Friday, December 04, 2026, Race 1 MCL 5 1/2 furlongs $30,000 Fillies and Mares 3 yo's up Dirt WF Tokala Yaupon - Comforter Mi Flecha Yaupon - Hippocampus Grape Juice Too Stay Thirsty - Grape Juice View Details"
+    },
+    {
+      "title": "Laurel Park, Race 8, ALW",
+      "details": "Laurel Park, Race 8, ALW Laurel Park , Friday, December 04, 2026, Race 8 ALW 6 furlongs $50,040 Fillies and Mares 3 yo's up Dirt FT Marriedtothegame Engage - Gracies Bandit Ginger Snap Galawi (IRE) - Gingeresk Hey Alexa Mo Town - Ask Siri View Details"
+    },
+    {
+      "title": "Laurel Park, Race 7, AOC",
+      "details": "Laurel Park, Race 7, AOC Laurel Park , Friday, December 04, 2026, Race 7 AOC 1 mile $55,900 Fillies 2 yo Dirt FT Silver Strings Nashville - Silver Sides Miss Checkers Tacitus - Include a Check Gold Brew Golden Pal - Peach Brew View Details"
+    },
+    {
+      "title": "Laurel Park, Race 6, MCL",
+      "details": "Laurel Park, Race 6, MCL Laurel Park , Friday, December 04, 2026, Race 6 MCL 6 furlongs $39,260 Fillies 2 yo Dirt FT Ayni Vino Rosso - Determined Honor Curlene's Joker Practical Joke - Our Curlene Playa Encanto Omaha Beach - Maybe I Will View Details"
+    },
+    {
+      "title": "Laurel Park, Race 5, ALW",
+      "details": "Laurel Park, Race 5, ALW Laurel Park , Friday, December 04, 2026, Race 5 ALW 7 furlongs $50,020 Fillies and Mares 3 yo's up Dirt FT Fabia Done Talking - Theatricality Sea Zest Hard Spun - Sea Shadow Miss Ellary Social Inclusion - Lillie's Answer View Details"
+    },
+    {
+      "title": "Oaklawn Park, Race 1, STR",
+      "details": "Oaklawn Park, Race 1, STR Oaklawn Park , Friday, December 04, 2026, Race 1 STR 6 furlongs $44,000 Fillies and Mares 3 yo's up Dirt MY Tizianna Beau Liam - Radiant Ruby Llamp Mitole - Malibu Gem Muffin Music Maclean's Music - Flashy American View Details"
+    },
+    {
+      "title": "Tampa Bay Downs, Race 4, MSW",
+      "details": "Tampa Bay Downs, Race 4, MSW Tampa Bay Downs , Friday, December 04, 2026, Race 4 MSW 6 furlongs $56,000 3 yo's up Dirt FT Big Beautiful Bill Jafmil - She's a Nasty One Yauprissy Yaupon - Krissy's Candy Da Beau Geaux Beau Liam - Chamade View Details"
     },
     {
       "title": "Belmont Park, Race 8, MCL",
@@ -549,46 +601,6 @@
     {
       "title": "Belmont Park, Race 1, MCL",
       "details": "Belmont Park, Race 1, MCL Belmont Park , Thursday, December 03, 2026, Race 1 MCL 6 furlongs $45,000 Fillies 2 yo Dirt FT Charisma Command Maximus Mischief - Miss Charisma Sophia's Magic Good Magic - Hard Grace Mc Cruiser McKinzie - Navy Cruiser View Details Watch Replay"
-    },
-    {
-      "title": "Charles Town, Race 7, AOC",
-      "details": "Charles Town, Race 7, AOC Charles Town Races Slots , Thursday, December 03, 2026, Race 7 AOC 6 1/2 furlongs $36,600 3 yo's up Dirt FT Hammer Kantharos - Aurora's Ride Ray of Sunshine Golden Years - Burren Trail (IRE) Amy's Music Maclean's Music - Noble Charlotte View Details Watch Replay"
-    },
-    {
-      "title": "Charles Town, Race 6, ALW",
-      "details": "Charles Town, Race 6, ALW Charles Town Races Slots , Thursday, December 03, 2026, Race 6 ALW 6 1/2 furlongs $35,300 Fillies and Mares 3 yo's up Dirt FT C'Mon Eileen Complexity - Wide Open Box Top Gift Box - Holiday Shopping Namaste Madefromlucky - Ridden Out View Details Watch Replay"
-    },
-    {
-      "title": "Charles Town, Race 5, MSW",
-      "details": "Charles Town, Race 5, MSW Charles Town Races Slots , Thursday, December 03, 2026, Race 5 MSW 4 1/2 furlongs $32,900 Fillies 2 yo Dirt FT Pieceoftheaction Honest Mischief - Sense of Peace Summer Dream Into Mischief - Summer Promise Speight Her Size Nyquist - Townplace View Details Watch Replay"
-    },
-    {
-      "title": "Charles Town, Race 4, AOC",
-      "details": "Charles Town, Race 4, AOC Charles Town Races Slots , Thursday, December 03, 2026, Race 4 AOC 4 1/2 furlongs $29,800 3 yo's up Dirt FT Arden'sluckytobe Madefromlucky - Summer Wind Haley Restless Girvin - Prada's Bling No Time to Boogie Uncle Lino - Kluvyabye View Details Watch Replay"
-    },
-    {
-      "title": "Charles Town, Race 3, MSW",
-      "details": "Charles Town, Race 3, MSW Charles Town Races Slots , Thursday, December 03, 2026, Race 3 MSW 4 1/2 furlongs $32,900 2 yo Dirt FT Last Flight Goldencents - Cruising Speed Blue Rhapsody D' Funnybone - Concert Pianist Golden Giggles Golden Years - Ridicule View Details Watch Replay"
-    },
-    {
-      "title": "Delta Downs, Race 7, AOC",
-      "details": "Delta Downs, Race 7, AOC Delta Downs , Thursday, December 03, 2026, Race 7 AOC 6 1/2 furlongs $44,000 3 yo's up Dirt SY Della Do Aurelius Maximus - Delta Sierra Forty Three Cents Goldencents - Mo's Dream Lotta Spirit Here Mor Spirit - Cheerforlute View Details Watch Replay"
-    },
-    {
-      "title": "Delta Downs, Race 3, MSW",
-      "details": "Delta Downs, Race 3, MSW Delta Downs , Thursday, December 03, 2026, Race 3 MSW 5 furlongs $43,000 Fillies 2 yo Dirt SY She's More Wicked Bobby's Wicked One - Morewickedthanless Ericka's Ocean Ocean Knight - Lady of Prayer Korner Stomp No Parole - Throbbin' Heart View Details Watch Replay"
-    },
-    {
-      "title": "Fair Grounds, Race 8, ALW",
-      "details": "Fair Grounds, Race 8, ALW Fair Grounds , Thursday, December 03, 2026, Race 8 ALW 5 1/2 furlongs $53,000 3 yo's up Turf FM Mega Magic Good Magic - Magical Moon Sassi D Sassicaia - Diane C Lafitte's Legacy El Deal - Shytoe Lafeet View Details"
-    },
-    {
-      "title": "Fair Grounds, Race 2, AOC",
-      "details": "Fair Grounds, Race 2, AOC Fair Grounds , Thursday, December 03, 2026, Race 2 AOC 5 1/2 furlongs $53,000 Fillies 2 yo Turf FM Second Opinion Upstart - Love This Kitten Celestial Clock Drain the Clock - Kalani Bayou Baddie Jack Christopher - Mominou View Details"
-    },
-    {
-      "title": "Gulfstream Park, Race 3, MSW",
-      "details": "Gulfstream Park, Race 3, MSW Gulfstream Park , Thursday, December 03, 2026, Race 3 MSW 5 furlongs $57,000 Fillies and Mares 3 yo's up Turf GD Elusive Ring Knicks Go - Big Rings Delightful Darling Flameaway - Darling's Darling Pebble Beach Uncle Mo - Steph Being Steph View Details Watch Replay"
     }
   ]
 }
