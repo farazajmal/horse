@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 04, 2026 - 01:00 PM",
+  "last_updated": "December 04, 2026 - 03:00 PM",
   "year": 2026,
   "races": [
     {
@@ -229,6 +229,42 @@
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
+    },
+    {
+      "name": "Copa Invitacional del Caribe S. (G1)",
+      "raw_name": "Copa Invitacional del Caribe S. (G1)",
+      "track": "Camarero Race Track",
+      "grade": "Grade 1",
+      "dist": "1 1/4 miles (Dirt)",
+      "purse": "$92,500",
+      "date": "12/6",
+      "country": "Puerto Rico",
+      "flag": "🇵🇷",
+      "isUsa": false
+    },
+    {
+      "name": "Copa Confraternidad del Caribe S. (G1)",
+      "raw_name": "Copa Confraternidad del Caribe S. (G1)",
+      "track": "Camarero Race Track",
+      "grade": "Grade 1",
+      "dist": "1 mile (Dirt)",
+      "purse": "$100,000",
+      "date": "12/6",
+      "country": "Puerto Rico",
+      "flag": "🇵🇷",
+      "isUsa": false
+    },
+    {
+      "name": "Clasico Internacional del Caribe S. (G1)",
+      "raw_name": "Clasico Internacional del Caribe S. (G1)",
+      "track": "Camarero Race Track",
+      "grade": "Grade 1",
+      "dist": "1 1/8 miles (Dirt)",
+      "purse": "$350,000",
+      "date": "12/6",
+      "country": "Puerto Rico",
+      "flag": "🇵🇷",
+      "isUsa": false
     },
     {
       "name": "Soviet Problem S.",
