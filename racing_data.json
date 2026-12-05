@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 05, 2026 - 09:00 PM",
+  "last_updated": "December 05, 2026 - 11:00 PM",
   "year": 2026,
   "races": [
     {
@@ -409,6 +409,54 @@
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
+    },
+    {
+      "name": "Prairie Bayou S.",
+      "raw_name": "Prairie Bayou S.",
+      "track": "Turfway Park",
+      "grade": "Stakes",
+      "dist": "1 mile (All Weather Track)",
+      "purse": "$250,000",
+      "date": "12/12",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Holiday Cheer S.",
+      "raw_name": "Holiday Cheer S.",
+      "track": "Turfway Park",
+      "grade": "Stakes",
+      "dist": "6 furlongs (All Weather Track)",
+      "purse": "$250,000",
+      "date": "12/12",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Holiday Inaugural S. Presented by Claiborne Farm",
+      "raw_name": "Holiday Inaugural S. Presented by Claiborne Farm",
+      "track": "Turfway Park",
+      "grade": "Stakes",
+      "dist": "6 furlongs (All Weather Track)",
+      "purse": "$250,000",
+      "date": "12/12",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "My Charmer S. Presented by Claiborne Farm",
+      "raw_name": "My Charmer S. Presented by Claiborne Farm",
+      "track": "Turfway Park",
+      "grade": "Stakes",
+      "dist": "1 mile (All Weather Track)",
+      "purse": "$250,000",
+      "date": "12/12",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
     }
   ],
   "horses": [
@@ -627,12 +675,16 @@
   ],
   "recent_results": [
     {
+      "title": "Cigar Mile S. (G2)",
+      "details": "Cigar Mile S. (G2) Belmont Park , Saturday, December 05, 2026, Race 9 STK 1 mile $500,000 3 yo's up Dirt FT Disco Time Not This Time - Disco Chick East Avenue Medaglia d'Oro - Dance Music Pentathlon Speightstown - Parade View Details"
+    },
+    {
       "title": "Remsen S. Presented by TwinSpires (G2)",
       "details": "Remsen S. Presented by TwinSpires (G2) Belmont Park , Saturday, December 05, 2026, Race 8 STK 1 1/8 miles $250,000 2 yo Dirt FT Scramjet Uncle Mo - Dorothy's Aurora Covered Option Tiz the Law - Miss Jimmy Nevada Uncle Mo - Full Tap View Details"
     },
     {
       "title": "Brooklyn S. (G2)",
-      "details": "Brooklyn S. (G2) Belmont Park , Saturday, December 05, 2026, Race 7 STK 1 1/2 miles $250,000 3 yo's up Dirt GD Yo Daddy Yoshida (JPN) - Elle Stormin' Parchment Party Constitution - Life Well Lived Interceptor Authentic - Sweet Assassin View Details"
+      "details": "Brooklyn S. (G2) Belmont Park , Saturday, December 05, 2026, Race 7 STK 1 1/2 miles $250,000 3 yo's up Dirt FT Yo Daddy Yoshida (JPN) - Elle Stormin' Parchment Party Constitution - Life Well Lived Interceptor Authentic - Sweet Assassin View Details"
     },
     {
       "title": "Elite Power S. (G3)",
@@ -651,6 +703,26 @@
       "details": "Belmont Park, Race 1, MSW Belmont Park , Saturday, December 05, 2026, Race 1 MSW 1 mile $100,000 2 yo Dirt MY Tap Our Way Tapit - Yawkey Way Start Believing Upstart - Believe You Can D. C.'s Army Army Mule - Wall Eye View Details"
     },
     {
+      "title": "Fair Grounds, Race 7, ALW",
+      "details": "Fair Grounds, Race 7, ALW Fair Grounds , Saturday, December 05, 2026, Race 7 ALW 1 1/16 miles $53,000 3 yo's up Dirt FT Cornwall Boss Street Boss - Carbis Bay Bourbon Flight McKinzie - Darkwingsoverdubai Lion of Justice Into Mischief - Ever So Clever View Details"
+    },
+    {
+      "title": "Fair Grounds, Race 6, AOC",
+      "details": "Fair Grounds, Race 6, AOC Fair Grounds , Saturday, December 05, 2026, Race 6 AOC 5 1/2 furlongs $54,000 3 yo's up Turf FM Ortley Avenue (IRE) Bungle Inthejungle (GB) - Titian Saga (IRE) Rude Procedure Authentic - Madison Kat Utopian Curlin - Magical Ride View Details"
+    },
+    {
+      "title": "Fair Grounds, Race 5, AOC",
+      "details": "Fair Grounds, Race 5, AOC Fair Grounds , Saturday, December 05, 2026, Race 5 AOC 6 furlongs $54,000 Fillies and Mares 3 yo's up Dirt FT Hay Evabody Mitole - Roo's Valentine Stipulate Jimmy Creed - Getupbabygetup Moon Mystique Malibu Moon - Mrs. Boss (BRZ) View Details"
+    },
+    {
+      "title": "Gulfstream Park, Race 11, AOC",
+      "details": "Gulfstream Park, Race 11, AOC Gulfstream Park , Saturday, December 05, 2026, Race 11 AOC 1 mile $58,000 3 yo's up Turf FM Time Passes Not This Time - Completed One Time Willard Micromanage - Pinot Grigio Name It Candy Ride (ARG) - Haysee View Details"
+    },
+    {
+      "title": "Gulfstream Park, Race 8, MSW",
+      "details": "Gulfstream Park, Race 8, MSW Gulfstream Park , Saturday, December 05, 2026, Race 8 MSW 1 1/16 miles $57,000 Fillies and Mares 3 yo's up Turf FM Miso Speedy Mendelssohn - Sushi Empire Kokomo Kitty Uncle Chuck - Ephyra Dutch Girl Twirling Candy - Mom's On Strike View Details"
+    },
+    {
       "title": "H. Allen Jerkens H. (BT)",
       "details": "H. Allen Jerkens H. (BT) Gulfstream Park , Saturday, December 05, 2026, Race 6 STK 2 miles $100,000 3 yo's up Turf FM Noble Factor The Factor - Princess Taylor (GB) Padiddle Empire Maker - Belle Chaussee Versailles Road Quality Road - Iva View Details"
     },
@@ -659,32 +731,8 @@
       "details": "Gulfstream Park, Race 4, MSW Gulfstream Park , Saturday, December 05, 2026, Race 4 MSW 1 mile $57,000 2 yo Dirt FT Quality Gray Essential Quality - Pink Scatillac Gorillaz Bolt d'Oro - Rockadelic Stone Aged Curlin - Chatham View Details"
     },
     {
-      "title": "Laurel Park, Race 8, AOC",
-      "details": "Laurel Park, Race 8, AOC Laurel Park , Saturday, December 05, 2026, Race 8 AOC 7 furlongs $56,840 3 yo's up Dirt MY Point Dume Into Mischief - Maya Malibu Preacha Meyers Mshawish - Absolute Bearing Haileysfirstnotion Great Notion - Hailey's Flip View Details"
-    },
-    {
-      "title": "Laurel Park, Race 7, AOC",
-      "details": "Laurel Park, Race 7, AOC Laurel Park , Saturday, December 05, 2026, Race 7 AOC 1 mile $50,755 2 yo Dirt MY Bearing Witness Early Voting - Boxer Rebellion Harewood Daredevil - Rum Go War Report Blofeld - War Briefing View Details"
-    },
-    {
-      "title": "Laurel Park, Race 3, MSW",
-      "details": "Laurel Park, Race 3, MSW Laurel Park , Saturday, December 05, 2026, Race 3 MSW 6 furlongs $50,060 Fillies 2 yo Dirt MY Jackie Belle Jack Christopher - Answer the Belle Naja Mitole - Strands of Pearls Mischief's Kitten Into Mischief - Domain Expertise View Details"
-    },
-    {
-      "title": "Oaklawn Park, Race 4, MSW",
-      "details": "Oaklawn Park, Race 4, MSW Oaklawn Park , Saturday, December 05, 2026, Race 4 MSW 5 1/2 furlongs $105,000 Fillies and Mares 3 yo's up Dirt SY Breakout Ready More Than Ready - Seayouathebreakers Got the Ring Liam's Map - Owlette Paradise Street Street Sense - Paradise Bay View Details"
-    },
-    {
-      "title": "Inaugural S. (BT)",
-      "details": "Inaugural S. (BT) Tampa Bay Downs , Saturday, December 05, 2026, Race 6 STK 6 furlongs $125,000 2 yo Dirt FT National Forest Constitution - Italia Ring for Peace Liam's Map - Hay Dilly Bossy Wossy Maclean's Music - Family Friend View Details"
-    },
-    {
-      "title": "Tampa Bay Downs, Race 5, AOC",
-      "details": "Tampa Bay Downs, Race 5, AOC Tampa Bay Downs , Saturday, December 05, 2026, Race 5 AOC 1 mile $56,000 2 yo Turf GD Bowstring Hard Spun - Nonsensical Fridaynightclub Chance It - Coach Jer's Joy Frost Rocket Frosted - Rocket Reload View Details"
-    },
-    {
-      "title": "Tampa Bay Downs, Race 4, MSW",
-      "details": "Tampa Bay Downs, Race 4, MSW Tampa Bay Downs , Saturday, December 05, 2026, Race 4 MSW 6 furlongs $56,000 Fillies 2 yo Dirt FT Clara Queen Frosted - Pretty in Platinum Miss Feisty Awesome Slew - Miss Away Pretty Melody Maclean's Music - Fly So Pretty View Details"
+      "title": "Los Alamitos Race Course, Race 3, MCL",
+      "details": "Los Alamitos Race Course, Race 3, MCL LOS ALAMITOS RACE COURSE , Saturday, December 05, 2026, Race 3 MCL 5 1/2 furlongs $30,000 Fillies 2 yo Dirt FT Princess Luna Cairo Prince - I Give Up Thirsty Eterna Stay Thirsty - Dee Way to Go Take Revenge Clubhouse Ride - It's Vengeance View Details"
     }
   ]
 }
