@@ -1,199 +1,7 @@
 {
-  "last_updated": "December 06, 2026 - 03:00 AM",
+  "last_updated": "December 06, 2026 - 05:00 AM",
   "year": 2026,
   "races": [
-    {
-      "name": "Demoiselle S. (G2)",
-      "raw_name": "Demoiselle S. (G2)",
-      "track": "Belmont Park",
-      "grade": "Grade 2",
-      "dist": "1 1/8 miles (Dirt)",
-      "purse": "$250,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Elite Power S. (G3)",
-      "raw_name": "Elite Power S. (G3)",
-      "track": "Belmont Park",
-      "grade": "Grade 3",
-      "dist": "6 furlongs (Dirt)",
-      "purse": "$250,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Brooklyn S. (G2)",
-      "raw_name": "Brooklyn S. (G2)",
-      "track": "Belmont Park",
-      "grade": "Grade 2",
-      "dist": "1 1/2 miles (Dirt)",
-      "purse": "$250,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Remsen S. Presented by TwinSpires (G2)",
-      "raw_name": "Remsen S. Presented by TwinSpires (G2)",
-      "track": "Belmont Park",
-      "grade": "Grade 2",
-      "dist": "1 1/8 miles (Dirt)",
-      "purse": "$250,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Cigar Mile S. (G2)",
-      "raw_name": "Cigar Mile S. (G2)",
-      "track": "Belmont Park",
-      "grade": "Grade 2",
-      "dist": "1 mile (Dirt)",
-      "purse": "$500,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Copa Velocidad del Caribe S. (G1)",
-      "raw_name": "Copa Velocidad del Caribe S. (G1)",
-      "track": "Camarero Race Track",
-      "grade": "Grade 1",
-      "dist": "6 furlongs (Dirt)",
-      "purse": "$120,000",
-      "date": "Today",
-      "country": "Puerto Rico",
-      "flag": "🇵🇷",
-      "isUsa": false
-    },
-    {
-      "name": "Copa Dama del Caribe S. (G1)",
-      "raw_name": "Copa Dama del Caribe S. (G1)",
-      "track": "Camarero Race Track",
-      "grade": "Grade 1",
-      "dist": "1 1/16 miles (Dirt)",
-      "purse": "$110,000",
-      "date": "Today",
-      "country": "Puerto Rico",
-      "flag": "🇵🇷",
-      "isUsa": false
-    },
-    {
-      "name": "Copa Confraternidad del Caribe S. (G1)",
-      "raw_name": "Copa Confraternidad del Caribe S. (G1)",
-      "track": "Camarero Race Track",
-      "grade": "Grade 1",
-      "dist": "1 1/4 miles (Dirt)",
-      "purse": "$150,000",
-      "date": "Today",
-      "country": "Puerto Rico",
-      "flag": "🇵🇷",
-      "isUsa": false
-    },
-    {
-      "name": "H. Allen Jerkens H.",
-      "raw_name": "H. Allen Jerkens H.",
-      "track": "Gulfstream Park",
-      "grade": "Stakes",
-      "dist": "2 miles (Turf)",
-      "purse": "$100,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Starlet S. (G2)",
-      "raw_name": "Starlet S. (G2)",
-      "track": "LOS ALAMITOS RACE COURSE",
-      "grade": "Grade 2",
-      "dist": "1 1/16 miles (Dirt)",
-      "purse": "$200,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Poinsettia S.",
-      "raw_name": "Poinsettia S.",
-      "track": "Oaklawn Park",
-      "grade": "Stakes",
-      "dist": "5 1/2 furlongs (Dirt)",
-      "purse": "$150,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Inaugural S.",
-      "raw_name": "Inaugural S.",
-      "track": "Tampa Bay Downs",
-      "grade": "Stakes",
-      "dist": "6 furlongs (Dirt)",
-      "purse": "$125,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Sandpiper S.",
-      "raw_name": "Sandpiper S.",
-      "track": "Tampa Bay Downs",
-      "grade": "Stakes",
-      "dist": "6 furlongs (Dirt)",
-      "purse": "$125,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Boone County S.",
-      "raw_name": "Boone County S.",
-      "track": "Turfway Park",
-      "grade": "Stakes",
-      "dist": "1 1/4 miles (All Weather Track)",
-      "purse": "$125,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "La Prevoyante S.",
-      "raw_name": "La Prevoyante S.",
-      "track": "Woodbine",
-      "grade": "Stakes",
-      "dist": "1 1/16 miles (All Weather Track)",
-      "purse": "$150,000",
-      "date": "Today",
-      "country": "Canada",
-      "flag": "🇨🇦",
-      "isUsa": false
-    },
-    {
-      "name": "bet365 Valedictory S. (G3)",
-      "raw_name": "bet365 Valedictory S. (G3)",
-      "track": "Woodbine",
-      "grade": "Grade 3",
-      "dist": "1 1/2 miles (All Weather Track)",
-      "purse": "$175,000",
-      "date": "Today",
-      "country": "Canada",
-      "flag": "🇨🇦",
-      "isUsa": false
-    },
     {
       "name": "Garland of Roses S.",
       "raw_name": "Garland of Roses S.",
@@ -201,7 +9,7 @@
       "grade": "Stakes",
       "dist": "6 furlongs (Dirt)",
       "purse": "$175,000",
-      "date": "12/6",
+      "date": "Today",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -213,7 +21,7 @@
       "grade": "Stakes",
       "dist": "1 mile (Dirt)",
       "purse": "$175,000",
-      "date": "12/6",
+      "date": "Today",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -225,7 +33,7 @@
       "grade": "Grade 3",
       "dist": "1 1/8 miles (Dirt)",
       "purse": "$200,000",
-      "date": "12/6",
+      "date": "Today",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -237,7 +45,7 @@
       "grade": "Grade 1",
       "dist": "1 1/4 miles (Dirt)",
       "purse": "$92,500",
-      "date": "12/6",
+      "date": "Today",
       "country": "Puerto Rico",
       "flag": "🇵🇷",
       "isUsa": false
@@ -249,7 +57,7 @@
       "grade": "Grade 1",
       "dist": "1 mile (Dirt)",
       "purse": "$100,000",
-      "date": "12/6",
+      "date": "Today",
       "country": "Puerto Rico",
       "flag": "🇵🇷",
       "isUsa": false
@@ -261,7 +69,7 @@
       "grade": "Grade 1",
       "dist": "1 1/8 miles (Dirt)",
       "purse": "$350,000",
-      "date": "12/6",
+      "date": "Today",
       "country": "Puerto Rico",
       "flag": "🇵🇷",
       "isUsa": false
@@ -273,7 +81,7 @@
       "grade": "Stakes",
       "dist": "1 mile (Dirt)",
       "purse": "$100,000",
-      "date": "12/6",
+      "date": "Today",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -285,7 +93,7 @@
       "grade": "Stakes",
       "dist": "1 1/16 miles (All Weather Track)",
       "purse": "$150,000",
-      "date": "12/6",
+      "date": "Today",
       "country": "Canada",
       "flag": "🇨🇦",
       "isUsa": false
@@ -703,6 +511,10 @@
       "details": "Belmont Park, Race 1, MSW Belmont Park , Saturday, December 05, 2026, Race 1 MSW 1 mile $100,000 2 yo Dirt MY Tap Our Way Tapit - Yawkey Way Start Believing Upstart - Believe You Can D. C.'s Army Army Mule - Wall Eye View Details Watch Replay"
     },
     {
+      "title": "Charles Town, Race 7, AOC",
+      "details": "Charles Town, Race 7, AOC Charles Town Races Slots , Saturday, December 05, 2026, Race 7 AOC 1 1/16 miles $30,800 3 yo's up Dirt FT Happy Jaunt Candy Ride (ARG) - Ducru Royal Pain Golden Years - Royal Passage Divine Child Divining Rod - Child's Play View Details Watch Replay"
+    },
+    {
       "title": "Delta Downs, Race 8, AOC",
       "details": "Delta Downs, Race 8, AOC Delta Downs , Saturday, December 05, 2026, Race 8 AOC 7 furlongs $36,000 2 yo Dirt SY Wave Maker Jack Christopher - Wave Pattern Luau Larry's Vino Rosso - Free Trick Shot Tommy Sharp Azteca - Compelling Smile View Details Watch Replay"
     },
@@ -729,10 +541,6 @@
     {
       "title": "Fair Grounds, Race 5, AOC",
       "details": "Fair Grounds, Race 5, AOC Fair Grounds , Saturday, December 05, 2026, Race 5 AOC 6 furlongs $54,000 Fillies and Mares 3 yo's up Dirt FT Hay Evabody Mitole - Roo's Valentine Stipulate Jimmy Creed - Getupbabygetup Moon Mystique Malibu Moon - Mrs. Boss (BRZ) View Details"
-    },
-    {
-      "title": "Gulfstream Park, Race 11, AOC",
-      "details": "Gulfstream Park, Race 11, AOC Gulfstream Park , Saturday, December 05, 2026, Race 11 AOC 1 mile $58,000 3 yo's up Turf FM Time Passes Not This Time - Completed One Time Willard Micromanage - Pinot Grigio Name It Candy Ride (ARG) - Haysee View Details Watch Replay"
     }
   ]
 }
