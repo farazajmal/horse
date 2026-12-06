@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 06, 2026 - 05:00 PM",
+  "last_updated": "December 06, 2026 - 07:00 PM",
   "year": 2026,
   "races": [
     {
@@ -213,6 +213,18 @@
       "grade": "Stakes",
       "dist": "6 furlongs (Dirt)",
       "purse": "$125,000",
+      "date": "12/12",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Ring The Bell S.",
+      "raw_name": "Ring The Bell S.",
+      "track": "Oaklawn Park",
+      "grade": "Stakes",
+      "dist": "6 furlongs (Dirt)",
+      "purse": "$150,000",
       "date": "12/12",
       "country": "USA",
       "flag": "🇺🇸",
@@ -483,6 +495,22 @@
   ],
   "recent_results": [
     {
+      "title": "Garland of Roses S. (BT)",
+      "details": "Garland of Roses S. (BT) Belmont Park , Sunday, December 06, 2026, Race 3 STK 6 furlongs $175,000 Fillies and Mares 3 yo's up Dirt FT With the Angels Omaha Beach - Sister Margaret Munnings Express Munnings - Freudie Anne Will Not Be Swayed War of Will - Not Swayed View Details"
+    },
+    {
+      "title": "Belmont Park, Race 1, MSW",
+      "details": "Belmont Park, Race 1, MSW Belmont Park , Sunday, December 06, 2026, Race 1 MSW 6 furlongs $100,000 Fillies 2 yo Dirt FT Lady Commando Practical Joke - Danceformunny Lillianna Constitution - Cognitive Indigo Dream Life Is Good - Blue Violet View Details"
+    },
+    {
+      "title": "Laurel Park, Race 2, AOC",
+      "details": "Laurel Park, Race 2, AOC Laurel Park , Sunday, December 06, 2026, Race 2 AOC 5 1/2 furlongs $53,430 Fillies 2 yo Dirt GD Perpetual Notion Great Notion - Elusory Whose Notion Great Notion - Whos to Blame Hot Night Omaha Beach - Florida Fuego View Details"
+    },
+    {
+      "title": "Mahoning Valley Racecourse, Race 3, AOC",
+      "details": "Mahoning Valley Racecourse, Race 3, AOC MAHONING VALLEY RACECOURSE , Sunday, December 06, 2026, Race 3 AOC 1 mile $27,500 3 yo's up Dirt MY Eddie M Speightstown - Schema Brick Ambush Laoban - Steve's Philly Sweet as Sin Candy Ride (ARG) - Giant Mover View Details"
+    },
+    {
       "title": "Cigar Mile S. (G2)",
       "details": "Cigar Mile S. (G2) Belmont Park , Saturday, December 05, 2026, Race 9 STK 1 mile $500,000 3 yo's up Dirt FT Disco Time Not This Time - Disco Chick East Avenue Medaglia d'Oro - Dance Music Pentathlon Speightstown - Parade View Details Watch Replay View Stakes Recap"
     },
@@ -525,22 +553,6 @@
     {
       "title": "Delta Downs, Race 3, MCL",
       "details": "Delta Downs, Race 3, MCL Delta Downs , Saturday, December 05, 2026, Race 3 MCL 6 1/2 furlongs $30,000 2 yo Dirt SY Cheers to Standard By My Standards - Cheertothenewyear Get Back Jack Zafir - Junie Cousin Michael Mo Donegal - Miss Jazebel View Details Watch Replay"
-    },
-    {
-      "title": "Fair Grounds, Race 9, MSW",
-      "details": "Fair Grounds, Race 9, MSW Fair Grounds , Saturday, December 05, 2026, Race 9 MSW 1 mile $52,000 2 yo Dirt FT Touch Money Mr. Money - Touch Blue Warrior's Flight Maximum Security - Warrior Maid Joe Joe Closing Argument - Miss Rombauer View Details"
-    },
-    {
-      "title": "Fair Grounds, Race 7, ALW",
-      "details": "Fair Grounds, Race 7, ALW Fair Grounds , Saturday, December 05, 2026, Race 7 ALW 1 1/16 miles $53,000 3 yo's up Dirt FT Cornwall Boss Street Boss - Carbis Bay Bourbon Flight McKinzie - Darkwingsoverdubai Lion of Justice Into Mischief - Ever So Clever View Details"
-    },
-    {
-      "title": "Fair Grounds, Race 6, AOC",
-      "details": "Fair Grounds, Race 6, AOC Fair Grounds , Saturday, December 05, 2026, Race 6 AOC 5 1/2 furlongs $54,000 3 yo's up Turf FM Ortley Avenue (IRE) Bungle Inthejungle (GB) - Titian Saga (IRE) Rude Procedure Authentic - Madison Kat Utopian Curlin - Magical Ride View Details"
-    },
-    {
-      "title": "Fair Grounds, Race 5, AOC",
-      "details": "Fair Grounds, Race 5, AOC Fair Grounds , Saturday, December 05, 2026, Race 5 AOC 6 furlongs $54,000 Fillies and Mares 3 yo's up Dirt FT Hay Evabody Mitole - Roo's Valentine Stipulate Jimmy Creed - Getupbabygetup Moon Mystique Malibu Moon - Mrs. Boss (BRZ) View Details"
     }
   ]
 }
