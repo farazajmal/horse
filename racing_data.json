@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 07, 2026 - 05:00 PM",
+  "last_updated": "December 07, 2026 - 07:00 PM",
   "year": 2026,
   "races": [
     {
@@ -423,6 +423,10 @@
   ],
   "recent_results": [
     {
+      "title": "Mahoning Valley Racecourse, Race 1, ALW",
+      "details": "Mahoning Valley Racecourse, Race 1, ALW MAHONING VALLEY RACECOURSE , Monday, December 07, 2026, Race 1 ALW 6 furlongs $26,400 Fillies and Mares 3 yo's up Dirt SY Cinderbella Mendelssohn - Giddy Up El Barrio Essential Quality - Spanish Harlem Jammer Insurance Kitten's Joy - Boos (FR) View Details"
+    },
+    {
       "title": "Belmont Park, Race 9, STR",
       "details": "Belmont Park, Race 9, STR Belmont Park , Sunday, December 06, 2026, Race 9 STR 6 furlongs $75,000 3 yo's up Dirt FT Math Tutor Algorithms - Comare Tiger Rocket Munnings - Into Chocolate Holster Gun Runner - Classy Dancer View Details Watch Replay"
     },
@@ -477,10 +481,6 @@
     {
       "title": "Los Alamitos Race Course, Race 1, AOC",
       "details": "Los Alamitos Race Course, Race 1, AOC LOS ALAMITOS RACE COURSE , Sunday, December 06, 2026, Race 1 AOC 1 mile $52,000 Fillies and Mares 3 yo's up Dirt FT Shared Future Twirling Candy - Shaaraat Lady Mendelssohn Mendelssohn - Ringmistress Nanci Griffith Tough Sunday - Bodes Well View Details Watch Replay"
-    },
-    {
-      "title": "Laurel Park, Race 7, ALW",
-      "details": "Laurel Park, Race 7, ALW Laurel Park , Sunday, December 06, 2026, Race 7 ALW 7 furlongs $49,000 3 yo's up Dirt GD Ready as Ever More Than Ready - Al Andaleeb Playa Del Mar Into Mischief - Flor de La Mar Surgical Precision Complexity - Lazy Daisy View Details Watch Replay"
     }
   ]
 }
