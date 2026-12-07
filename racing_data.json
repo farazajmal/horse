@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 07, 2026 - 07:00 PM",
+  "last_updated": "December 07, 2026 - 09:00 PM",
   "year": 2026,
   "races": [
     {
@@ -423,8 +423,24 @@
   ],
   "recent_results": [
     {
+      "title": "Mahoning Valley Racecourse, Race 8, ALW",
+      "details": "Mahoning Valley Racecourse, Race 8, ALW MAHONING VALLEY RACECOURSE , Monday, December 07, 2026, Race 8 ALW 6 furlongs $36,200 3 yo's up Dirt SY Rico Suave Cupid - Dark Darling Killa Creed Jimmy Creed - Moon Date Mor Stormy Mor Spirit - Stormy Justice View Details"
+    },
+    {
+      "title": "Mahoning Valley Racecourse, Race 7, ALW",
+      "details": "Mahoning Valley Racecourse, Race 7, ALW MAHONING VALLEY RACECOURSE , Monday, December 07, 2026, Race 7 ALW 6 furlongs $30,300 Fillies and Mares 3 yo's up Dirt SY Silent Rule Street Boss - Modern Lady Vespera Volatile - Anyday The Sweaty Fox Bal a Bali (BRZ) - Conquest Razor View Details"
+    },
+    {
       "title": "Mahoning Valley Racecourse, Race 1, ALW",
       "details": "Mahoning Valley Racecourse, Race 1, ALW MAHONING VALLEY RACECOURSE , Monday, December 07, 2026, Race 1 ALW 6 furlongs $26,400 Fillies and Mares 3 yo's up Dirt SY Cinderbella Mendelssohn - Giddy Up El Barrio Essential Quality - Spanish Harlem Jammer Insurance Kitten's Joy - Boos (FR) View Details"
+    },
+    {
+      "title": "Parx Racing, Race 7, MSW",
+      "details": "Parx Racing, Race 7, MSW Parx Racing , Monday, December 07, 2026, Race 7 MSW 6 furlongs $60,000 Fillies 2 yo Dirt SY Honeysmakemoney Wicked Strong - Goodonehoney Mommy Makeover Maclean's Music - Mahkama Peaches N Dreams Connect - Peach Alley View Details"
+    },
+    {
+      "title": "Zia Park, Race 2, MSW",
+      "details": "Zia Park, Race 2, MSW Zia Park , Monday, December 07, 2026, Race 2 MSW 6 furlongs $45,000 2 yo Dirt FT Probably Not Improbable - Cecile's Chapter Logiesonthecorner Life Is Good - Miss J McKay Arizona Rocks Maclean's Music - Arizona Sun View Details"
     },
     {
       "title": "Belmont Park, Race 9, STR",
@@ -465,22 +481,6 @@
     {
       "title": "Gulfstream Park, Race 8, MSW",
       "details": "Gulfstream Park, Race 8, MSW Gulfstream Park , Sunday, December 06, 2026, Race 8 MSW 6 furlongs $57,000 Fillies 2 yo Dirt FT Troubleshoot Gun Runner - Lasting Tribute Champagne Dream Life Is Good - Dreaming of Drew Country Girl Nashville - Kencho View Details Watch Replay"
-    },
-    {
-      "title": "Gulfstream Park, Race 6, MSW",
-      "details": "Gulfstream Park, Race 6, MSW Gulfstream Park , Sunday, December 06, 2026, Race 6 MSW 1 mile $57,000 Fillies 2 yo Dirt FT Meleys Upstart - Surprise Again Maybe It's Destiny Mandaloun - Maybellene Arabella's Legacy Tapit - Princess Arabella View Details Watch Replay"
-    },
-    {
-      "title": "Soviet Problem S. (BT)",
-      "details": "Soviet Problem S. (BT) LOS ALAMITOS RACE COURSE , Sunday, December 06, 2026, Race 7 STK 1 mile $100,000 Fillies 2 yo Dirt FT Manee Midnight Storm - Chao Chom Big Blast Mr. Big - Altoon Miss Mo Brown Mo Forza - Miss Ginger View Details Watch Replay View Stakes Recap"
-    },
-    {
-      "title": "Los Alamitos Race Course, Race 2, MSW",
-      "details": "Los Alamitos Race Course, Race 2, MSW LOS ALAMITOS RACE COURSE , Sunday, December 06, 2026, Race 2 MSW 6 furlongs $50,000 Fillies 2 yo Dirt FT Fire's Makin'a Run Straight Fire - Bella Mia Divine Kismet Clubhouse Ride - Wild Caroline Sacred Motion Om - Khun Dots Varon View Details Watch Replay"
-    },
-    {
-      "title": "Los Alamitos Race Course, Race 1, AOC",
-      "details": "Los Alamitos Race Course, Race 1, AOC LOS ALAMITOS RACE COURSE , Sunday, December 06, 2026, Race 1 AOC 1 mile $52,000 Fillies and Mares 3 yo's up Dirt FT Shared Future Twirling Candy - Shaaraat Lady Mendelssohn Mendelssohn - Ringmistress Nanci Griffith Tough Sunday - Bodes Well View Details Watch Replay"
     }
   ]
 }
