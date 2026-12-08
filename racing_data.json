@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 08, 2026 - 03:00 AM",
+  "last_updated": "December 08, 2026 - 05:00 AM",
   "year": 2026,
   "races": [
     {
@@ -9,7 +9,7 @@
       "grade": "Stakes",
       "dist": "7 furlongs (Dirt)",
       "purse": "$75,000",
-      "date": "12/8",
+      "date": "Today",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -21,7 +21,7 @@
       "grade": "Stakes",
       "dist": "7 furlongs (Dirt)",
       "purse": "$75,000",
-      "date": "12/8",
+      "date": "Today",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -485,14 +485,6 @@
     {
       "title": "Zia Park, Race 2, MSW",
       "details": "Zia Park, Race 2, MSW Zia Park , Monday, December 07, 2026, Race 2 MSW 6 furlongs $45,000 2 yo Dirt FT Probably Not Improbable - Cecile's Chapter Logiesonthecorner Life Is Good - Miss J McKay Arizona Rocks Maclean's Music - Arizona Sun View Details"
-    },
-    {
-      "title": "Belmont Park, Race 9, STR",
-      "details": "Belmont Park, Race 9, STR Belmont Park , Sunday, December 06, 2026, Race 9 STR 6 furlongs $75,000 3 yo's up Dirt FT Math Tutor Algorithms - Comare Tiger Rocket Munnings - Into Chocolate Holster Gun Runner - Classy Dancer View Details Watch Replay"
-    },
-    {
-      "title": "Comely S. (G3)",
-      "details": "Comely S. (G3) Belmont Park , Sunday, December 06, 2026, Race 8 STK 1 1/8 miles $200,000 Fillies 3 yo Dirt FT Atropa Into Mischief - Bellera Ms Sophistication Into Mischief - Divine Elegance Tap to Open Tapit - I'll Take Charge View Details Watch Replay View Stakes Recap"
     }
   ]
 }
