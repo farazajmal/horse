@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 08, 2026 - 09:01 PM",
+  "last_updated": "December 08, 2026 - 11:00 PM",
   "year": 2026,
   "races": [
     {
@@ -214,6 +214,18 @@
       "dist": "6 1/2 furlongs (Dirt)",
       "purse": "$100,000",
       "date": "12/14",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Lea County S.",
+      "raw_name": "Lea County S.",
+      "track": "Zia Park",
+      "grade": "Stakes",
+      "dist": "6 1/2 furlongs (Dirt)",
+      "purse": "$100,000",
+      "date": "12/15",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -451,6 +463,14 @@
       "details": "Mahoning Valley Racecourse, Race 4, ALW MAHONING VALLEY RACECOURSE , Tuesday, December 08, 2026, Race 4 ALW 1 mile $30,300 3 yo's up Dirt MY Rhythm 'n Blues Maclean's Music - Miss Katie Bug Moreau Speightstown - Art Director Extradition Gun Runner - If Not For Her View Details"
     },
     {
+      "title": "Imply S.",
+      "details": "Imply S. Parx Racing , Tuesday, December 08, 2026, Race 9 STK 7 furlongs $75,000 Fillies 3 yo Dirt FT Remembrall Practical Joke - Emerald Bracelet Presenceisapresent Uptowncharlybrown - Dahteste Divine Seeker Divining Rod - Pursuit of Lute View Details"
+    },
+    {
+      "title": "Prince Lucky S. (BT)",
+      "details": "Prince Lucky S. (BT) Parx Racing , Tuesday, December 08, 2026, Race 8 STK 7 furlongs $75,000 3 yo Dirt FT Red Zone Runner Practical Joke - Look Deep Wave Rider Blofeld - Aquatint Nikki's Charm Weigelia - Nikki's Bad View Details"
+    },
+    {
       "title": "Parx Racing, Race 5, MSW",
       "details": "Parx Racing, Race 5, MSW Parx Racing , Tuesday, December 08, 2026, Race 5 MSW 1 mile $50,000 2 yo Dirt GD Third Bite Goldencents - Disco Deja Vu John of Patmos Maximum Security - My Girl Corey Bishops Gate Improbable - Bouquet of Roses View Details"
     },
@@ -485,14 +505,6 @@
     {
       "title": "Zia Park, Race 9, AOC",
       "details": "Zia Park, Race 9, AOC Zia Park , Monday, December 07, 2026, Race 9 AOC 1 mile $55,000 3 yo's up Dirt FT Go Go Boss Street Boss - Go Go Lolo Skate Away Good Magic - Ceeme Run Wild Ten Figures Hard Spun - Run Zippy Run View Details"
-    },
-    {
-      "title": "Zia Park, Race 8, AOC",
-      "details": "Zia Park, Race 8, AOC Zia Park , Monday, December 07, 2026, Race 8 AOC 5 1/2 furlongs $64,000 3 yo's up Dirt FT Sambas Mark Marking - Samba Queen Hold My Scotch Sway Away - Wickedly Sweet M L's Sportscaster Sporting Chance - Mara Lena View Details"
-    },
-    {
-      "title": "Zia Park, Race 7, AOC",
-      "details": "Zia Park, Race 7, AOC Zia Park , Monday, December 07, 2026, Race 7 AOC 6 1/2 furlongs $62,500 3 yo's up Dirt FT Holiday Pay Awesome Slew - Dreaminofauntantil Remember Big Jim Medaglia d'Oro - Mayla Gunflash Gun Runner - Flashy Campaign View Details"
     }
   ]
 }
