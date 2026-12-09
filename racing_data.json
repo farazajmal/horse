@@ -1,31 +1,7 @@
 {
-  "last_updated": "December 09, 2026 - 03:00 AM",
+  "last_updated": "December 09, 2026 - 05:00 AM",
   "year": 2026,
   "races": [
-    {
-      "name": "Prince Lucky S.",
-      "raw_name": "Prince Lucky S.",
-      "track": "Parx Racing",
-      "grade": "Stakes",
-      "dist": "7 furlongs (Dirt)",
-      "purse": "$75,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Imply S.",
-      "raw_name": "Imply S.",
-      "track": "Parx Racing",
-      "grade": "Stakes",
-      "dist": "7 furlongs (Dirt)",
-      "purse": "$75,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
     {
       "name": "Magic City Classic S.",
       "raw_name": "Magic City Classic S.",
@@ -489,22 +465,6 @@
     {
       "title": "Zia Park, Race 10, ALW",
       "details": "Zia Park, Race 10, ALW Zia Park , Tuesday, December 08, 2026, Race 10 ALW 6 furlongs $67,000 Fillies and Mares 3 yo's up Dirt FT Mark's Sassy Girl Marking - Waltzing Attila Hallie's Gal Punctuate - Sa Moken Alarm Shez Punctual Punctuate - Dawn Is Affirmed View Details"
-    },
-    {
-      "title": "Mountaineer, Race 5, MSW",
-      "details": "Mountaineer, Race 5, MSW Mountaineer Race Track And Gaming Resort , Monday, December 07, 2026, Race 5 MSW 5 furlongs $19,000 2 yo Dirt MY Bet a Fortune Unbridled Energy - Sky Fortune You Send Me Dialed In - Ode to Sami Birthday Reminder Unbridled Energy - Boucan View Details Watch Replay"
-    },
-    {
-      "title": "Mahoning Valley Racecourse, Race 8, ALW",
-      "details": "Mahoning Valley Racecourse, Race 8, ALW MAHONING VALLEY RACECOURSE , Monday, December 07, 2026, Race 8 ALW 6 furlongs $36,200 3 yo's up Dirt SY Rico Suave Cupid - Dark Darling Killa Creed Jimmy Creed - Moon Date Mor Stormy Mor Spirit - Stormy Justice View Details"
-    },
-    {
-      "title": "Mahoning Valley Racecourse, Race 7, ALW",
-      "details": "Mahoning Valley Racecourse, Race 7, ALW MAHONING VALLEY RACECOURSE , Monday, December 07, 2026, Race 7 ALW 6 furlongs $30,300 Fillies and Mares 3 yo's up Dirt SY Silent Rule Street Boss - Modern Lady Vespera Volatile - Anyday The Sweaty Fox Bal a Bali (BRZ) - Conquest Razor View Details"
-    },
-    {
-      "title": "Mahoning Valley Racecourse, Race 1, ALW",
-      "details": "Mahoning Valley Racecourse, Race 1, ALW MAHONING VALLEY RACECOURSE , Monday, December 07, 2026, Race 1 ALW 6 furlongs $26,400 Fillies and Mares 3 yo's up Dirt SY Cinderbella Mendelssohn - Giddy Up El Barrio Essential Quality - Spanish Harlem Jammer Insurance Kitten's Joy - Boos (FR) View Details"
     }
   ]
 }
