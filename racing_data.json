@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 10, 2026 - 01:00 AM",
+  "last_updated": "December 10, 2026 - 03:00 AM",
   "year": 2026,
   "races": [
     {
@@ -435,6 +435,18 @@
   ],
   "recent_results": [
     {
+      "title": "Charles Town, Race 4, ALW",
+      "details": "Charles Town, Race 4, ALW Charles Town Races Slots , Wednesday, December 09, 2026, Race 4 ALW 4 1/2 furlongs $38,900 3 yo's up Dirt FT Showstopper Copper Air Force Blue - Santin's Anna Duncan Idaho Fiber Sonde - Holy Pow Wow Kosher Cowboy Conveyance - Hickory Heifer View Details Watch Replay"
+    },
+    {
+      "title": "Delta Downs, Race 7, AOC",
+      "details": "Delta Downs, Race 7, AOC Delta Downs , Wednesday, December 09, 2026, Race 7 AOC 7 furlongs $36,000 3 yo's up Dirt FT Field Study Maxfield - Sea of Blue Established Constitution - Ithinkisawapudycat Black Iron Constitution - Tizsomthingspecial View Details Watch Replay"
+    },
+    {
+      "title": "Delta Downs, Race 6, MSW",
+      "details": "Delta Downs, Race 6, MSW Delta Downs , Wednesday, December 09, 2026, Race 6 MSW 7 furlongs $35,000 Fillies 2 yo Dirt FT Lets Get the Muney Munnings - Thrilled Little Miss Mo Mo Tom - Littlestone Zarianzaeli Dialed In - Fortune Candy View Details Watch Replay"
+    },
+    {
       "title": "Mahoning Valley Racecourse, Race 8, MSW",
       "details": "Mahoning Valley Racecourse, Race 8, MSW MAHONING VALLEY RACECOURSE , Wednesday, December 09, 2026, Race 8 MSW 5 1/2 furlongs $24,300 3, 4, 5 6 yo's Dirt GD My Friend Wilson Good Samaritan - Crossed Exodus Not This Time - Moon Medal Usain Th (URU) T. H. Approval - Nothing Hill Lp (URU) View Details"
     },
@@ -463,6 +475,10 @@
       "details": "Parx Racing, Race 5, MCL Parx Racing , Wednesday, December 09, 2026, Race 5 MCL 1 mile $32,000 Fillies 2 yo Dirt FT Seismic Shift Epicenter - Mema Minxzmajestkmystic Tom's d'Etat - Extrasexyexotkminx Northlondonforever Maximus Mischief - Lassie's Map View Details Watch Replay"
     },
     {
+      "title": "Remington Park, Race 5, MSW",
+      "details": "Remington Park, Race 5, MSW Remington Park , Wednesday, December 09, 2026, Race 5 MSW 5 1/2 furlongs $38,000 3, 4, 5 yo's Dirt FT Balboa Drive Cloud Computing - Colarful Song Engine Ninety Nine Wilburn - Dixie Dusk Lead Changer Blueskiesnrainbows - Zip N Bayou View Details Watch Replay"
+    },
+    {
       "title": "Tampa Bay Downs, Race 6, AOC",
       "details": "Tampa Bay Downs, Race 6, AOC Tampa Bay Downs , Wednesday, December 09, 2026, Race 6 AOC 6 furlongs $57,000 3 yo's up Dirt FT Vasa Preservationist - Limitless My Boy Star Bucchero - My Sarasota Star Rainbow's Pride Uncaptured - Circular Rainbow View Details Watch Replay"
     },
@@ -475,24 +491,8 @@
       "details": "Tampa Bay Downs, Race 1, MSW Tampa Bay Downs , Wednesday, December 09, 2026, Race 1 MSW 1 mile 40 Yards $56,000 2 yo Dirt FT Articulated Speaker's Corner - Calamity Jane Squadron Maxfield - Youcan'tcatchme Six Stitches Caracaro - Snooki View Details Watch Replay"
     },
     {
-      "title": "Turfway Park, Race 1, MCL",
-      "details": "Turfway Park, Race 1, MCL Turfway Park , Wednesday, December 09, 2026, Race 1 MCL 6 furlongs $39,600 2 yo All Weather Track FT Hezatapitfast Tapiture - Shezahotmama Night Knight Authentic - Dontpushyourluck Informer Corniche - Triangle Park View Details"
-    },
-    {
-      "title": "Mountaineer, Race 7, MSW",
-      "details": "Mountaineer, Race 7, MSW Mountaineer Race Track And Gaming Resort , Tuesday, December 08, 2026, Race 7 MSW 6 furlongs $19,000 Fillies and Mares 3, 4, 5 6 yo's Dirt GD Attractive Soul Cal Nation - Soul Purpose Luna Anna Cal Nation - Montana Anna Peppa's Pride Gunnevera - Funny Pepper View Details Watch Replay"
-    },
-    {
-      "title": "Mountaineer, Race 6, ALW",
-      "details": "Mountaineer, Race 6, ALW Mountaineer Race Track And Gaming Resort , Tuesday, December 08, 2026, Race 6 ALW 4 1/2 furlongs $22,000 3 yo's up Dirt GD Bourbon Curiosity Tom's d'Etat - Tashiara Midnight Show Army Mule - Silver At Midnight Yes I Am Free Uncaptured - Yes It's Valid View Details Watch Replay"
-    },
-    {
-      "title": "Mountaineer, Race 3, AOC",
-      "details": "Mountaineer, Race 3, AOC Mountaineer Race Track And Gaming Resort , Tuesday, December 08, 2026, Race 3 AOC 6 furlongs $21,000 3 yo's up Dirt GD Saint Goar Liaison - Family Business Playing for Keeps Dark Kestrel - Buckler You Bet a Fortune Unbridled Energy - Sky Fortune View Details Watch Replay"
-    },
-    {
-      "title": "Mahoning Valley Racecourse, Race 8, ALW",
-      "details": "Mahoning Valley Racecourse, Race 8, ALW MAHONING VALLEY RACECOURSE , Tuesday, December 08, 2026, Race 8 ALW 6 furlongs $33,700 3 yo's up Dirt MY Estoico Goldencents - Cape Fog Leftitforyou Enticed - Poco Uno Happycastle Runhappy - Reachforthecastle View Details"
+      "title": "Turfway Park, Race 7, MSW",
+      "details": "Turfway Park, Race 7, MSW Turfway Park , Wednesday, December 09, 2026, Race 7 MSW 6 furlongs $100,000 Fillies and Mares 3 yo's up All Weather Track FT Ralley to Me Street Boss - Bella Bailar Allison Avenue Yaupon - Bankruptonthebeach Fleeting Moon Beau Liam - Fleeting Glimpse View Details"
     }
   ]
 }
