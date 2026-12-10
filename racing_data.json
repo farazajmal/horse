@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 09, 2026 - 11:00 PM",
+  "last_updated": "December 10, 2026 - 01:00 AM",
   "year": 2026,
   "races": [
     {
@@ -117,6 +117,18 @@
       "grade": "Stakes",
       "dist": "1 1/16 miles (Turf)",
       "purse": "$125,000",
+      "date": "12/12",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Los Alamitos Futurity (G2)",
+      "raw_name": "Los Alamitos Futurity (G2)",
+      "track": "LOS ALAMITOS RACE COURSE",
+      "grade": "Grade 2",
+      "dist": "1 1/16 miles (Dirt)",
+      "purse": "$200,000",
       "date": "12/12",
       "country": "USA",
       "flag": "🇺🇸",
@@ -436,31 +448,35 @@
     },
     {
       "title": "Parx Racing, Race 9, AOC",
-      "details": "Parx Racing, Race 9, AOC Parx Racing , Wednesday, December 09, 2026, Race 9 AOC 6 1/2 furlongs $52,000 3 yo's up Dirt FT Charbonnay Mineshaft - Bootsy's Hadenough Zeus' War Dialed In - First Tomoe Trotsky Empire Way - Alpine Echo View Details"
+      "details": "Parx Racing, Race 9, AOC Parx Racing , Wednesday, December 09, 2026, Race 9 AOC 6 1/2 furlongs $52,000 3 yo's up Dirt FT Charbonnay Mineshaft - Bootsy's Hadenough Zeus' War Dialed In - First Tomoe Trotsky Empire Way - Alpine Echo View Details Watch Replay"
     },
     {
       "title": "Parx Racing, Race 8, ALW",
-      "details": "Parx Racing, Race 8, ALW Parx Racing , Wednesday, December 09, 2026, Race 8 ALW 1 mile 70 Yards $50,000 3 yo's up Dirt FT Wish Carefully Mitole - Forgiveness Cody Pass Warrior's Reward - Laurella Bebedouro Fed Biz - Love 'n' Happiness (BRZ) View Details"
+      "details": "Parx Racing, Race 8, ALW Parx Racing , Wednesday, December 09, 2026, Race 8 ALW 1 mile 70 Yards $50,000 3 yo's up Dirt FT Wish Carefully Mitole - Forgiveness Cody Pass Warrior's Reward - Laurella Bebedouro Fed Biz - Love 'n' Happiness (BRZ) View Details Watch Replay"
     },
     {
       "title": "Parx Racing, Race 7, ALW",
-      "details": "Parx Racing, Race 7, ALW Parx Racing , Wednesday, December 09, 2026, Race 7 ALW 1 mile 70 Yards $61,000 3 yo's up Dirt FT Quaker City Tiz the Law - Rock Me Mama Our Notion Great Notion - Line of Music L Golden Boy Weigelia - Special Included View Details"
+      "details": "Parx Racing, Race 7, ALW Parx Racing , Wednesday, December 09, 2026, Race 7 ALW 1 mile 70 Yards $61,000 3 yo's up Dirt FT Quaker City Tiz the Law - Rock Me Mama Our Notion Great Notion - Line of Music L Golden Boy Weigelia - Special Included View Details Watch Replay"
     },
     {
       "title": "Parx Racing, Race 5, MCL",
-      "details": "Parx Racing, Race 5, MCL Parx Racing , Wednesday, December 09, 2026, Race 5 MCL 1 mile $32,000 Fillies 2 yo Dirt FT Seismic Shift Epicenter - Mema Minxzmajestkmystic Tom's d'Etat - Extrasexyexotkminx Northlondonforever Maximus Mischief - Lassie's Map View Details"
+      "details": "Parx Racing, Race 5, MCL Parx Racing , Wednesday, December 09, 2026, Race 5 MCL 1 mile $32,000 Fillies 2 yo Dirt FT Seismic Shift Epicenter - Mema Minxzmajestkmystic Tom's d'Etat - Extrasexyexotkminx Northlondonforever Maximus Mischief - Lassie's Map View Details Watch Replay"
     },
     {
       "title": "Tampa Bay Downs, Race 6, AOC",
-      "details": "Tampa Bay Downs, Race 6, AOC Tampa Bay Downs , Wednesday, December 09, 2026, Race 6 AOC 6 furlongs $57,000 3 yo's up Dirt FT Vasa Preservationist - Limitless My Boy Star Bucchero - My Sarasota Star Rainbow's Pride Uncaptured - Circular Rainbow View Details"
+      "details": "Tampa Bay Downs, Race 6, AOC Tampa Bay Downs , Wednesday, December 09, 2026, Race 6 AOC 6 furlongs $57,000 3 yo's up Dirt FT Vasa Preservationist - Limitless My Boy Star Bucchero - My Sarasota Star Rainbow's Pride Uncaptured - Circular Rainbow View Details Watch Replay"
     },
     {
       "title": "Tampa Bay Downs, Race 3, AOC",
-      "details": "Tampa Bay Downs, Race 3, AOC Tampa Bay Downs , Wednesday, December 09, 2026, Race 3 AOC 6 furlongs $57,500 Fillies and Mares 3 yo's up Dirt FT She's a Gamer Game Winner - Funny Feeling Ninia Adios Charlie - Three Socks One Bombacha Veloz (CHI) Good Samaritan - Aun Asi (CHI) View Details"
+      "details": "Tampa Bay Downs, Race 3, AOC Tampa Bay Downs , Wednesday, December 09, 2026, Race 3 AOC 6 furlongs $57,500 Fillies and Mares 3 yo's up Dirt FT She's a Gamer Game Winner - Funny Feeling Ninia Adios Charlie - Three Socks One Bombacha Veloz (CHI) Good Samaritan - Aun Asi (CHI) View Details Watch Replay"
     },
     {
       "title": "Tampa Bay Downs, Race 1, MSW",
-      "details": "Tampa Bay Downs, Race 1, MSW Tampa Bay Downs , Wednesday, December 09, 2026, Race 1 MSW 1 mile 40 Yards $56,000 2 yo Dirt FT Articulated Speaker's Corner - Calamity Jane Squadron Maxfield - Youcan'tcatchme Six Stitches Caracaro - Snooki View Details"
+      "details": "Tampa Bay Downs, Race 1, MSW Tampa Bay Downs , Wednesday, December 09, 2026, Race 1 MSW 1 mile 40 Yards $56,000 2 yo Dirt FT Articulated Speaker's Corner - Calamity Jane Squadron Maxfield - Youcan'tcatchme Six Stitches Caracaro - Snooki View Details Watch Replay"
+    },
+    {
+      "title": "Turfway Park, Race 1, MCL",
+      "details": "Turfway Park, Race 1, MCL Turfway Park , Wednesday, December 09, 2026, Race 1 MCL 6 furlongs $39,600 2 yo All Weather Track FT Hezatapitfast Tapiture - Shezahotmama Night Knight Authentic - Dontpushyourluck Informer Corniche - Triangle Park View Details"
     },
     {
       "title": "Mountaineer, Race 7, MSW",
@@ -477,10 +493,6 @@
     {
       "title": "Mahoning Valley Racecourse, Race 8, ALW",
       "details": "Mahoning Valley Racecourse, Race 8, ALW MAHONING VALLEY RACECOURSE , Tuesday, December 08, 2026, Race 8 ALW 6 furlongs $33,700 3 yo's up Dirt MY Estoico Goldencents - Cape Fog Leftitforyou Enticed - Poco Uno Happycastle Runhappy - Reachforthecastle View Details"
-    },
-    {
-      "title": "Mahoning Valley Racecourse, Race 7, ALW",
-      "details": "Mahoning Valley Racecourse, Race 7, ALW MAHONING VALLEY RACECOURSE , Tuesday, December 08, 2026, Race 7 ALW 6 furlongs $26,400 3 yo's up Dirt MY Little Vaquero Graydar - Ursoky Rocket Dragon Kantharos - Ride to Houston Excitement National Flag - Elated View Details"
     }
   ]
 }
