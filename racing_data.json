@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 10, 2026 - 07:00 PM",
+  "last_updated": "December 10, 2026 - 09:00 PM",
   "year": 2026,
   "races": [
     {
@@ -459,8 +459,28 @@
   ],
   "recent_results": [
     {
+      "title": "Belmont Park, Race 4, MCL",
+      "details": "Belmont Park, Race 4, MCL Belmont Park , Thursday, December 10, 2026, Race 4 MCL 1 1/16 miles $51,000 Fillies and Mares 3 yo's up All Weather Track FT Quell Jimmy Creed - Quietude The Gael Gun Runner - Pantsonfire (IRE) Raynham Hall Independence Hall - Cloud Jumper View Details"
+    },
+    {
+      "title": "Belmont Park, Race 3, MSW",
+      "details": "Belmont Park, Race 3, MSW Belmont Park , Thursday, December 10, 2026, Race 3 MSW 5 1/2 furlongs $85,000 Fillies 2 yo All Weather Track FT A Little Sexy Constitution - Too Sexy Watergate Leofric - Old Harbor It'sjamesafternine Honest Mischief - Dyna Vision View Details"
+    },
+    {
+      "title": "Belmont Park, Race 2, STR",
+      "details": "Belmont Park, Race 2, STR Belmont Park , Thursday, December 10, 2026, Race 2 STR 1 1/16 miles $60,000 3 yo's up All Weather Track FT Smilensaycheese Solomini - Picture Day Classic Commander Classic Empire - Giulia Ammannati Joe West Destin - Belongs to Dixie View Details"
+    },
+    {
       "title": "Belmont Park, Race 1, MCL",
       "details": "Belmont Park, Race 1, MCL Belmont Park , Thursday, December 10, 2026, Race 1 MCL 6 furlongs $51,000 Fillies and Mares 3 yo's up All Weather Track FT Zinaida Charlatan - Midnight Treasure Sparks Will Fly Mitole - Turn and Bern Amended Dreamer Constitution - Windmill View Details"
+    },
+    {
+      "title": "Fair Grounds, Race 3, MSW",
+      "details": "Fair Grounds, Race 3, MSW Fair Grounds , Thursday, December 10, 2026, Race 3 MSW 1 mile $52,000 Fillies 2 yo Dirt GD Pound of Music Pound for Pound - Runpeggyrun Rosie's Getaway Maximum Security - Al's Rosie Persuasion Enticed - Tap Dance Star View Details"
+    },
+    {
+      "title": "Mahoning Valley Racecourse, Race 6, ALW",
+      "details": "Mahoning Valley Racecourse, Race 6, ALW MAHONING VALLEY RACECOURSE , Thursday, December 10, 2026, Race 6 ALW 6 furlongs $25,900 Fillies and Mares 3 yo's up Dirt FT Miss Elecktra Jimmy Creed - Force of Passion Hot Cocoa Chance It - Edrei Pounds in Town Mo Town - Pounds to Pennies View Details"
     },
     {
       "title": "Mahoning Valley Racecourse, Race 2, ALW",
@@ -497,26 +517,6 @@
     {
       "title": "Mahoning Valley Racecourse, Race 7, ALW",
       "details": "Mahoning Valley Racecourse, Race 7, ALW MAHONING VALLEY RACECOURSE , Wednesday, December 09, 2026, Race 7 ALW 6 furlongs $25,900 Fillies and Mares 3 yo's up Dirt GD Bend My Ear Charlatan - Lucky Cover Sang Klimt - Capri Song High Dollar Dolly Runhappy - Tryon Summer View Details"
-    },
-    {
-      "title": "Mahoning Valley Racecourse, Race 3, MSW",
-      "details": "Mahoning Valley Racecourse, Race 3, MSW MAHONING VALLEY RACECOURSE , Wednesday, December 09, 2026, Race 3 MSW 6 furlongs $24,300 Fillies and Mares 3, 4, 5 6 yo's Dirt GD Over There Maclean's Music - The War Department Funny Twist Good Magic - Funny Valentine Princess Honor Curlin's Honor - Mucho Princess View Details"
-    },
-    {
-      "title": "Parx Racing, Race 9, AOC",
-      "details": "Parx Racing, Race 9, AOC Parx Racing , Wednesday, December 09, 2026, Race 9 AOC 6 1/2 furlongs $52,000 3 yo's up Dirt FT Charbonnay Mineshaft - Bootsy's Hadenough Zeus' War Dialed In - First Tomoe Trotsky Empire Way - Alpine Echo View Details Watch Replay"
-    },
-    {
-      "title": "Parx Racing, Race 8, ALW",
-      "details": "Parx Racing, Race 8, ALW Parx Racing , Wednesday, December 09, 2026, Race 8 ALW 1 mile 70 Yards $50,000 3 yo's up Dirt FT Wish Carefully Mitole - Forgiveness Cody Pass Warrior's Reward - Laurella Bebedouro Fed Biz - Love 'n' Happiness (BRZ) View Details Watch Replay"
-    },
-    {
-      "title": "Parx Racing, Race 7, ALW",
-      "details": "Parx Racing, Race 7, ALW Parx Racing , Wednesday, December 09, 2026, Race 7 ALW 1 mile 70 Yards $61,000 3 yo's up Dirt FT Quaker City Tiz the Law - Rock Me Mama Our Notion Great Notion - Line of Music L Golden Boy Weigelia - Special Included View Details Watch Replay"
-    },
-    {
-      "title": "Parx Racing, Race 5, MCL",
-      "details": "Parx Racing, Race 5, MCL Parx Racing , Wednesday, December 09, 2026, Race 5 MCL 1 mile $32,000 Fillies 2 yo Dirt FT Seismic Shift Epicenter - Mema Minxzmajestkmystic Tom's d'Etat - Extrasexyexotkminx Northlondonforever Maximus Mischief - Lassie's Map View Details Watch Replay"
     }
   ]
 }
