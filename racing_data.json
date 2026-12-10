@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 10, 2026 - 05:00 PM",
+  "last_updated": "December 10, 2026 - 07:00 PM",
   "year": 2026,
   "races": [
     {
@@ -214,6 +214,30 @@
       "dist": "6 1/2 furlongs (Dirt)",
       "purse": "$100,000",
       "date": "12/15",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Joshua Radosevich Memorial S.",
+      "raw_name": "Joshua Radosevich Memorial S.",
+      "track": "MAHONING VALLEY RACECOURSE",
+      "grade": "Stakes",
+      "dist": "6 furlongs (Dirt)",
+      "purse": "$75,000",
+      "date": "12/16",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Bobbie Bricker Memorial S.",
+      "raw_name": "Bobbie Bricker Memorial S.",
+      "track": "MAHONING VALLEY RACECOURSE",
+      "grade": "Stakes",
+      "dist": "1 mile 70 Yards (Dirt)",
+      "purse": "$75,000",
+      "date": "12/16",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -435,6 +459,14 @@
   ],
   "recent_results": [
     {
+      "title": "Belmont Park, Race 1, MCL",
+      "details": "Belmont Park, Race 1, MCL Belmont Park , Thursday, December 10, 2026, Race 1 MCL 6 furlongs $51,000 Fillies and Mares 3 yo's up All Weather Track FT Zinaida Charlatan - Midnight Treasure Sparks Will Fly Mitole - Turn and Bern Amended Dreamer Constitution - Windmill View Details"
+    },
+    {
+      "title": "Mahoning Valley Racecourse, Race 2, ALW",
+      "details": "Mahoning Valley Racecourse, Race 2, ALW MAHONING VALLEY RACECOURSE , Thursday, December 10, 2026, Race 2 ALW 6 furlongs $25,900 3 yo's up Dirt GD Nacua Core Beliefs - Shop Girl Poetic Words Game Winner - Poetic Out Flat Flatter - Letter Storm View Details"
+    },
+    {
       "title": "Charles Town, Race 8, ALW",
       "details": "Charles Town, Race 8, ALW Charles Town Races Slots , Wednesday, December 09, 2026, Race 8 ALW 7 furlongs $34,100 3 yo's up Dirt FT Kiss the Ring Street Boss - Zarella Explosive Love Volatile - Last True Love J J's Ranger Oscar Performance - Blue Collar View Details Watch Replay"
     },
@@ -485,14 +517,6 @@
     {
       "title": "Parx Racing, Race 5, MCL",
       "details": "Parx Racing, Race 5, MCL Parx Racing , Wednesday, December 09, 2026, Race 5 MCL 1 mile $32,000 Fillies 2 yo Dirt FT Seismic Shift Epicenter - Mema Minxzmajestkmystic Tom's d'Etat - Extrasexyexotkminx Northlondonforever Maximus Mischief - Lassie's Map View Details Watch Replay"
-    },
-    {
-      "title": "Remington Park, Race 7, ALW",
-      "details": "Remington Park, Race 7, ALW Remington Park , Wednesday, December 09, 2026, Race 7 ALW 6 furlongs $40,000 Fillies and Mares 3 yo's up Dirt FT Eireann Flat Out - Colombe So Jacksann Wilburn - So What Lanaluah Beau Liam - Stella Grace View Details Watch Replay"
-    },
-    {
-      "title": "Remington Park, Race 5, MSW",
-      "details": "Remington Park, Race 5, MSW Remington Park , Wednesday, December 09, 2026, Race 5 MSW 5 1/2 furlongs $38,000 3, 4, 5 yo's Dirt FT Balboa Drive Cloud Computing - Colarful Song Engine Ninety Nine Wilburn - Dixie Dusk Lead Changer Blueskiesnrainbows - Zip N Bayou View Details Watch Replay"
     }
   ]
 }
