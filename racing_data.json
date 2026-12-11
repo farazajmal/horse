@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 11, 2026 - 05:00 PM",
+  "last_updated": "December 11, 2026 - 07:00 PM",
   "year": 2026,
   "races": [
     {
@@ -483,6 +483,14 @@
   ],
   "recent_results": [
     {
+      "title": "Belmont Park, Race 2, AOC",
+      "details": "Belmont Park, Race 2, AOC Belmont Park , Friday, December 11, 2026, Race 2 AOC 1 5/8 miles $87,000 Fillies and Mares 3 yo's up All Weather Track FT Purloin Arrogate - Smooth Path Kiamba (IRE) Australia (GB) - Kikonga (GB) Lendalfoot Galawi (IRE) - My Mischief View Details"
+    },
+    {
+      "title": "Belmont Park, Race 1, MSW",
+      "details": "Belmont Park, Race 1, MSW Belmont Park , Friday, December 11, 2026, Race 1 MSW 5 1/2 furlongs $85,000 Fillies 2 yo All Weather Track FT Aerial Affair Flightline - Love Contract Mysticious Mitole - Kit Keller Performance Art Oscar Performance - Slip Sliding Away View Details"
+    },
+    {
       "title": "Belmont Park, Race 8, MCL",
       "details": "Belmont Park, Race 8, MCL Belmont Park , Thursday, December 10, 2026, Race 8 MCL 6 furlongs $51,000 3 yo's up All Weather Track FT My Munny Talks Munnings - Mirapoix Snickery Knicks Go - Spring Elusion Rocolino Bustin Stones - Alexacrat View Details Watch Replay"
     },
@@ -533,14 +541,6 @@
     {
       "title": "Fair Grounds, Race 5, AOC",
       "details": "Fair Grounds, Race 5, AOC Fair Grounds , Thursday, December 10, 2026, Race 5 AOC 1 mile $54,000 3 yo's up Dirt FT Daddy's Code Whence - My Hopes On You Wherethehitsare Mitole - Seaside Candy Cajun Moviestar Astrology - Rich Rezultz View Details"
-    },
-    {
-      "title": "Fair Grounds, Race 3, MSW",
-      "details": "Fair Grounds, Race 3, MSW Fair Grounds , Thursday, December 10, 2026, Race 3 MSW 1 mile $52,000 Fillies 2 yo Dirt GD Pound of Music Pound for Pound - Runpeggyrun Rosie's Getaway Maximum Security - Al's Rosie Persuasion Enticed - Tap Dance Star View Details"
-    },
-    {
-      "title": "Mahoning Valley Racecourse, Race 8, MSW",
-      "details": "Mahoning Valley Racecourse, Race 8, MSW MAHONING VALLEY RACECOURSE , Thursday, December 10, 2026, Race 8 MSW 5 1/2 furlongs $31,800 2 yo Dirt FT Cape Colombard Dominus - Pinotage Full of Malice Da Big Hoss - Callmebella Hoptown Tenkoz - Be Playful View Details"
     }
   ]
 }
