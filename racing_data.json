@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 10, 2026 - 11:00 PM",
+  "last_updated": "December 11, 2026 - 01:00 AM",
   "year": 2026,
   "races": [
     {
@@ -190,6 +190,18 @@
       "dist": "1 mile (All Weather Track)",
       "purse": "$250,000",
       "date": "12/12",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "King Glorious S.",
+      "raw_name": "King Glorious S.",
+      "track": "LOS ALAMITOS RACE COURSE",
+      "grade": "Stakes",
+      "dist": "1 mile (Dirt)",
+      "purse": "$100,000",
+      "date": "12/13",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -460,23 +472,27 @@
   "recent_results": [
     {
       "title": "Belmont Park, Race 8, MCL",
-      "details": "Belmont Park, Race 8, MCL Belmont Park , Thursday, December 10, 2026, Race 8 MCL 6 furlongs $51,000 3 yo's up All Weather Track FT My Munny Talks Munnings - Mirapoix Snickery Knicks Go - Spring Elusion Rocolino Bustin Stones - Alexacrat View Details"
+      "details": "Belmont Park, Race 8, MCL Belmont Park , Thursday, December 10, 2026, Race 8 MCL 6 furlongs $51,000 3 yo's up All Weather Track FT My Munny Talks Munnings - Mirapoix Snickery Knicks Go - Spring Elusion Rocolino Bustin Stones - Alexacrat View Details Watch Replay"
     },
     {
       "title": "Belmont Park, Race 4, MCL",
-      "details": "Belmont Park, Race 4, MCL Belmont Park , Thursday, December 10, 2026, Race 4 MCL 1 1/16 miles $51,000 Fillies and Mares 3 yo's up All Weather Track FT Quell Jimmy Creed - Quietude The Gael Gun Runner - Pantsonfire (IRE) Raynham Hall Independence Hall - Cloud Jumper View Details"
+      "details": "Belmont Park, Race 4, MCL Belmont Park , Thursday, December 10, 2026, Race 4 MCL 1 1/16 miles $51,000 Fillies and Mares 3 yo's up All Weather Track FT Quell Jimmy Creed - Quietude The Gael Gun Runner - Pantsonfire (IRE) Raynham Hall Independence Hall - Cloud Jumper View Details Watch Replay"
     },
     {
       "title": "Belmont Park, Race 3, MSW",
-      "details": "Belmont Park, Race 3, MSW Belmont Park , Thursday, December 10, 2026, Race 3 MSW 5 1/2 furlongs $85,000 Fillies 2 yo All Weather Track FT A Little Sexy Constitution - Too Sexy Watergate Leofric - Old Harbor It'sjamesafternine Honest Mischief - Dyna Vision View Details"
+      "details": "Belmont Park, Race 3, MSW Belmont Park , Thursday, December 10, 2026, Race 3 MSW 5 1/2 furlongs $85,000 Fillies 2 yo All Weather Track FT A Little Sexy Constitution - Too Sexy Watergate Leofric - Old Harbor It'sjamesafternine Honest Mischief - Dyna Vision View Details Watch Replay"
     },
     {
       "title": "Belmont Park, Race 2, STR",
-      "details": "Belmont Park, Race 2, STR Belmont Park , Thursday, December 10, 2026, Race 2 STR 1 1/16 miles $60,000 3 yo's up All Weather Track FT Smilensaycheese Solomini - Picture Day Classic Commander Classic Empire - Giulia Ammannati Joe West Destin - Belongs to Dixie View Details"
+      "details": "Belmont Park, Race 2, STR Belmont Park , Thursday, December 10, 2026, Race 2 STR 1 1/16 miles $60,000 3 yo's up All Weather Track FT Smilensaycheese Solomini - Picture Day Classic Commander Classic Empire - Giulia Ammannati Joe West Destin - Belongs to Dixie View Details Watch Replay"
     },
     {
       "title": "Belmont Park, Race 1, MCL",
-      "details": "Belmont Park, Race 1, MCL Belmont Park , Thursday, December 10, 2026, Race 1 MCL 6 furlongs $51,000 Fillies and Mares 3 yo's up All Weather Track FT Zinaida Charlatan - Midnight Treasure Sparks Will Fly Mitole - Turn and Bern Amended Dreamer Constitution - Windmill View Details"
+      "details": "Belmont Park, Race 1, MCL Belmont Park , Thursday, December 10, 2026, Race 1 MCL 6 furlongs $51,000 Fillies and Mares 3 yo's up All Weather Track FT Zinaida Charlatan - Midnight Treasure Sparks Will Fly Mitole - Turn and Bern Amended Dreamer Constitution - Windmill View Details Watch Replay"
+    },
+    {
+      "title": "Delta Downs, Race 2, ALW",
+      "details": "Delta Downs, Race 2, ALW Delta Downs , Thursday, December 10, 2026, Race 2 ALW 7 furlongs $46,000 3 yo's up Dirt FT Tdzshininluckystar Star Guitar - Tdz Mandycorrienda Lee Street Lexitonian - Dragon Eyes Cajun Mitole Mitole - Cajun Flower View Details Watch Replay"
     },
     {
       "title": "Fair Grounds, Race 8, ALW",
@@ -503,20 +519,16 @@
       "details": "Mahoning Valley Racecourse, Race 2, ALW MAHONING VALLEY RACECOURSE , Thursday, December 10, 2026, Race 2 ALW 6 furlongs $25,900 3 yo's up Dirt GD Nacua Core Beliefs - Shop Girl Poetic Words Game Winner - Poetic Out Flat Flatter - Letter Storm View Details"
     },
     {
+      "title": "Turfway Park, Race 1, MCL",
+      "details": "Turfway Park, Race 1, MCL Turfway Park , Thursday, December 10, 2026, Race 1 MCL 1 1/16 miles $37,200 Fillies 2 yo All Weather Track FT Mahina Nights Blame - Southern Moon Callie's Dance Girvin - My Dawn Arcangela Bolt d'Oro - Galileo's Melody View Details"
+    },
+    {
       "title": "Charles Town, Race 8, ALW",
       "details": "Charles Town, Race 8, ALW Charles Town Races Slots , Wednesday, December 09, 2026, Race 8 ALW 7 furlongs $34,100 3 yo's up Dirt FT Kiss the Ring Street Boss - Zarella Explosive Love Volatile - Last True Love J J's Ranger Oscar Performance - Blue Collar View Details Watch Replay"
     },
     {
       "title": "Charles Town, Race 7, AOC",
       "details": "Charles Town, Race 7, AOC Charles Town Races Slots , Wednesday, December 09, 2026, Race 7 AOC 6 1/2 furlongs $35,200 3 yo's up Dirt FT Audible Storm Audible - Miss Henny Penny Logstradamus Jump Start - Thor's Daughter Zachamundo Creative Cause - Laugh N Yodel View Details Watch Replay"
-    },
-    {
-      "title": "Charles Town, Race 6, MSW",
-      "details": "Charles Town, Race 6, MSW Charles Town Races Slots , Wednesday, December 09, 2026, Race 6 MSW 6 1/2 furlongs $32,900 Fillies and Mares 3, 4, 5 6 yo's Dirt FT Contra Costa Astern (AUS) - Barbados Kitten Burnsbrighter Flameaway - I Got a Answer Stella's Candy Candygram - How Is My Girl View Details Watch Replay"
-    },
-    {
-      "title": "Charles Town, Race 4, ALW",
-      "details": "Charles Town, Race 4, ALW Charles Town Races Slots , Wednesday, December 09, 2026, Race 4 ALW 4 1/2 furlongs $38,900 3 yo's up Dirt FT Showstopper Copper Air Force Blue - Santin's Anna Duncan Idaho Fiber Sonde - Holy Pow Wow Kosher Cowboy Conveyance - Hickory Heifer View Details Watch Replay"
     }
   ]
 }
