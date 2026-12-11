@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 11, 2026 - 07:00 PM",
+  "last_updated": "December 11, 2026 - 09:00 PM",
   "year": 2026,
   "races": [
     {
@@ -265,6 +265,78 @@
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
+    },
+    {
+      "name": "Useeit S.",
+      "raw_name": "Useeit S.",
+      "track": "Remington Park",
+      "grade": "Stakes",
+      "dist": "1 mile (Dirt)",
+      "purse": "$50,000",
+      "date": "12/19",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Jim Thorpe H.",
+      "raw_name": "Jim Thorpe H.",
+      "track": "Remington Park",
+      "grade": "Stakes",
+      "dist": "1 mile (Dirt)",
+      "purse": "$50,000",
+      "date": "12/19",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Toby Keith S.",
+      "raw_name": "Toby Keith S.",
+      "track": "Remington Park",
+      "grade": "Stakes",
+      "dist": "1 mile (Dirt)",
+      "purse": "$75,000",
+      "date": "12/19",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "She's All In H.",
+      "raw_name": "She's All In H.",
+      "track": "Remington Park",
+      "grade": "Stakes",
+      "dist": "1 mile 70 Yards (Dirt)",
+      "purse": "$75,000",
+      "date": "12/19",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Jeffrey A. Hawk Memorial S.",
+      "raw_name": "Jeffrey A. Hawk Memorial S.",
+      "track": "Remington Park",
+      "grade": "Stakes",
+      "dist": "1 mile 70 Yards (Dirt)",
+      "purse": "$75,000",
+      "date": "12/19",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Remington Springboard Mile S.",
+      "raw_name": "Remington Springboard Mile S.",
+      "track": "Remington Park",
+      "grade": "Stakes",
+      "dist": "1 mile (Dirt)",
+      "purse": "$300,000",
+      "date": "12/19",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
     }
   ],
   "horses": [
@@ -483,12 +555,32 @@
   ],
   "recent_results": [
     {
+      "title": "Belmont Park, Race 5, MSW",
+      "details": "Belmont Park, Race 5, MSW Belmont Park , Friday, December 11, 2026, Race 5 MSW 1 1/16 miles $85,000 Fillies 2 yo All Weather Track FT Shared Services Vekoma - Sheza Rockstar Goose Quill Constitution - Smartly Agree Little Mo Better Uncle Mo - Aureum View Details"
+    },
+    {
+      "title": "Belmont Park, Race 4, MCL",
+      "details": "Belmont Park, Race 4, MCL Belmont Park , Friday, December 11, 2026, Race 4 MCL 1 1/16 miles $51,000 3 yo's up All Weather Track FT Big Frosty Big Brown - Sweet Frost Imperial Anthem Palace Malice - Irish Sweepstakes Bourboncentric Central Banker - Madame Bourbon View Details"
+    },
+    {
+      "title": "Belmont Park, Race 3, SOC",
+      "details": "Belmont Park, Race 3, SOC Belmont Park , Friday, December 11, 2026, Race 3 SOC 6 furlongs $70,000 2 yo All Weather Track FT Freedom Hall Independence Hall - Whispering Pines Worth Waiting For Charlatan - Brooks House Noble Raider (IRE) Persian Force (IRE) - Graunuaile (IRE) View Details"
+    },
+    {
       "title": "Belmont Park, Race 2, AOC",
       "details": "Belmont Park, Race 2, AOC Belmont Park , Friday, December 11, 2026, Race 2 AOC 1 5/8 miles $87,000 Fillies and Mares 3 yo's up All Weather Track FT Purloin Arrogate - Smooth Path Kiamba (IRE) Australia (GB) - Kikonga (GB) Lendalfoot Galawi (IRE) - My Mischief View Details"
     },
     {
       "title": "Belmont Park, Race 1, MSW",
       "details": "Belmont Park, Race 1, MSW Belmont Park , Friday, December 11, 2026, Race 1 MSW 5 1/2 furlongs $85,000 Fillies 2 yo All Weather Track FT Aerial Affair Flightline - Love Contract Mysticious Mitole - Kit Keller Performance Art Oscar Performance - Slip Sliding Away View Details"
+    },
+    {
+      "title": "Gulfstream Park, Race 7, MSW",
+      "details": "Gulfstream Park, Race 7, MSW Gulfstream Park , Friday, December 11, 2026, Race 7 MSW 6 furlongs $57,000 2 yo Dirt FT Big Dude Epicenter - Copper Quest Deputy Chief McKinzie - Boerne Tailbreezin Joke Practical Joke - Quantitativbreezin View Details"
+    },
+    {
+      "title": "Oaklawn Park, Race 3, STR",
+      "details": "Oaklawn Park, Race 3, STR Oaklawn Park , Friday, December 11, 2026, Race 3 STR 6 furlongs $58,000 3 yo's up Dirt FT Swung Instagrand - Queen's Gate Stone County Silver State - Goose Lemon Drop Ghazaaly Curlin - Transportation View Details"
     },
     {
       "title": "Belmont Park, Race 8, MCL",
@@ -521,26 +613,6 @@
     {
       "title": "Delta Downs, Race 8, MSW",
       "details": "Delta Downs, Race 8, MSW Delta Downs , Thursday, December 10, 2026, Race 8 MSW 6 1/2 furlongs $35,000 2 yo Dirt FT Cain Bridge Mo Donegal - Ms Dupree Anchors Away Midshipman - The Dove Kipster Drain the Clock - Kipley View Details Watch Replay"
-    },
-    {
-      "title": "Delta Downs, Race 7, ALW",
-      "details": "Delta Downs, Race 7, ALW Delta Downs , Thursday, December 10, 2026, Race 7 ALW 7 1/2 furlongs $45,000 Fillies and Mares 3 yo's up Dirt FT Mo Sky Mo Tom - Gloamingsky Inawinner Game Winner - Inaword Proton Kitty Protonico - W W American View Details Watch Replay"
-    },
-    {
-      "title": "Delta Downs, Race 6, ALW",
-      "details": "Delta Downs, Race 6, ALW Delta Downs , Thursday, December 10, 2026, Race 6 ALW 7 furlongs $45,000 3 yo's up Dirt FT Moonlight Max Aurelius Maximus - Moonlight Lover Maximus Amar Aurelius Maximus - Goodprofit Mogumbeaux Mo Tom - Fiftyshadesofnay View Details Watch Replay"
-    },
-    {
-      "title": "Delta Downs, Race 2, ALW",
-      "details": "Delta Downs, Race 2, ALW Delta Downs , Thursday, December 10, 2026, Race 2 ALW 7 furlongs $46,000 3 yo's up Dirt FT Tdzshininluckystar Star Guitar - Tdz Mandycorrienda Lee Street Lexitonian - Dragon Eyes Cajun Mitole Mitole - Cajun Flower View Details Watch Replay"
-    },
-    {
-      "title": "Fair Grounds, Race 8, ALW",
-      "details": "Fair Grounds, Race 8, ALW Fair Grounds , Thursday, December 10, 2026, Race 8 ALW 1 mile 70 Yards $53,000 Fillies and Mares 3 yo's up Dirt FT Promptly Not This Time - My Day El Joury Medaglia d'Oro - Up (IRE) Celebrity Warrior (IRE) Saxon Warrior (JPN) - Guana (IRE) View Details"
-    },
-    {
-      "title": "Fair Grounds, Race 5, AOC",
-      "details": "Fair Grounds, Race 5, AOC Fair Grounds , Thursday, December 10, 2026, Race 5 AOC 1 mile $54,000 3 yo's up Dirt FT Daddy's Code Whence - My Hopes On You Wherethehitsare Mitole - Seaside Candy Cajun Moviestar Astrology - Rich Rezultz View Details"
     }
   ]
 }
