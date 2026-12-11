@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 11, 2026 - 03:00 AM",
+  "last_updated": "December 11, 2026 - 05:00 AM",
   "year": 2026,
   "races": [
     {
@@ -9,7 +9,7 @@
       "grade": "Stakes",
       "dist": "1 mile (Dirt)",
       "purse": "$100,000",
-      "date": "12/11",
+      "date": "Today",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -491,6 +491,10 @@
       "details": "Belmont Park, Race 1, MCL Belmont Park , Thursday, December 10, 2026, Race 1 MCL 6 furlongs $51,000 Fillies and Mares 3 yo's up All Weather Track FT Zinaida Charlatan - Midnight Treasure Sparks Will Fly Mitole - Turn and Bern Amended Dreamer Constitution - Windmill View Details Watch Replay"
     },
     {
+      "title": "Charles Town, Race 7, ALW",
+      "details": "Charles Town, Race 7, ALW Charles Town Races Slots , Thursday, December 10, 2026, Race 7 ALW 6 1/2 furlongs $34,100 Fillies and Mares 3 yo's up Dirt FT Sophistry Mitole - Naansense Skie's Music Hoppertunity - Shiloh Road Full of Charm Uncle Lino - Full of Intent View Details Watch Replay"
+    },
+    {
       "title": "Charles Town, Race 3, ALW",
       "details": "Charles Town, Race 3, ALW Charles Town Races Slots , Thursday, December 10, 2026, Race 3 ALW 7 furlongs $34,100 Fillies and Mares 3 yo's up Dirt FT Julita Bonita Aldrin - Julie B Angels Are Bowling Midnight Storm - Benedicta Hale Bop Gormley - Beware of the Bop View Details Watch Replay"
     },
@@ -525,10 +529,6 @@
     {
       "title": "Mahoning Valley Racecourse, Race 8, MSW",
       "details": "Mahoning Valley Racecourse, Race 8, MSW MAHONING VALLEY RACECOURSE , Thursday, December 10, 2026, Race 8 MSW 5 1/2 furlongs $31,800 2 yo Dirt FT Cape Colombard Dominus - Pinotage Full of Malice Da Big Hoss - Callmebella Hoptown Tenkoz - Be Playful View Details"
-    },
-    {
-      "title": "Mahoning Valley Racecourse, Race 6, ALW",
-      "details": "Mahoning Valley Racecourse, Race 6, ALW MAHONING VALLEY RACECOURSE , Thursday, December 10, 2026, Race 6 ALW 6 furlongs $25,900 Fillies and Mares 3 yo's up Dirt FT Miss Elecktra Jimmy Creed - Force of Passion Hot Cocoa Chance It - Edrei Pounds in Town Mo Town - Pounds to Pennies View Details"
     }
   ]
 }
