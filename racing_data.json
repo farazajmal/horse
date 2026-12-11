@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 11, 2026 - 03:00 PM",
+  "last_updated": "December 11, 2026 - 05:00 PM",
   "year": 2026,
   "races": [
     {
@@ -193,6 +193,18 @@
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
+    },
+    {
+      "name": "Clasico Agustin Mercado Reveron S. (G1)",
+      "raw_name": "Clasico Agustin Mercado Reveron S. (G1)",
+      "track": "Camarero Race Track",
+      "grade": "Grade 1",
+      "dist": "1 1/16 miles (Dirt)",
+      "purse": "$50,000",
+      "date": "12/13",
+      "country": "Puerto Rico",
+      "flag": "🇵🇷",
+      "isUsa": false
     },
     {
       "name": "King Glorious S.",
