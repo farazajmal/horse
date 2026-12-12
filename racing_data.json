@@ -1,19 +1,7 @@
 {
-  "last_updated": "December 12, 2026 - 03:00 AM",
+  "last_updated": "December 12, 2026 - 05:00 AM",
   "year": 2026,
   "races": [
-    {
-      "name": "Magic City Classic S.",
-      "raw_name": "Magic City Classic S.",
-      "track": "Fair Grounds",
-      "grade": "Stakes",
-      "dist": "1 mile (Dirt)",
-      "purse": "$100,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
     {
       "name": "Howard Murray Woodward Louisiana Champions Day Ladies Sprint S.",
       "raw_name": "Howard Murray Woodward Louisiana Champions Day Ladies Sprint S.",
@@ -21,7 +9,7 @@
       "grade": "Stakes",
       "dist": "6 furlongs (Dirt)",
       "purse": "$125,000",
-      "date": "12/12",
+      "date": "Today",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -33,7 +21,7 @@
       "grade": "Stakes",
       "dist": "1 1/16 miles (Turf)",
       "purse": "$125,000",
-      "date": "12/12",
+      "date": "Today",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -45,7 +33,7 @@
       "grade": "Stakes",
       "dist": "6 furlongs (Dirt)",
       "purse": "$125,000",
-      "date": "12/12",
+      "date": "Today",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -57,7 +45,7 @@
       "grade": "Stakes",
       "dist": "1 1/8 miles (Dirt)",
       "purse": "$150,000",
-      "date": "12/12",
+      "date": "Today",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -69,7 +57,7 @@
       "grade": "Stakes",
       "dist": "6 furlongs (Dirt)",
       "purse": "$125,000",
-      "date": "12/12",
+      "date": "Today",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -81,7 +69,7 @@
       "grade": "Stakes",
       "dist": "1 1/16 miles (Turf)",
       "purse": "$125,000",
-      "date": "12/12",
+      "date": "Today",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -93,7 +81,7 @@
       "grade": "Stakes",
       "dist": "6 furlongs (Dirt)",
       "purse": "$125,000",
-      "date": "12/12",
+      "date": "Today",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -105,7 +93,7 @@
       "grade": "Stakes",
       "dist": "1 1/16 miles (Turf)",
       "purse": "$125,000",
-      "date": "12/12",
+      "date": "Today",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -117,7 +105,7 @@
       "grade": "Stakes",
       "dist": "1 1/16 miles (Turf)",
       "purse": "$125,000",
-      "date": "12/12",
+      "date": "Today",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -129,7 +117,7 @@
       "grade": "Grade 2",
       "dist": "1 1/16 miles (Dirt)",
       "purse": "$200,000",
-      "date": "12/12",
+      "date": "Today",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -141,7 +129,7 @@
       "grade": "Stakes",
       "dist": "6 furlongs (Dirt)",
       "purse": "$150,000",
-      "date": "12/12",
+      "date": "Today",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -153,7 +141,7 @@
       "grade": "Stakes",
       "dist": "1 mile (All Weather Track)",
       "purse": "$250,000",
-      "date": "12/12",
+      "date": "Today",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -165,7 +153,7 @@
       "grade": "Stakes",
       "dist": "6 furlongs (All Weather Track)",
       "purse": "$250,000",
-      "date": "12/12",
+      "date": "Today",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -177,7 +165,7 @@
       "grade": "Stakes",
       "dist": "6 furlongs (All Weather Track)",
       "purse": "$250,000",
-      "date": "12/12",
+      "date": "Today",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -189,7 +177,7 @@
       "grade": "Stakes",
       "dist": "1 mile (All Weather Track)",
       "purse": "$250,000",
-      "date": "12/12",
+      "date": "Today",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -583,6 +571,10 @@
       "details": "Belmont Park, Race 1, MSW Belmont Park , Friday, December 11, 2026, Race 1 MSW 5 1/2 furlongs $85,000 Fillies 2 yo All Weather Track FT Aerial Affair Flightline - Love Contract Mysticious Mitole - Kit Keller Performance Art Oscar Performance - Slip Sliding Away View Details Watch Replay"
     },
     {
+      "title": "Charles Town, Race 7, ALW",
+      "details": "Charles Town, Race 7, ALW Charles Town Races Slots , Friday, December 11, 2026, Race 7 ALW 4 1/2 furlongs $35,300 Fillies 2 yo Dirt FT Sentient Soon Dads Caps - Straight N Strong Go New York Go Knicks Go - Reproach Crystal Veil Authentic - Honey Chile View Details Watch Replay"
+    },
+    {
       "title": "Charles Town, Race 5, ALW",
       "details": "Charles Town, Race 5, ALW Charles Town Races Slots , Friday, December 11, 2026, Race 5 ALW 4 1/2 furlongs $34,100 Fillies and Mares 3 yo's up Dirt FT Unifiabelle Unified - Three Belles Gram Kline Code of Honor - Hope for Miracles Bull's Gold Bullsbay - Original Gold View Details Watch Replay"
     },
@@ -609,10 +601,6 @@
     {
       "title": "Gulfstream Park, Race 7, MSW",
       "details": "Gulfstream Park, Race 7, MSW Gulfstream Park , Friday, December 11, 2026, Race 7 MSW 6 furlongs $57,000 2 yo Dirt FT Big Dude Epicenter - Copper Quest Deputy Chief McKinzie - Boerne Tailbreezin Joke Practical Joke - Quantitativbreezin View Details Watch Replay"
-    },
-    {
-      "title": "Los Alamitos Race Course, Race 7, MCL",
-      "details": "Los Alamitos Race Course, Race 7, MCL LOS ALAMITOS RACE COURSE , Friday, December 11, 2026, Race 7 MCL 5 1/2 furlongs $30,000 3 yo's up Dirt FT Monumental Tacitus - Allianna Huber Omaha Beach - Reason Roncero (ARG) Hi Happy (ARG) - Rose Dorient (ARG) View Details Watch Replay"
     }
   ]
 }
