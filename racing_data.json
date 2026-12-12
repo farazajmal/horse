@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 12, 2026 - 05:00 PM",
+  "last_updated": "December 12, 2026 - 07:00 PM",
   "year": 2026,
   "races": [
     {
@@ -325,6 +325,30 @@
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
+    },
+    {
+      "name": "Arizona Breeders' Futurity",
+      "raw_name": "Arizona Breeders' Futurity",
+      "track": "Turf Paradise",
+      "grade": "Stakes",
+      "dist": "6 furlongs (Dirt)",
+      "purse": "$50,000",
+      "date": "12/19",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Arizona Breeders' Futurity",
+      "raw_name": "Arizona Breeders' Futurity",
+      "track": "Turf Paradise",
+      "grade": "Stakes",
+      "dist": "6 furlongs (Dirt)",
+      "purse": "$50,000",
+      "date": "12/19",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
     }
   ],
   "horses": [
@@ -543,6 +567,26 @@
   ],
   "recent_results": [
     {
+      "title": "Belmont Park, Race 2, AOC",
+      "details": "Belmont Park, Race 2, AOC Belmont Park , Saturday, December 12, 2026, Race 2 AOC 5 1/2 furlongs $89,000 3 yo's up All Weather Track FT Billionaires Row Munnings - Souper Scatdaddle Bosun Midshipman - Kipling's Joy Cairo Caper Cairo Prince - Summer Clothes View Details"
+    },
+    {
+      "title": "Belmont Park, Race 1, MCL",
+      "details": "Belmont Park, Race 1, MCL Belmont Park , Saturday, December 12, 2026, Race 1 MCL 1 1/16 miles $32,000 3 yo's up All Weather Track FT Fivedollarsforsox Oscar Performance - Sarah's Pleasure Chess Match Curlin - Checkupfromzneckup Pilot Knob Flameaway - Isle Get Ready View Details"
+    },
+    {
+      "title": "Fair Grounds, Race 1, MSW",
+      "details": "Fair Grounds, Race 1, MSW Fair Grounds , Saturday, December 12, 2026, Race 1 MSW 6 furlongs $52,000 2 yo Dirt FT Eye for Trouble Volatile - T'as d'Beaux Yeux Southern Beau Beau Liam - Southern Liaison Pistol Petey Imperial Hint - Fair Regis View Details"
+    },
+    {
+      "title": "Laurel Park, Race 3, MCL",
+      "details": "Laurel Park, Race 3, MCL Laurel Park , Saturday, December 12, 2026, Race 3 MCL 1 1/16 miles $41,700 2 yo Dirt FT Midnight Mosey Mosler - Palace Lush Concho Blofeld - Native Sparkle Alohaglow Aloha West - She Rox My Socks View Details"
+    },
+    {
+      "title": "Tampa Bay Downs, Race 3, AOC",
+      "details": "Tampa Bay Downs, Race 3, AOC Tampa Bay Downs , Saturday, December 12, 2026, Race 3 AOC 1 1/16 miles $57,500 3 yo's up Turf GD Adios Cole Adios Charlie - Hillary D Grounded Medaglia d'Oro - Home Rule Knick's Honor Knicks Go - Pure Elation View Details"
+    },
+    {
       "title": "Belmont Park, Race 8, MCL",
       "details": "Belmont Park, Race 8, MCL Belmont Park , Friday, December 11, 2026, Race 8 MCL 1 1/16 miles $32,000 3 yo's up All Weather Track FT Go Dharma Knicks Go - Harvest Danner Omaha Beach - Pioneer Queen Authentic Legend Authentic - Fairyland View Details Watch Replay"
     },
@@ -581,26 +625,6 @@
     {
       "title": "Charles Town, Race 4, MSW",
       "details": "Charles Town, Race 4, MSW Charles Town Races Slots , Friday, December 11, 2026, Race 4 MSW 4 1/2 furlongs $32,900 2 yo Dirt FT Blue Rhapsody D' Funnybone - Concert Pianist Macaron Omaha Beach - Parisienne (BRZ) Heza Crafty Cat Juba - Sheza Crafty Cat View Details Watch Replay"
-    },
-    {
-      "title": "Delta Downs, Race 8, AOC",
-      "details": "Delta Downs, Race 8, AOC Delta Downs , Friday, December 11, 2026, Race 8 AOC 1 mile $36,000 3 yo's up Dirt FT Polar Wolf High North - Sekani Liamster Liam's Map - Rose' to Blame Buntus Foclora Thousand Words - Orbiston Parva View Details Watch Replay"
-    },
-    {
-      "title": "Delta Downs, Race 3, MSW",
-      "details": "Delta Downs, Race 3, MSW Delta Downs , Friday, December 11, 2026, Race 3 MSW 6 1/2 furlongs $43,000 Fillies 2 yo Dirt FT Money Train Mr. Money - Tory's Triumph Strike Power Queen Strike Power - Lady Lutie Powerful Rose Strike Power - Take Charge Rose View Details Watch Replay"
-    },
-    {
-      "title": "Delta Downs, Race 1, MSW",
-      "details": "Delta Downs, Race 1, MSW Delta Downs , Friday, December 11, 2026, Race 1 MSW 5 furlongs $35,000 Fillies and Mares 3 yo's up Dirt FT Seraphinas Love Tapwrit - Sunset Lover Madoria West Coast - Midnight Angelus Si Graycie Go Frosted - Weaponry View Details Watch Replay"
-    },
-    {
-      "title": "Magic City Classic S.",
-      "details": "Magic City Classic S. Fair Grounds , Friday, December 11, 2026, Race 6 STK 1 mile $100,000 3 yo's up Dirt FT Liken It Doc N Bubba G - Ausbrook Wendy's Ghost Wendy Wend - Eye for Money Can See Da Feet Divide and Conquer - Bornupatree View Details Watch Replay View Stakes Recap"
-    },
-    {
-      "title": "Gulfstream Park, Race 7, MSW",
-      "details": "Gulfstream Park, Race 7, MSW Gulfstream Park , Friday, December 11, 2026, Race 7 MSW 6 furlongs $57,000 2 yo Dirt FT Big Dude Epicenter - Copper Quest Deputy Chief McKinzie - Boerne Tailbreezin Joke Practical Joke - Quantitativbreezin View Details Watch Replay"
     }
   ]
 }
