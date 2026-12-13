@@ -1,187 +1,7 @@
 {
-  "last_updated": "December 13, 2026 - 03:00 AM",
+  "last_updated": "December 13, 2026 - 05:00 AM",
   "year": 2026,
   "races": [
-    {
-      "name": "Howard Murray Woodward Louisiana Champions Day Ladies Sprint S.",
-      "raw_name": "Howard Murray Woodward Louisiana Champions Day Ladies Sprint S.",
-      "track": "Fair Grounds",
-      "grade": "Stakes",
-      "dist": "6 furlongs (Dirt)",
-      "purse": "$125,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Patrick Mouton Louisiana Champions Day Ladies Turf S.",
-      "raw_name": "Patrick Mouton Louisiana Champions Day Ladies Turf S.",
-      "track": "Fair Grounds",
-      "grade": "Stakes",
-      "dist": "1 1/16 miles (Turf)",
-      "purse": "$125,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Don Stemmans Louisiana Champions Day Lassie S.",
-      "raw_name": "Don Stemmans Louisiana Champions Day Lassie S.",
-      "track": "Fair Grounds",
-      "grade": "Stakes",
-      "dist": "6 furlongs (Dirt)",
-      "purse": "$125,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Robby J. Albarado Louisiana Champions Day Classic S.",
-      "raw_name": "Robby J. Albarado Louisiana Champions Day Classic S.",
-      "track": "Fair Grounds",
-      "grade": "Stakes",
-      "dist": "1 1/8 miles (Dirt)",
-      "purse": "$150,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "James Sweet Hodges Louisiana Champions Day Sprint S.",
-      "raw_name": "James Sweet Hodges Louisiana Champions Day Sprint S.",
-      "track": "Fair Grounds",
-      "grade": "Stakes",
-      "dist": "6 furlongs (Dirt)",
-      "purse": "$125,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Bernard S. Flint Louisiana Champions Day Turf S.",
-      "raw_name": "Bernard S. Flint Louisiana Champions Day Turf S.",
-      "track": "Fair Grounds",
-      "grade": "Stakes",
-      "dist": "1 1/16 miles (Turf)",
-      "purse": "$125,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Harold J. Delahoussaye Louisiana Champions Day Juvenile S.",
-      "raw_name": "Harold J. Delahoussaye Louisiana Champions Day Juvenile S.",
-      "track": "Fair Grounds",
-      "grade": "Stakes",
-      "dist": "6 furlongs (Dirt)",
-      "purse": "$125,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Tropical Park Derby",
-      "raw_name": "Tropical Park Derby",
-      "track": "Gulfstream Park",
-      "grade": "Stakes",
-      "dist": "1 1/16 miles (Turf)",
-      "purse": "$125,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Tropical Park Oaks",
-      "raw_name": "Tropical Park Oaks",
-      "track": "Gulfstream Park",
-      "grade": "Stakes",
-      "dist": "1 1/16 miles (Turf)",
-      "purse": "$125,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Los Alamitos Futurity (G2)",
-      "raw_name": "Los Alamitos Futurity (G2)",
-      "track": "LOS ALAMITOS RACE COURSE",
-      "grade": "Grade 2",
-      "dist": "1 1/16 miles (Dirt)",
-      "purse": "$200,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Ring The Bell S.",
-      "raw_name": "Ring The Bell S.",
-      "track": "Oaklawn Park",
-      "grade": "Stakes",
-      "dist": "6 furlongs (Dirt)",
-      "purse": "$150,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Prairie Bayou S.",
-      "raw_name": "Prairie Bayou S.",
-      "track": "Turfway Park",
-      "grade": "Stakes",
-      "dist": "1 mile (All Weather Track)",
-      "purse": "$250,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Holiday Cheer S.",
-      "raw_name": "Holiday Cheer S.",
-      "track": "Turfway Park",
-      "grade": "Stakes",
-      "dist": "6 furlongs (All Weather Track)",
-      "purse": "$250,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Holiday Inaugural S. Presented by Claiborne Farm",
-      "raw_name": "Holiday Inaugural S. Presented by Claiborne Farm",
-      "track": "Turfway Park",
-      "grade": "Stakes",
-      "dist": "6 furlongs (All Weather Track)",
-      "purse": "$250,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "My Charmer S. Presented by Claiborne Farm",
-      "raw_name": "My Charmer S. Presented by Claiborne Farm",
-      "track": "Turfway Park",
-      "grade": "Stakes",
-      "dist": "1 mile (All Weather Track)",
-      "purse": "$250,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
     {
       "name": "Clasico Agustin Mercado Reveron S. (G1)",
       "raw_name": "Clasico Agustin Mercado Reveron S. (G1)",
@@ -189,7 +9,7 @@
       "grade": "Grade 1",
       "dist": "1 1/16 miles (Dirt)",
       "purse": "$50,000",
-      "date": "12/13",
+      "date": "Today",
       "country": "Puerto Rico",
       "flag": "🇵🇷",
       "isUsa": false
@@ -201,7 +21,7 @@
       "grade": "Stakes",
       "dist": "1 mile (Dirt)",
       "purse": "$100,000",
-      "date": "12/13",
+      "date": "Today",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -655,6 +475,10 @@
       "details": "Belmont Park, Race 1, MCL Belmont Park , Saturday, December 12, 2026, Race 1 MCL 1 1/16 miles $32,000 3 yo's up All Weather Track FT Fivedollarsforsox Oscar Performance - Sarah's Pleasure Chess Match Curlin - Checkupfromzneckup Pilot Knob Flameaway - Isle Get Ready View Details Watch Replay"
     },
     {
+      "title": "Charles Town, Race 7, ALW",
+      "details": "Charles Town, Race 7, ALW Charles Town Races Slots , Saturday, December 12, 2026, Race 7 ALW 4 1/2 furlongs $36,600 3 yo's up Dirt FT Buster the Bully Great Notion - Smart Believer Rum N Coke Enticed - All That Beauty Romantic Warrior Declan's Warrior - Romantic Twist View Details Watch Replay"
+    },
+    {
       "title": "Charles Town, Race 5, MSW",
       "details": "Charles Town, Race 5, MSW Charles Town Races Slots , Saturday, December 12, 2026, Race 5 MSW 6 1/2 furlongs $32,900 3, 4, 5 6 yo's Dirt FT Beautiful Quality Essential Quality - Stowe White Skip Forward (JPN) Drefong - Casale (JPN) Valley of Kings Classic Empire - Indian Valley View Details Watch Replay"
     },
@@ -693,10 +517,6 @@
     {
       "title": "Fair Grounds, Race 7, AOC",
       "details": "Fair Grounds, Race 7, AOC Fair Grounds , Saturday, December 12, 2026, Race 7 AOC 1 mile $54,000 3 yo's up Turf FM Calicoco Calibrachoa - Chocolatesensation Magnolia West West Coast - Worstcasescenario Laser Clad Mo Town - Mi Isabella View Details"
-    },
-    {
-      "title": "Robby J. Albarado Louisiana Champions Day Classic S. (BT)",
-      "details": "Robby J. Albarado Louisiana Champions Day Classic S. (BT) Fair Grounds , Saturday, December 12, 2026, Race 6 STK 1 1/8 miles $150,000 3 yo's up Dirt FT Touchuponastar Star Guitar - Touch Magic He's Late Again Aurelius Maximus - Pixie Devil Sippin On Gin Mr. Money - High On Gin View Details Watch Replay"
     }
   ]
 }
