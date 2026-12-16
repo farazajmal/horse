@@ -1,19 +1,7 @@
 {
-  "last_updated": "December 16, 2026 - 03:00 AM",
+  "last_updated": "December 16, 2026 - 05:00 AM",
   "year": 2026,
   "races": [
-    {
-      "name": "Lea County S.",
-      "raw_name": "Lea County S.",
-      "track": "Zia Park",
-      "grade": "Stakes",
-      "dist": "6 1/2 furlongs (Dirt)",
-      "purse": "$100,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
     {
       "name": "Joshua Radosevich Memorial S.",
       "raw_name": "Joshua Radosevich Memorial S.",
@@ -21,7 +9,7 @@
       "grade": "Stakes",
       "dist": "6 furlongs (Dirt)",
       "purse": "$75,000",
-      "date": "12/16",
+      "date": "Today",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -33,7 +21,7 @@
       "grade": "Stakes",
       "dist": "1 mile 70 Yards (Dirt)",
       "purse": "$75,000",
-      "date": "12/16",
+      "date": "Today",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -541,34 +529,6 @@
     {
       "title": "Lea County S.",
       "details": "Lea County S. Zia Park , Tuesday, December 15, 2026, Race 1 STK 6 1/2 furlongs $100,000 Fillies 2 yo Dirt FT Mark's Waltz Marking - Waltzing Attila Deceiving Angel Marking - Atillas Angel Haywire Marking - Roll On Camron View Details"
-    },
-    {
-      "title": "Parx Racing, Race 8, ALW",
-      "details": "Parx Racing, Race 8, ALW Parx Racing , Monday, December 14, 2026, Race 8 ALW 6 furlongs $61,000 Fillies and Mares 3 yo's up Dirt GD Browneyedvalentine Warrior's Reward - Stay West Extrasexyzqteepeye Pat On the Back - Extra Sexy Psychic Catch Me a Catch Tiz the Law - Rare Match View Details Watch Replay"
-    },
-    {
-      "title": "Parx Racing, Race 7, AOC",
-      "details": "Parx Racing, Race 7, AOC Parx Racing , Monday, December 14, 2026, Race 7 AOC 1 mile 70 Yards $52,000 Fillies and Mares 3 yo's up Dirt GD Tiz Purple Tiz the Law - Purple Lights Beautifulcrazygirl Social Inclusion - Socially Driven Eclair Blanc Funtastic - Sweet Sway View Details Watch Replay"
-    },
-    {
-      "title": "Zia Park, Race 11, MSW",
-      "details": "Zia Park, Race 11, MSW Zia Park , Monday, December 14, 2026, Race 11 MSW 6 furlongs $60,000 Fillies 2 yo Dirt FT D'linda Delhomme - D'tatway Bam's Ky Gold Kentucky Summer - Bodie's Gold Markaschino Marking - Cherry One View Details"
-    },
-    {
-      "title": "Zia Park, Race 10, ALW",
-      "details": "Zia Park, Race 10, ALW Zia Park , Monday, December 14, 2026, Race 10 ALW 5 1/2 furlongs $62,000 Fillies and Mares 3 yo's up Dirt FT Super Connection Marking - Angel At War Bitcoin Buy Marking - Candy's Sister Thatsaterriblidea Proceed - Bekat Bekat View Details"
-    },
-    {
-      "title": "Zia Park, Race 5, MSW",
-      "details": "Zia Park, Race 5, MSW Zia Park , Monday, December 14, 2026, Race 5 MSW 6 1/2 furlongs $45,000 3, 4, 5 yo's Dirt FT Kiss for Lulu Stay Thirsty - Akiss Forarose Honor the Giants Honor A. P. - Calamity Jane Diego P. Complexity - Oh Flatter Me View Details"
-    },
-    {
-      "title": "Zia Park, Race 4, ALW",
-      "details": "Zia Park, Race 4, ALW Zia Park , Monday, December 14, 2026, Race 4 ALW 6 1/2 furlongs $77,000 3 yo's up Dirt FT Let Him Be Sway Away - Bertrando's Lady Mojica Marking - I Ten Antonios Mark Marking - Bekat Bekat View Details"
-    },
-    {
-      "title": "Hobbs Fall Classic S.",
-      "details": "Hobbs Fall Classic S. Zia Park , Monday, December 14, 2026, Race 2 STK 6 1/2 furlongs $100,000 2 yo Dirt FT Boom Boom Go Sporting Chance - Diabolical Wildcat Runaway Q Runaway Ghost - Bean Town Babe Shows Promise Sporting Chance - Pink Cadillac View Details View Stakes Recap"
     }
   ]
 }
