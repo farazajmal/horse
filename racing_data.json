@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 16, 2026 - 07:00 PM",
+  "last_updated": "December 16, 2026 - 09:00 PM",
   "year": 2026,
   "races": [
     {
@@ -289,6 +289,18 @@
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
+    },
+    {
+      "name": "Boyd Rewards S.",
+      "raw_name": "Boyd Rewards S.",
+      "track": "Delta Downs",
+      "grade": "Stakes",
+      "dist": "7 1/2 furlongs (Dirt)",
+      "purse": "$125,000",
+      "date": "12/22",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
     }
   ],
   "horses": [
@@ -507,8 +519,12 @@
   ],
   "recent_results": [
     {
+      "title": "Joshua Radosevich Memorial S.",
+      "details": "Joshua Radosevich Memorial S. MAHONING VALLEY RACECOURSE , Wednesday, December 16, 2026, Race 6 STK 6 furlongs $75,000 2 yo Dirt SY Little Truck Indy Wind - Small Secret Breakheart Pass Event Driven - Miss Van Gogh Slingshot Dominus - Untainted View Details"
+    },
+    {
       "title": "Tampa Bay Downs, Race 2, MSW",
-      "details": "Tampa Bay Downs, Race 2, MSW Tampa Bay Downs , Wednesday, December 16, 2026, Race 2 MSW 7 furlongs $56,000 Fillies and Mares 3 yo's up Dirt GD Debt Ceiling Charlatan - Risky Mischief Lady Cajun Long On Value - Cajun Lady Ibis Twirling Candy - Midsummer Bird View Details"
+      "details": "Tampa Bay Downs, Race 2, MSW Tampa Bay Downs , Wednesday, December 16, 2026, Race 2 MSW 7 furlongs $56,000 Fillies and Mares 3 yo's up Dirt FT Debt Ceiling Charlatan - Risky Mischief Lady Cajun Long On Value - Cajun Lady Ibis Twirling Candy - Midsummer Bird View Details"
     },
     {
       "title": "Mahoning Valley Racecourse, Race 7, ALW",
