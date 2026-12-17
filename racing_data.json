@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 17, 2026 - 05:00 PM",
+  "last_updated": "December 17, 2026 - 07:00 PM",
   "year": 2026,
   "races": [
     {
@@ -277,6 +277,18 @@
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
+    },
+    {
+      "name": "Rosewater S.",
+      "raw_name": "Rosewater S.",
+      "track": "Delta Downs",
+      "grade": "Stakes",
+      "dist": "7 1/2 furlongs (Dirt)",
+      "purse": "$125,000",
+      "date": "12/23",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
     }
   ],
   "horses": [
@@ -495,6 +507,14 @@
   ],
   "recent_results": [
     {
+      "title": "Belmont Park, Race 2, AOC",
+      "details": "Belmont Park, Race 2, AOC Belmont Park , Thursday, December 17, 2026, Race 2 AOC 6 furlongs $91,000 Fillies and Mares 3 yo's up All Weather Track FT Twirling Beauty Twirling Candy - Strategic Dreams Do Gooder Good Samaritan - Comare Shifty Medaglia d'Oro - Elusive Luci View Details"
+    },
+    {
+      "title": "Belmont Park, Race 1, MSW",
+      "details": "Belmont Park, Race 1, MSW Belmont Park , Thursday, December 17, 2026, Race 1 MSW 5 1/2 furlongs $85,000 2 yo All Weather Track FT I'm America Constitution - Queen Bourbon Babyneedsanewsofa Golden Pal - Dontgetabovuraisin Call Attendant Speaker's Corner - Hot Hippie View Details"
+    },
+    {
       "title": "Charles Town, Race 7, AOC",
       "details": "Charles Town, Race 7, AOC Charles Town Races Slots , Wednesday, December 16, 2026, Race 7 AOC 7 furlongs $36,600 Fillies and Mares 3 yo's up Dirt FT Won Ton Tonalist - Theonewewaitedfor City Taah City of Light - Tizabella Quality of Essence Essential Quality - Shippy View Details Watch Replay"
     },
@@ -545,14 +565,6 @@
     {
       "title": "Remington Park, Race 3, ALW",
       "details": "Remington Park, Race 3, ALW Remington Park , Wednesday, December 16, 2026, Race 3 ALW 6 furlongs $39,000 Fillies 2 yo Dirt FT Miss Alva Kantharos - Sexy Socks Poppin Clouds Popularity - Elusive Clouds Ozark Pearl Revved Up - I'm Workin On It View Details Watch Replay"
-    },
-    {
-      "title": "Tampa Bay Downs, Race 2, MSW",
-      "details": "Tampa Bay Downs, Race 2, MSW Tampa Bay Downs , Wednesday, December 16, 2026, Race 2 MSW 7 furlongs $56,000 Fillies and Mares 3 yo's up Dirt FT Debt Ceiling Charlatan - Risky Mischief Lady Cajun Long On Value - Cajun Lady Ibis Twirling Candy - Midsummer Bird View Details Watch Replay"
-    },
-    {
-      "title": "Turfway Park, Race 8, ALW",
-      "details": "Turfway Park, Race 8, ALW Turfway Park , Wednesday, December 16, 2026, Race 8 ALW 6 furlongs $101,000 Fillies and Mares 3 yo's up All Weather Track FT Ratu Jawa Audible - Mahna Windy Houston Munnings - Windy Forecast Shirley Ann Outwork - Hey Paige View Details"
     }
   ]
 }
