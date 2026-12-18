@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 18, 2026 - 05:00 PM",
+  "last_updated": "December 18, 2026 - 07:00 PM",
   "year": 2026,
   "races": [
     {
@@ -315,6 +315,30 @@
       "isUsa": true
     },
     {
+      "name": "Parx Future Stars Filly Division S.",
+      "raw_name": "Parx Future Stars Filly Division S.",
+      "track": "Parx Racing",
+      "grade": "Stakes",
+      "dist": "7 furlongs (Dirt)",
+      "purse": "$75,000",
+      "date": "12/24",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Parx Future Stars S.",
+      "raw_name": "Parx Future Stars S.",
+      "track": "Parx Racing",
+      "grade": "Stakes",
+      "dist": "7 furlongs (Dirt)",
+      "purse": "$75,000",
+      "date": "12/24",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
       "name": "Woodchopper S.",
       "raw_name": "Woodchopper S.",
       "track": "Fair Grounds",
@@ -555,6 +579,30 @@
   ],
   "recent_results": [
     {
+      "title": "Belmont Park, Race 4, AOC",
+      "details": "Belmont Park, Race 4, AOC Belmont Park , Friday, December 18, 2026, Race 4 AOC 1 1/16 miles $87,000 Fillies 2 yo All Weather Track FT Up Before the Dawn Karakontie (JPN) - Agog Anna Gloria (FR) Victor Ludorum (GB) - Al Daiha (GB) Girls Wear Pearls Hard Spun - Pearl Heist View Details"
+    },
+    {
+      "title": "Belmont Park, Race 3, MCL",
+      "details": "Belmont Park, Race 3, MCL Belmont Park , Friday, December 18, 2026, Race 3 MCL 1 1/16 miles $46,000 Fillies 2 yo All Weather Track FT Conventional Raging Bull (FR) - To the Convent Sun Spell Good Magic - Another Day of Sun Tootin Omaha Beach - Grand Moon View Details"
+    },
+    {
+      "title": "Belmont Park, Race 2, AOC",
+      "details": "Belmont Park, Race 2, AOC Belmont Park , Friday, December 18, 2026, Race 2 AOC 5 1/2 furlongs $89,000 Fillies and Mares 3 yo's up All Weather Track FT Queens Cat Courageous Cat - Contender's Queen Long Legged Queen Daddy Long Legs - Peace Queen Bam's Bliss Kiss Solomini - Kiska View Details"
+    },
+    {
+      "title": "Belmont Park, Race 1, MSW",
+      "details": "Belmont Park, Race 1, MSW Belmont Park , Friday, December 18, 2026, Race 1 MSW 1 5/8 miles $85,000 3 yo's up All Weather Track FT Squeeze Play Quality Road - Squeeze No Hay Dos Connect - Ella Brilla Gold Sovereign English Channel - Golden Kitten View Details"
+    },
+    {
+      "title": "Laurel Park, Race 3, MCL",
+      "details": "Laurel Park, Race 3, MCL Laurel Park , Friday, December 18, 2026, Race 3 MCL 1 1/16 miles $31,500 2 yo Dirt FT Zack the Grey Tacitus - Moolah Schmoolah Tapit Tom Tacitus - Poochy Bertiebertbert Essential Quality - Sparkling Rose View Details"
+    },
+    {
+      "title": "Laurel Park, Race 1, MSW",
+      "details": "Laurel Park, Race 1, MSW Laurel Park , Friday, December 18, 2026, Race 1 MSW 6 furlongs $52,290 Fillies 2 yo Dirt FT Bold Diamond Frosted - Manhattan Madam Lacozzette Army Mule - Our Lesmis Late to Dinner Munnings - Assets of War View Details"
+    },
+    {
       "title": "Belmont Park, Race 8, MSW",
       "details": "Belmont Park, Race 8, MSW Belmont Park , Thursday, December 17, 2026, Race 8 MSW 5 1/2 furlongs $85,000 Fillies and Mares 3 yo's up All Weather Track FT Ganymede Omaha Beach - Moving Moon (IRE) Into the Unknown Solomini - Gale Storm It'sgoodtobequeen King for a Day - Frolic's Candy View Details Watch Replay"
     },
@@ -589,30 +637,6 @@
     {
       "title": "Charles Town, Race 7, ALW",
       "details": "Charles Town, Race 7, ALW Charles Town Races Slots , Thursday, December 17, 2026, Race 7 ALW 4 1/2 furlongs $35,300 2 yo Dirt FT Call Me Micky J. Sharp Azteca - Lovely Rate Candyforthegirls Candygram - Kenzie Pedro's Fancy Man Redirect - Fancy Outflanker View Details Watch Replay"
-    },
-    {
-      "title": "Charles Town, Race 3, MSW",
-      "details": "Charles Town, Race 3, MSW Charles Town Races Slots , Thursday, December 17, 2026, Race 3 MSW 7 furlongs $32,900 2 yo Dirt FT Color Me Juba Juba - Boundtobegreat De la Plata Master Rick - Canal Six Stettie Hayesen Candygram - Lady Jillet View Details Watch Replay"
-    },
-    {
-      "title": "Delta Downs, Race 6, AOC",
-      "details": "Delta Downs, Race 6, AOC Delta Downs , Thursday, December 17, 2026, Race 6 AOC 5 furlongs $44,000 3 yo's up Dirt FT Dynamite Tonight Independence Hall - Shop for Gold Shred It Up Ocean Knight - Paper Shredder Debriseason Mean Season - Debris View Details Watch Replay"
-    },
-    {
-      "title": "Delta Downs, Race 5, ALW",
-      "details": "Delta Downs, Race 5, ALW Delta Downs , Thursday, December 17, 2026, Race 5 ALW 7 1/2 furlongs $38,000 Fillies and Mares 3 yo's up Dirt FT Brisa Veloz Munnings - Canny Miss Priority Apriority - Miss Dealbreaker Long Ago (GB) Roaring Lion - Let It Be Me View Details Watch Replay"
-    },
-    {
-      "title": "Fair Grounds, Race 7, MSW",
-      "details": "Fair Grounds, Race 7, MSW Fair Grounds , Thursday, December 17, 2026, Race 7 MSW 6 furlongs $52,000 Fillies and Mares 3 yo's up Dirt FT Lakota Lady Army Mule - Flaine Riva Run Runhappy - Swynford Lady (IRE) U Badge Gift Box - Lost Badge View Details"
-    },
-    {
-      "title": "Fair Grounds, Race 5, ALW",
-      "details": "Fair Grounds, Race 5, ALW Fair Grounds , Thursday, December 17, 2026, Race 5 ALW 1 mile 70 Yards $53,000 3 yo's up Dirt FT Bubby Blame - Hyper Piper McZ McKinzie - Little Miss Zapp Center Tom's d'Etat - Mandy D View Details"
-    },
-    {
-      "title": "Fair Grounds, Race 2, MSW",
-      "details": "Fair Grounds, Race 2, MSW Fair Grounds , Thursday, December 17, 2026, Race 2 MSW 7 1/2 furlongs $52,000 Fillies and Mares 3 yo's up Turf YL Longshot Baby Go Deep - Sure Baby Brendtasaurus Takeover Target - Edacious Reality Oldfashlovesong Unified - Bella Canzone View Details"
     }
   ]
 }
