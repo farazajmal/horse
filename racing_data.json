@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 18, 2026 - 07:00 PM",
+  "last_updated": "December 18, 2026 - 09:00 PM",
   "year": 2026,
   "races": [
     {
@@ -361,6 +361,30 @@
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
+    },
+    {
+      "name": "Texas Thoroughbred Association Futurity",
+      "raw_name": "Texas Thoroughbred Association Futurity",
+      "track": "Sam Houston Race Park",
+      "grade": "Stakes",
+      "dist": "6 furlongs (Dirt)",
+      "purse": "$150,000",
+      "date": "12/26",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Texas Thoroughbred Association Futurity",
+      "raw_name": "Texas Thoroughbred Association Futurity",
+      "track": "Sam Houston Race Park",
+      "grade": "Stakes",
+      "dist": "6 furlongs (Dirt)",
+      "purse": "$150,000",
+      "date": "12/26",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
     }
   ],
   "horses": [
@@ -579,6 +603,18 @@
   ],
   "recent_results": [
     {
+      "title": "Belmont Park, Race 8, AOC",
+      "details": "Belmont Park, Race 8, AOC Belmont Park , Friday, December 18, 2026, Race 8 AOC 6 furlongs $89,000 Fillies and Mares 3 yo's up All Weather Track FT Secure's Hope Street Magician - Secure Access Kuwaitya (IRE) Soldier's Call (GB) - Smooth Sailing (GB) Highway Harmony Mo Town - Tweet Street View Details"
+    },
+    {
+      "title": "Belmont Park, Race 7, MSW",
+      "details": "Belmont Park, Race 7, MSW Belmont Park , Friday, December 18, 2026, Race 7 MSW 5 1/2 furlongs $85,000 3 yo's up All Weather Track FT Blackwell Power Maclean's Music - Bridgehampton Bounty Banker Central Banker - Midnight Bounty Kirkwood Vekoma - Alana's Allure View Details"
+    },
+    {
+      "title": "Belmont Park, Race 6, MCL",
+      "details": "Belmont Park, Race 6, MCL Belmont Park , Friday, December 18, 2026, Race 6 MCL 6 furlongs $41,000 Fillies and Mares 3 yo's up All Weather Track FT Immaculate Moon McKinzie - Moon Virginia Blue Authenticity Authentic - Beautiful But Blue Undercover Agent Omaha Beach - Under Serviced View Details"
+    },
+    {
       "title": "Belmont Park, Race 4, AOC",
       "details": "Belmont Park, Race 4, AOC Belmont Park , Friday, December 18, 2026, Race 4 AOC 1 1/16 miles $87,000 Fillies 2 yo All Weather Track FT Up Before the Dawn Karakontie (JPN) - Agog Anna Gloria (FR) Victor Ludorum (GB) - Al Daiha (GB) Girls Wear Pearls Hard Spun - Pearl Heist View Details"
     },
@@ -595,6 +631,18 @@
       "details": "Belmont Park, Race 1, MSW Belmont Park , Friday, December 18, 2026, Race 1 MSW 1 5/8 miles $85,000 3 yo's up All Weather Track FT Squeeze Play Quality Road - Squeeze No Hay Dos Connect - Ella Brilla Gold Sovereign English Channel - Golden Kitten View Details"
     },
     {
+      "title": "Fair Grounds, Race 3, AOC",
+      "details": "Fair Grounds, Race 3, AOC Fair Grounds , Friday, December 18, 2026, Race 3 AOC 1 mile $53,000 Fillies and Mares 3 yo's up Turf FM Clearly My Star Clearly Now - Plum Good Thundering Desire Mr. Money - Will Take Over Clearsugar Clearly Now - Sugar Cube View Details"
+    },
+    {
+      "title": "Gulfstream Park, Race 6, AOC",
+      "details": "Gulfstream Park, Race 6, AOC Gulfstream Park , Friday, December 18, 2026, Race 6 AOC 6 furlongs $58,000 Fillies and Mares 3 yo's up Dirt SY Militia Army Mule - Slated Love Like Lucy Win Win Win - Just Like Lucy Miss T Bobo Quality Road - Miss Spot On View Details"
+    },
+    {
+      "title": "Laurel Park, Race 7, ALW",
+      "details": "Laurel Park, Race 7, ALW Laurel Park , Friday, December 18, 2026, Race 7 ALW 1 1/16 miles $51,020 Fillies and Mares 3 yo's up Dirt FT Snide Tonalist - New Normal Miss Ellary Social Inclusion - Lillie's Answer Harmonique Nyquist - Rigoletta View Details"
+    },
+    {
       "title": "Laurel Park, Race 3, MCL",
       "details": "Laurel Park, Race 3, MCL Laurel Park , Friday, December 18, 2026, Race 3 MCL 1 1/16 miles $31,500 2 yo Dirt FT Zack the Grey Tacitus - Moolah Schmoolah Tapit Tom Tacitus - Poochy Bertiebertbert Essential Quality - Sparkling Rose View Details"
     },
@@ -603,40 +651,16 @@
       "details": "Laurel Park, Race 1, MSW Laurel Park , Friday, December 18, 2026, Race 1 MSW 6 furlongs $52,290 Fillies 2 yo Dirt FT Bold Diamond Frosted - Manhattan Madam Lacozzette Army Mule - Our Lesmis Late to Dinner Munnings - Assets of War View Details"
     },
     {
-      "title": "Belmont Park, Race 8, MSW",
-      "details": "Belmont Park, Race 8, MSW Belmont Park , Thursday, December 17, 2026, Race 8 MSW 5 1/2 furlongs $85,000 Fillies and Mares 3 yo's up All Weather Track FT Ganymede Omaha Beach - Moving Moon (IRE) Into the Unknown Solomini - Gale Storm It'sgoodtobequeen King for a Day - Frolic's Candy View Details Watch Replay"
+      "title": "Oaklawn Park, Race 3, AOC",
+      "details": "Oaklawn Park, Race 3, AOC Oaklawn Park , Friday, December 18, 2026, Race 3 AOC 1 1/16 miles $118,000 3 yo's up Dirt FT Cooke Creek Uncle Mo - Genre Alexander Helios Cairo Prince - Cashmere Mackman Union Rags - Silverpocketsfull View Details"
     },
     {
-      "title": "Belmont Park, Race 7, ALW",
-      "details": "Belmont Park, Race 7, ALW Belmont Park , Thursday, December 17, 2026, Race 7 ALW 6 furlongs $87,000 Fillies and Mares 3 yo's up All Weather Track FT Arinata Practical Joke - Curlin's Truth Daniella Marie Honest Mischief - Blue Hen Madness Liberty's Secret Central Banker - Liberty Fuze View Details Watch Replay"
+      "title": "Oaklawn Park, Race 2, MCL",
+      "details": "Oaklawn Park, Race 2, MCL Oaklawn Park , Friday, December 18, 2026, Race 2 MCL 1 1/16 miles $55,000 2 yo Dirt FT Goal to Go Life Is Good - Classofsixtythree Cerrone Omaha Beach - Title Winner Blues Town Street Sense - Sea of Blue View Details"
     },
     {
-      "title": "Belmont Park, Race 5, MSW",
-      "details": "Belmont Park, Race 5, MSW Belmont Park , Thursday, December 17, 2026, Race 5 MSW 6 furlongs $85,000 Fillies and Mares 3 yo's up All Weather Track FT Squander Quality Road - Tap Gun Immense Guilt Blame - Spanker Supercollide City of Light - I'm Betty G View Details Watch Replay"
-    },
-    {
-      "title": "Belmont Park, Race 4, MCL",
-      "details": "Belmont Park, Race 4, MCL Belmont Park , Thursday, December 17, 2026, Race 4 MCL 1 1/16 miles $46,000 2 yo All Weather Track FT Papa Brez Slumber (GB) - Elevator Shaft Malachi Miracle Greatest Honour - Well Spun After the Beep Dialed In - Sum One to Blame View Details Watch Replay"
-    },
-    {
-      "title": "Belmont Park, Race 3, SOC",
-      "details": "Belmont Park, Race 3, SOC Belmont Park , Thursday, December 17, 2026, Race 3 SOC 1 1/16 miles $70,000 2 yo All Weather Track FT Perfect Dream Corniche - Focaccina Hunting Goodwill Essential Quality - Libby's Tail Epic Prayer Epicenter - Awesome Prayer View Details Watch Replay"
-    },
-    {
-      "title": "Belmont Park, Race 2, AOC",
-      "details": "Belmont Park, Race 2, AOC Belmont Park , Thursday, December 17, 2026, Race 2 AOC 6 furlongs $91,000 Fillies and Mares 3 yo's up All Weather Track FT Twirling Beauty Twirling Candy - Strategic Dreams Do Gooder Good Samaritan - Comare Shifty Medaglia d'Oro - Elusive Luci View Details Watch Replay"
-    },
-    {
-      "title": "Belmont Park, Race 1, MSW",
-      "details": "Belmont Park, Race 1, MSW Belmont Park , Thursday, December 17, 2026, Race 1 MSW 5 1/2 furlongs $85,000 2 yo All Weather Track FT I'm America Constitution - Queen Bourbon Babyneedsanewsofa Golden Pal - Dontgetabovuraisin Call Attendant Speaker's Corner - Hot Hippie View Details Watch Replay"
-    },
-    {
-      "title": "Charles Town, Race 8, AOC",
-      "details": "Charles Town, Race 8, AOC Charles Town Races Slots , Thursday, December 17, 2026, Race 8 AOC 6 1/2 furlongs $29,800 3 yo's up Dirt FT Gardiner Audible - Ramdhaa Tico Grande Fiber Sonde - Sydneys Astral Hat Dean Delivers Cajun Breeze - Slick and True View Details Watch Replay"
-    },
-    {
-      "title": "Charles Town, Race 7, ALW",
-      "details": "Charles Town, Race 7, ALW Charles Town Races Slots , Thursday, December 17, 2026, Race 7 ALW 4 1/2 furlongs $35,300 2 yo Dirt FT Call Me Micky J. Sharp Azteca - Lovely Rate Candyforthegirls Candygram - Kenzie Pedro's Fancy Man Redirect - Fancy Outflanker View Details Watch Replay"
+      "title": "Oaklawn Park, Race 1, MSW",
+      "details": "Oaklawn Park, Race 1, MSW Oaklawn Park , Friday, December 18, 2026, Race 1 MSW 1 mile $105,000 Fillies and Mares 3 yo's up Dirt FT Secret Slew Hightail - Footnotedisclosure Stevie Kicks Revved Up - Triple Malt Sweet Little Angel Tekton - Sweet Magic View Details"
     }
   ]
 }
