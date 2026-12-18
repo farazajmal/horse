@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 18, 2026 - 09:00 PM",
+  "last_updated": "December 18, 2026 - 11:00 PM",
   "year": 2026,
   "races": [
     {
@@ -603,6 +603,14 @@
   ],
   "recent_results": [
     {
+      "title": "Belmont Park, Race 10, MCL",
+      "details": "Belmont Park, Race 10, MCL Belmont Park , Friday, December 18, 2026, Race 10 MCL 1 1/16 miles $46,000 Fillies 2 yo All Weather Track FT Slinging Slasher Mind Control - Backslash Nater Tot Slumber (GB) - Bonkers Fire Angel Fire At Will - Warranty View Details"
+    },
+    {
+      "title": "Belmont Park, Race 9, ALW",
+      "details": "Belmont Park, Race 9, ALW Belmont Park , Friday, December 18, 2026, Race 9 ALW 6 furlongs $87,000 Fillies and Mares 3 yo's up All Weather Track FT Great Happenings Runhappy - The Great Johanna Last Glory Mission Impazible - Silverama Clap Back Galilean - Candy d'Oro View Details"
+    },
+    {
       "title": "Belmont Park, Race 8, AOC",
       "details": "Belmont Park, Race 8, AOC Belmont Park , Friday, December 18, 2026, Race 8 AOC 6 furlongs $89,000 Fillies and Mares 3 yo's up All Weather Track FT Secure's Hope Street Magician - Secure Access Kuwaitya (IRE) Soldier's Call (GB) - Smooth Sailing (GB) Highway Harmony Mo Town - Tweet Street View Details"
     },
@@ -631,6 +639,10 @@
       "details": "Belmont Park, Race 1, MSW Belmont Park , Friday, December 18, 2026, Race 1 MSW 1 5/8 miles $85,000 3 yo's up All Weather Track FT Squeeze Play Quality Road - Squeeze No Hay Dos Connect - Ella Brilla Gold Sovereign English Channel - Golden Kitten View Details"
     },
     {
+      "title": "Fair Grounds, Race 6, MSW",
+      "details": "Fair Grounds, Race 6, MSW Fair Grounds , Friday, December 18, 2026, Race 6 MSW 1 1/16 miles $52,000 3 yo's up Dirt FT Guns Allowed Gun Runner - Melody Lady First Offense Omaha Beach - A Life That's Good Double Entendre Tapit - Love On the Run View Details"
+    },
+    {
       "title": "Fair Grounds, Race 3, AOC",
       "details": "Fair Grounds, Race 3, AOC Fair Grounds , Friday, December 18, 2026, Race 3 AOC 1 mile $53,000 Fillies and Mares 3 yo's up Turf FM Clearly My Star Clearly Now - Plum Good Thundering Desire Mr. Money - Will Take Over Clearsugar Clearly Now - Sugar Cube View Details"
     },
@@ -649,18 +661,6 @@
     {
       "title": "Laurel Park, Race 1, MSW",
       "details": "Laurel Park, Race 1, MSW Laurel Park , Friday, December 18, 2026, Race 1 MSW 6 furlongs $52,290 Fillies 2 yo Dirt FT Bold Diamond Frosted - Manhattan Madam Lacozzette Army Mule - Our Lesmis Late to Dinner Munnings - Assets of War View Details"
-    },
-    {
-      "title": "Oaklawn Park, Race 3, AOC",
-      "details": "Oaklawn Park, Race 3, AOC Oaklawn Park , Friday, December 18, 2026, Race 3 AOC 1 1/16 miles $118,000 3 yo's up Dirt FT Cooke Creek Uncle Mo - Genre Alexander Helios Cairo Prince - Cashmere Mackman Union Rags - Silverpocketsfull View Details"
-    },
-    {
-      "title": "Oaklawn Park, Race 2, MCL",
-      "details": "Oaklawn Park, Race 2, MCL Oaklawn Park , Friday, December 18, 2026, Race 2 MCL 1 1/16 miles $55,000 2 yo Dirt FT Goal to Go Life Is Good - Classofsixtythree Cerrone Omaha Beach - Title Winner Blues Town Street Sense - Sea of Blue View Details"
-    },
-    {
-      "title": "Oaklawn Park, Race 1, MSW",
-      "details": "Oaklawn Park, Race 1, MSW Oaklawn Park , Friday, December 18, 2026, Race 1 MSW 1 mile $105,000 Fillies and Mares 3 yo's up Dirt FT Secret Slew Hightail - Footnotedisclosure Stevie Kicks Revved Up - Triple Malt Sweet Little Angel Tekton - Sweet Magic View Details"
     }
   ]
 }
