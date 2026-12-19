@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 19, 2026 - 09:00 PM",
+  "last_updated": "December 19, 2026 - 11:00 PM",
   "year": 2026,
   "races": [
     {
@@ -409,6 +409,30 @@
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
+    },
+    {
+      "name": "Her Last Hurrah S.",
+      "raw_name": "Her Last Hurrah S.",
+      "track": "Turfway Park",
+      "grade": "Stakes",
+      "dist": "1 1/16 miles (All Weather Track)",
+      "purse": "$125,000",
+      "date": "12/26",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Last Hurrah S.",
+      "raw_name": "Last Hurrah S.",
+      "track": "Turfway Park",
+      "grade": "Stakes",
+      "dist": "1 1/8 miles (All Weather Track)",
+      "purse": "$125,000",
+      "date": "12/26",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
     }
   ],
   "horses": [
@@ -627,6 +651,14 @@
   ],
   "recent_results": [
     {
+      "title": "Belmont Park, Race 10, ALW",
+      "details": "Belmont Park, Race 10, ALW Belmont Park , Saturday, December 19, 2026, Race 10 ALW 1 1/16 miles $87,000 Fillies and Mares 3 yo's up All Weather Track FT Coach of the Year Maxfield - Dancing Onthemoon Mathea Tacitus - Sweet N Salty Kiss Mobelladream Mo Town - High Pitch View Details"
+    },
+    {
+      "title": "Belmont Park, Race 9, AOC",
+      "details": "Belmont Park, Race 9, AOC Belmont Park , Saturday, December 19, 2026, Race 9 AOC 6 furlongs $87,000 Fillies and Mares 3 yo's up All Weather Track FT Aporia War Front - Complicated Vajra Vekoma - Lady Hansen Bella Knows Kantharos - Bellamy Knows View Details"
+    },
+    {
       "title": "Say Florida Sandy S. (BT)",
       "details": "Say Florida Sandy S. (BT) Belmont Park , Saturday, December 19, 2026, Race 8 STK 6 furlongs $150,000 3 yo's up All Weather Track FT Twenty Six Black War Dancer - Brazo de Oro El Grande O Take Charge Indy - Rainbow's Song Senbei Candy Ride (ARG) - Sweet Aloha View Details"
     },
@@ -647,6 +679,22 @@
       "details": "Belmont Park, Race 1, MCL Belmont Park , Saturday, December 19, 2026, Race 1 MCL 1 1/16 miles $46,000 2 yo All Weather Track FT Jolley Colonel Liam - Barkin Iron Confessor Basin - Over React Krudler Speaker's Corner - Canaryinacage View Details"
     },
     {
+      "title": "Fair Grounds, Race 8, MSW",
+      "details": "Fair Grounds, Race 8, MSW Fair Grounds , Saturday, December 19, 2026, Race 8 MSW 6 furlongs $55,000 2 yo Dirt FT Kensai McKinzie - Shan's Tiger Mo Majesty Uncle Mo - Thatcher Flying Mitole Mitole - Firefly View Details"
+    },
+    {
+      "title": "Fair Grounds, Race 7, ALW",
+      "details": "Fair Grounds, Race 7, ALW Fair Grounds , Saturday, December 19, 2026, Race 7 ALW 1 1/16 miles $55,000 3 yo's up Turf FM States' Rights Constitution - Ellyb Mayfield Not This Time - Fitful Skies (IRE) Without Caution Without Parole (GB) - Mama Tembu View Details"
+    },
+    {
+      "title": "Tenacious S. (BT)",
+      "details": "Tenacious S. (BT) Fair Grounds , Saturday, December 19, 2026, Race 6 STK 1 1/16 miles $100,000 3 yo's up Dirt FT Gigante Not This Time - Summertime Green So Sandy Omaha Beach - So Fancy Surface to Air Midshipman - Shemazon View Details"
+    },
+    {
+      "title": "Fair Grounds, Race 5, MSW",
+      "details": "Fair Grounds, Race 5, MSW Fair Grounds , Saturday, December 19, 2026, Race 5 MSW 1 mile $55,000 2 yo Turf FM Bladed Cyberknife - Moon Over Matter Kamassa Life Is Good - Tiz Breathtaking Momentary Star Mehmas (IRE) - Fidaaha (IRE) View Details"
+    },
+    {
       "title": "Fair Grounds, Race 4, MSW",
       "details": "Fair Grounds, Race 4, MSW Fair Grounds , Saturday, December 19, 2026, Race 4 MSW 6 furlongs $55,000 Fillies 2 yo Dirt FT Kyoto Katie Nyquist - Mahalo Sigaldry Yaupon - Conquest Sweetride New Tricks Into Mischief - New Girl Now View Details"
     },
@@ -661,30 +709,6 @@
     {
       "title": "Fair Grounds, Race 1, AOC",
       "details": "Fair Grounds, Race 1, AOC Fair Grounds , Saturday, December 19, 2026, Race 1 AOC 6 furlongs $55,000 3 yo's up Dirt FT Discerner Star Guitar - Taking Tips Meroney Midshipman - Money for Makeup Free Scrim Yockey's Warrior - Care View Details"
-    },
-    {
-      "title": "Gulfstream Park, Race 6, AOC",
-      "details": "Gulfstream Park, Race 6, AOC Gulfstream Park , Saturday, December 19, 2026, Race 6 AOC 5 furlongs $58,000 Fillies and Mares 3 yo's up All Weather Track FT My Perfect Lady Tom's d'Etat - Catherinethegreat Neodera Neolithic - Codera Ms. Jay Dee Em Tunwoo - Jade Dee View Details"
-    },
-    {
-      "title": "Gulfstream Park, Race 5, MSW",
-      "details": "Gulfstream Park, Race 5, MSW Gulfstream Park , Saturday, December 19, 2026, Race 5 MSW 7 furlongs $57,000 2 yo Dirt GD Los Machitos Into Mischief - Teetotaler Stun Golden Pal - Fashion Week Real Restraint Authentic - Stifle Yourself View Details"
-    },
-    {
-      "title": "Robert T. Manfuso S. (BT)",
-      "details": "Robert T. Manfuso S. (BT) Laurel Park , Saturday, December 19, 2026, Race 7 STK 1 1/16 miles $100,000 3 yo's up Dirt FT Doc Sullivan Solomini - Queen Frostine Majorca Volatile - Palma Just a Fair Shake Laoban - Ladymidtown View Details"
-    },
-    {
-      "title": "Politely S. (BT)",
-      "details": "Politely S. (BT) Laurel Park , Saturday, December 19, 2026, Race 5 STK 6 furlongs $100,000 Fillies and Mares 3 yo's up Dirt FT Slewperstitus Great Notion - Slew of Bullets Mudslide Competitive Edge - San Gregoria Rerun Table Blofeld - D D Renegade View Details"
-    },
-    {
-      "title": "Howard and Sondra Bender Memorial S. (BT)",
-      "details": "Howard and Sondra Bender Memorial S. (BT) Laurel Park , Saturday, December 19, 2026, Race 4 STK 7 furlongs $100,000 3 yo's up Dirt FT Celtic Contender Irish War Cry - Celtic Katie And Sum Great Notion - Last Love Circle P Speightster - Quiet Inferno View Details"
-    },
-    {
-      "title": "Laurel Park, Race 2, MSW",
-      "details": "Laurel Park, Race 2, MSW Laurel Park , Saturday, December 19, 2026, Race 2 MSW 6 furlongs $52,995 3, 4, 5 6 yo's Dirt FT Call Me Victorious Dialed In - Giuliana Vee Originality Beau Liam - Let's Be Creative Napisonmyagenda Known Agenda - Funny Kitty View Details"
     }
   ]
 }
