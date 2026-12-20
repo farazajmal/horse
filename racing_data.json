@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 20, 2026 - 05:00 PM",
+  "last_updated": "December 20, 2026 - 07:00 PM",
   "year": 2026,
   "races": [
     {
@@ -237,6 +237,30 @@
       "grade": "Stakes",
       "dist": "7 furlongs (Dirt)",
       "purse": "$125,000",
+      "date": "12/26",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Tinsel S.",
+      "raw_name": "Tinsel S.",
+      "track": "Oaklawn Park",
+      "grade": "Stakes",
+      "dist": "1 1/8 miles (Dirt)",
+      "purse": "$150,000",
+      "date": "12/26",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Year's End S.",
+      "raw_name": "Year's End S.",
+      "track": "Oaklawn Park",
+      "grade": "Stakes",
+      "dist": "1 mile (Dirt)",
+      "purse": "$150,000",
       "date": "12/26",
       "country": "USA",
       "flag": "🇺🇸",
@@ -555,6 +579,18 @@
   ],
   "recent_results": [
     {
+      "title": "Belmont Park, Race 3, MCL",
+      "details": "Belmont Park, Race 3, MCL Belmont Park , Sunday, December 20, 2026, Race 3 MCL 1 1/16 miles $51,000 3 yo's up All Weather Track FT Knowledge Sharing Maclean's Music - Mabsota Orgonite Liam's Map - Hessonite Languid Army Mule - Tiz Atlantis View Details"
+    },
+    {
+      "title": "Laurel Park, Race 1, MCL",
+      "details": "Laurel Park, Race 1, MCL Laurel Park , Sunday, December 20, 2026, Race 1 MCL 7 furlongs $32,950 Fillies 2 yo Dirt FT So Shy Mitole - Stage Fright Virginia Fab Blofeld - Falsehood Miss Little Mosler Mosler - Important View Details"
+    },
+    {
+      "title": "Mahoning Valley Racecourse, Race 1, MSW",
+      "details": "Mahoning Valley Racecourse, Race 1, MSW MAHONING VALLEY RACECOURSE , Sunday, December 20, 2026, Race 1 MSW 5 1/2 furlongs $24,300 Fillies 2 yo Dirt MY Final Intention Mitole - Wild Intention Irish Daisy Mor Spirit - Sweet Tassa Mesdemon Spun to Run - Tiz Da Biz View Details"
+    },
+    {
       "title": "Belmont Park, Race 10, ALW",
       "details": "Belmont Park, Race 10, ALW Belmont Park , Saturday, December 19, 2026, Race 10 ALW 1 1/16 miles $87,000 Fillies and Mares 3 yo's up All Weather Track FT Coach of the Year Maxfield - Dancing Onthemoon Mathea Tacitus - Sweet N Salty Kiss Mobelladream Mo Town - High Pitch View Details Watch Replay"
     },
@@ -601,18 +637,6 @@
     {
       "title": "Delta Downs, Race 8, ALW",
       "details": "Delta Downs, Race 8, ALW Delta Downs , Saturday, December 19, 2026, Race 8 ALW 7 furlongs $44,000 Fillies and Mares 3 yo's up Dirt FT Majestic Rags Union Rags - Ocean View Sue's Little Zing Zong - Etbauer's Sue Classic Embrace Classic Empire - Wanna Cuddle View Details Watch Replay"
-    },
-    {
-      "title": "Delta Downs, Race 6, MSW",
-      "details": "Delta Downs, Race 6, MSW Delta Downs , Saturday, December 19, 2026, Race 6 MSW 5 furlongs $35,000 Fillies 2 yo Dirt FT My Sweet Caroline Drain the Clock - Oh My Caroline Pride of Heaven Mitole - Celestial Pride Nic Sweet Time Epicenter - Ullapool View Details Watch Replay"
-    },
-    {
-      "title": "Fair Grounds, Race 12, ALW",
-      "details": "Fair Grounds, Race 12, ALW Fair Grounds , Saturday, December 19, 2026, Race 12 ALW 6 furlongs $55,000 3 yo's up Dirt FT We Be Mischief Into Mischief - Elfin Queen Pineapple Willy El Deal - Aife Final Half Half Ours - What a Party View Details"
-    },
-    {
-      "title": "Gun Runner S. (BT)",
-      "details": "Gun Runner S. (BT) Fair Grounds , Saturday, December 19, 2026, Race 11 STK 1 1/16 miles $100,000 2 yo Dirt FT Bearamour Vekoma - Rockport Beauty My Boy Gary Girvin - Solana Wind Just for Pipa Justify - Arya'slightnbolt View Details Watch Replay View Stakes Recap"
     }
   ]
 }
