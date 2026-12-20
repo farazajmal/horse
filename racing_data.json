@@ -1,271 +1,7 @@
 {
-  "last_updated": "December 20, 2026 - 03:00 AM",
+  "last_updated": "December 20, 2026 - 05:00 AM",
   "year": 2026,
   "races": [
-    {
-      "name": "Broadway S.",
-      "raw_name": "Broadway S.",
-      "track": "Belmont Park",
-      "grade": "Stakes",
-      "dist": "6 furlongs (All Weather Track)",
-      "purse": "$150,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Say Florida Sandy S.",
-      "raw_name": "Say Florida Sandy S.",
-      "track": "Belmont Park",
-      "grade": "Stakes",
-      "dist": "6 furlongs (All Weather Track)",
-      "purse": "$150,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Buddy Diliberto Memorial S.",
-      "raw_name": "Buddy Diliberto Memorial S.",
-      "track": "Fair Grounds",
-      "grade": "Stakes",
-      "dist": "1 1/16 miles (Turf)",
-      "purse": "$100,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Untapable S.",
-      "raw_name": "Untapable S.",
-      "track": "Fair Grounds",
-      "grade": "Stakes",
-      "dist": "1 mile 70 Yards (Dirt)",
-      "purse": "$100,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Tenacious S.",
-      "raw_name": "Tenacious S.",
-      "track": "Fair Grounds",
-      "grade": "Stakes",
-      "dist": "1 1/16 miles (Dirt)",
-      "purse": "$100,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Gun Runner S.",
-      "raw_name": "Gun Runner S.",
-      "track": "Fair Grounds",
-      "grade": "Stakes",
-      "dist": "1 1/16 miles (Dirt)",
-      "purse": "$100,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Via Borghese S.",
-      "raw_name": "Via Borghese S.",
-      "track": "Gulfstream Park",
-      "grade": "Stakes",
-      "dist": "1 3/8 miles (Turf)",
-      "purse": "$125,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Howard and Sondra Bender Memorial S.",
-      "raw_name": "Howard and Sondra Bender Memorial S.",
-      "track": "Laurel Park",
-      "grade": "Stakes",
-      "dist": "7 furlongs (Dirt)",
-      "purse": "$100,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Politely S.",
-      "raw_name": "Politely S.",
-      "track": "Laurel Park",
-      "grade": "Stakes",
-      "dist": "6 furlongs (Dirt)",
-      "purse": "$100,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Robert T. Manfuso S.",
-      "raw_name": "Robert T. Manfuso S.",
-      "track": "Laurel Park",
-      "grade": "Stakes",
-      "dist": "1 1/16 miles (Dirt)",
-      "purse": "$100,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Carousel S.",
-      "raw_name": "Carousel S.",
-      "track": "Laurel Park",
-      "grade": "Stakes",
-      "dist": "1 1/8 miles (Dirt)",
-      "purse": "$100,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Advent S.",
-      "raw_name": "Advent S.",
-      "track": "Oaklawn Park",
-      "grade": "Stakes",
-      "dist": "6 furlongs (Dirt)",
-      "purse": "$150,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Pippin S.",
-      "raw_name": "Pippin S.",
-      "track": "Oaklawn Park",
-      "grade": "Stakes",
-      "dist": "1 1/16 miles (Dirt)",
-      "purse": "$150,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Useeit S.",
-      "raw_name": "Useeit S.",
-      "track": "Remington Park",
-      "grade": "Stakes",
-      "dist": "1 mile (Dirt)",
-      "purse": "$50,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Jim Thorpe H.",
-      "raw_name": "Jim Thorpe H.",
-      "track": "Remington Park",
-      "grade": "Stakes",
-      "dist": "1 mile (Dirt)",
-      "purse": "$50,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Toby Keith S.",
-      "raw_name": "Toby Keith S.",
-      "track": "Remington Park",
-      "grade": "Stakes",
-      "dist": "1 mile (Dirt)",
-      "purse": "$75,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "She's All In H.",
-      "raw_name": "She's All In H.",
-      "track": "Remington Park",
-      "grade": "Stakes",
-      "dist": "1 mile 70 Yards (Dirt)",
-      "purse": "$75,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Jeffrey A. Hawk Memorial S.",
-      "raw_name": "Jeffrey A. Hawk Memorial S.",
-      "track": "Remington Park",
-      "grade": "Stakes",
-      "dist": "1 mile 70 Yards (Dirt)",
-      "purse": "$75,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Remington Springboard Mile S.",
-      "raw_name": "Remington Springboard Mile S.",
-      "track": "Remington Park",
-      "grade": "Stakes",
-      "dist": "1 mile (Dirt)",
-      "purse": "$300,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Florence S.",
-      "raw_name": "Florence S.",
-      "track": "Turfway Park",
-      "grade": "Stakes",
-      "dist": "1 1/4 miles (All Weather Track)",
-      "purse": "$125,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Arizona Breeders' Futurity",
-      "raw_name": "Arizona Breeders' Futurity",
-      "track": "Turf Paradise",
-      "grade": "Stakes",
-      "dist": "6 furlongs (Dirt)",
-      "purse": "$50,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Arizona Breeders' Futurity",
-      "raw_name": "Arizona Breeders' Futurity",
-      "track": "Turf Paradise",
-      "grade": "Stakes",
-      "dist": "6 furlongs (Dirt)",
-      "purse": "$50,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
     {
       "name": "Boyd Rewards S.",
       "raw_name": "Boyd Rewards S.",
@@ -847,6 +583,18 @@
       "details": "Belmont Park, Race 1, MCL Belmont Park , Saturday, December 19, 2026, Race 1 MCL 1 1/16 miles $46,000 2 yo All Weather Track FT Jolley Colonel Liam - Barkin Iron Confessor Basin - Over React Krudler Speaker's Corner - Canaryinacage View Details Watch Replay"
     },
     {
+      "title": "Charles Town, Race 8, ALW",
+      "details": "Charles Town, Race 8, ALW Charles Town Races Slots , Saturday, December 19, 2026, Race 8 ALW 7 furlongs $38,900 3 yo's up Dirt FT Re Markably Hoppertunity - A Dicey Dame Omar Comin Golden Lad - Great Start Dorado Golden Years - Boppin Rocket View Details Watch Replay"
+    },
+    {
+      "title": "Charles Town, Race 7, AOC",
+      "details": "Charles Town, Race 7, AOC Charles Town Races Slots , Saturday, December 19, 2026, Race 7 AOC 4 1/2 furlongs $36,600 3 yo's up Dirt FT Arden'sluckytobe Madefromlucky - Summer Wind Haley Congrats On Fifty Congrats - Manille Kosher Cowboy Conveyance - Hickory Heifer View Details Watch Replay"
+    },
+    {
+      "title": "Charles Town, Race 6, MSW",
+      "details": "Charles Town, Race 6, MSW Charles Town Races Slots , Saturday, December 19, 2026, Race 6 MSW 6 1/2 furlongs $32,900 3, 4, 5 6 yo's Dirt FT Buzz Bunny Aldrin - Sister Aim All Roads to Denis Denis of Cork - Road to Zanzibar Handsome D Capo Bastone - So Stunning View Details Watch Replay"
+    },
+    {
       "title": "Charles Town, Race 2, ALW",
       "details": "Charles Town, Race 2, ALW Charles Town Races Slots , Saturday, December 19, 2026, Race 2 ALW 4 1/2 furlongs $35,300 Fillies and Mares 3 yo's up Dirt FT Namaste Madefromlucky - Ridden Out Captured in Time Golden Years - Frozen Tundra First Print Last Print - Rocket Ridge View Details Watch Replay"
     },
@@ -865,18 +613,6 @@
     {
       "title": "Gun Runner S. (BT)",
       "details": "Gun Runner S. (BT) Fair Grounds , Saturday, December 19, 2026, Race 11 STK 1 1/16 miles $100,000 2 yo Dirt FT Bearamour Vekoma - Rockport Beauty My Boy Gary Girvin - Solana Wind Just for Pipa Justify - Arya'slightnbolt View Details Watch Replay"
-    },
-    {
-      "title": "Fair Grounds, Race 10, MSW",
-      "details": "Fair Grounds, Race 10, MSW Fair Grounds , Saturday, December 19, 2026, Race 10 MSW 1 1/16 miles $55,000 2 yo Dirt FT Johnny Wyoming American Pharoah - Belle de Nuit (ARG) Hickory Good Magic - Code Name Kate Conley Curlin - Jamyson 'n Ginger View Details"
-    },
-    {
-      "title": "Fair Grounds, Race 9, MSW",
-      "details": "Fair Grounds, Race 9, MSW Fair Grounds , Saturday, December 19, 2026, Race 9 MSW 1 mile $55,000 Fillies 2 yo Turf FM Just Dance Justify - Dance Quietly Camphor Twirling Candy - Laurier Liam's Rose Liam's Map - Reggae Rose View Details"
-    },
-    {
-      "title": "Fair Grounds, Race 8, MSW",
-      "details": "Fair Grounds, Race 8, MSW Fair Grounds , Saturday, December 19, 2026, Race 8 MSW 6 furlongs $55,000 2 yo Dirt FT Kensai McKinzie - Shan's Tiger Mo Majesty Uncle Mo - Thatcher Flying Mitole Mitole - Firefly View Details"
     }
   ]
 }
