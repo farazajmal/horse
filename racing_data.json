@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 20, 2026 - 09:00 PM",
+  "last_updated": "December 20, 2026 - 11:00 PM",
   "year": 2026,
   "races": [
     {
@@ -361,6 +361,30 @@
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
+    },
+    {
+      "name": "Eddie Logan S.",
+      "raw_name": "Eddie Logan S.",
+      "track": "Santa Anita Park",
+      "grade": "Stakes",
+      "dist": "1 mile (Turf)",
+      "purse": "$100,000",
+      "date": "12/27",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Blue Norther S.",
+      "raw_name": "Blue Norther S.",
+      "track": "Santa Anita Park",
+      "grade": "Stakes",
+      "dist": "1 mile (Turf)",
+      "purse": "$100,000",
+      "date": "12/27",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
     }
   ],
   "horses": [
@@ -579,6 +603,14 @@
   ],
   "recent_results": [
     {
+      "title": "Belmont Park, Race 10, MCL",
+      "details": "Belmont Park, Race 10, MCL Belmont Park , Sunday, December 20, 2026, Race 10 MCL 1 1/16 miles $41,000 3 yo's up All Weather Track FT Agendum Known Agenda - Bettyfromtheblock Mr R T Medaglia d'Oro - Almashooqa Where's Your Boom Rock Your World - Aristra View Details"
+    },
+    {
+      "title": "Belmont Park, Race 9, AOC",
+      "details": "Belmont Park, Race 9, AOC Belmont Park , Sunday, December 20, 2026, Race 9 AOC 6 furlongs $87,000 3 yo's up All Weather Track FT Iron Palace Palace Malice - Daisy Elle Timing Difference Munnings - Bernadreamy Money Makes Money Kantharos - I Dare U Em View Details"
+    },
+    {
       "title": "Belmont Park, Race 8, ALW",
       "details": "Belmont Park, Race 8, ALW Belmont Park , Sunday, December 20, 2026, Race 8 ALW 5 1/2 furlongs $87,000 3 yo's up All Weather Track FT Fireballin Honest Mischief - Barbie On a Budget Light Fantastic City of Light - Spoken Not Broken Joker On Fire Practical Joke - Fire Assay View Details"
     },
@@ -603,40 +635,32 @@
       "details": "Belmont Park, Race 3, MCL Belmont Park , Sunday, December 20, 2026, Race 3 MCL 1 1/16 miles $51,000 3 yo's up All Weather Track FT Knowledge Sharing Maclean's Music - Mabsota Orgonite Liam's Map - Hessonite Languid Army Mule - Tiz Atlantis View Details"
     },
     {
+      "title": "Fair Grounds, Race 8, MSW",
+      "details": "Fair Grounds, Race 8, MSW Fair Grounds , Sunday, December 20, 2026, Race 8 MSW 1 mile 70 Yards $52,000 Fillies 2 yo Dirt FT Maranello Not This Time - Stave Clever Miss Gun Runner - Untapable Veles Twirling Candy - Study Hard View Details"
+    },
+    {
+      "title": "Fair Grounds, Race 7, MSW",
+      "details": "Fair Grounds, Race 7, MSW Fair Grounds , Sunday, December 20, 2026, Race 7 MSW 5 1/2 furlongs $52,000 Fillies 2 yo Turf FM Palestra Tiz the Law - Live Young Eze Yaupon - Chateau Hope Always Sunny Epicenter - Soluna View Details"
+    },
+    {
+      "title": "Fair Grounds, Race 6, ALW",
+      "details": "Fair Grounds, Race 6, ALW Fair Grounds , Sunday, December 20, 2026, Race 6 ALW 6 furlongs $53,000 Fillies and Mares 3 yo's up Dirt FT Divineintervention Volatile - Strike Free El Sunshine El Deal - Mirabeau Complete Wrap Independence Hall - Corluna View Details"
+    },
+    {
+      "title": "Fair Grounds, Race 5, ALW",
+      "details": "Fair Grounds, Race 5, ALW Fair Grounds , Sunday, December 20, 2026, Race 5 ALW 1 1/16 miles $53,000 Fillies and Mares 3 yo's up Turf FM Blame and Fortune Blame - Quippery Chat Room Good Magic - Street Rumor Toes City of Light - Ask Me When View Details"
+    },
+    {
       "title": "Fair Grounds, Race 3, MSW",
       "details": "Fair Grounds, Race 3, MSW Fair Grounds , Sunday, December 20, 2026, Race 3 MSW 5 1/2 furlongs $52,000 2 yo Turf FM Riorson Flameaway - Itsallaboutthehype Dough Belly Custom for Carlos - Causeforconfusion First U Make Atune Star Guitar - First U Make Aroux View Details"
     },
     {
-      "title": "Gulfstream Park, Race 7, AOC",
-      "details": "Gulfstream Park, Race 7, AOC Gulfstream Park , Sunday, December 20, 2026, Race 7 AOC 1 mile 70 Yards $58,000 2 yo All Weather Track FT Damavand Not This Time - Tempers Rising Colonel Duke Colonel Liam - Eva London Uriel's Decree Flameaway - Destiny's Reward View Details"
+      "title": "Gulfstream Park, Race 9, AOC",
+      "details": "Gulfstream Park, Race 9, AOC Gulfstream Park , Sunday, December 20, 2026, Race 9 AOC 1 mile 70 Yards $60,000 3 yo's up All Weather Track FT Tank Adios Charlie - Vegas Indecisiveness Decisive Moment - Cafe de Nuit Bonus Move Twirling Candy - Lady Mamba View Details"
     },
     {
-      "title": "Gulfstream Park, Race 5, AOC",
-      "details": "Gulfstream Park, Race 5, AOC Gulfstream Park , Sunday, December 20, 2026, Race 5 AOC 5 furlongs $58,000 Fillies 2 yo All Weather Track FT Sassy Sof Into Mischief - Golden Curl Medinah Into Mischief - Compelled Royal Companion War of Will - Not My Money View Details"
-    },
-    {
-      "title": "Laurel Park, Race 7, ALW",
-      "details": "Laurel Park, Race 7, ALW Laurel Park , Sunday, December 20, 2026, Race 7 ALW 1 1/16 miles $48,040 3 yo's up Dirt FT Master Schemer Blofeld - Missy Kim Let's Go Lando Game Winner - Steady N Love Alvy Accelerate - Wilburnmoney View Details"
-    },
-    {
-      "title": "Laurel Park, Race 6, MSW",
-      "details": "Laurel Park, Race 6, MSW Laurel Park , Sunday, December 20, 2026, Race 6 MSW 6 furlongs $50,470 2 yo Dirt FT Livin'thegoodlife Life Is Good - Divine Queen Sip of Manhattan Bourbon Courage - Over the Hillary McGirvin Girvin - Mine All Mine View Details"
-    },
-    {
-      "title": "Laurel Park, Race 1, MCL",
-      "details": "Laurel Park, Race 1, MCL Laurel Park , Sunday, December 20, 2026, Race 1 MCL 7 furlongs $32,950 Fillies 2 yo Dirt FT So Shy Mitole - Stage Fright Virginia Fab Blofeld - Falsehood Miss Little Mosler Mosler - Important View Details"
-    },
-    {
-      "title": "Mahoning Valley Racecourse, Race 8, ALW",
-      "details": "Mahoning Valley Racecourse, Race 8, ALW MAHONING VALLEY RACECOURSE , Sunday, December 20, 2026, Race 8 ALW 6 furlongs $33,700 Fillies and Mares 3 yo's up Dirt MY Bold Sally Bold Red - Blaze of Joy Lizzy's Dream Dreamliner - A Rose for Lizzy Gypsy Kat William's Kitten - Daylight Katy View Details"
-    },
-    {
-      "title": "Mahoning Valley Racecourse, Race 1, MSW",
-      "details": "Mahoning Valley Racecourse, Race 1, MSW MAHONING VALLEY RACECOURSE , Sunday, December 20, 2026, Race 1 MSW 5 1/2 furlongs $24,300 Fillies 2 yo Dirt MY Final Intention Mitole - Wild Intention Irish Daisy Mor Spirit - Sweet Tassa Mesdemon Spun to Run - Tiz Da Biz View Details"
-    },
-    {
-      "title": "Oaklawn Park, Race 4, ALW",
-      "details": "Oaklawn Park, Race 4, ALW Oaklawn Park , Sunday, December 20, 2026, Race 4 ALW 6 furlongs $115,000 Fillies and Mares 3 yo's up Dirt FT River Wind Lexitonian - Rachae Leigh Kaykay Charlatan - Life's Blessings Prowess Tiz the Law - Sweet August Lady View Details"
+      "title": "Gulfstream Park, Race 8, AOC",
+      "details": "Gulfstream Park, Race 8, AOC Gulfstream Park , Sunday, December 20, 2026, Race 8 AOC 1 mile $58,000 3 yo's up Dirt FT Game for It Known Agenda - Manahatta Lincoln's Law Liam's Map - Bernadreamy Grittiness Curlin - Coach Rocks View Details"
     }
   ]
 }
