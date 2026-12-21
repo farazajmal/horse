@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 21, 2026 - 09:00 AM",
+  "last_updated": "December 21, 2026 - 11:00 AM",
   "year": 2026,
   "races": [
     {
@@ -522,8 +522,8 @@
     {
       "rank": 1,
       "name": "Flavien Prat",
-      "sub": "Starts: 1,328 • Wins: 326 (25%)",
-      "cash": "$45,762,039",
+      "sub": "Starts: 1,330 • Wins: 327 (25%)",
+      "cash": "$45,786,439",
       "flag": "👤"
     },
     {
@@ -543,43 +543,43 @@
     {
       "rank": 4,
       "name": "Manuel Franco",
-      "sub": "Starts: 1,433 • Wins: 304 (21%)",
-      "cash": "$28,120,786",
+      "sub": "Starts: 1,442 • Wins: 306 (21%)",
+      "cash": "$28,206,577",
       "flag": "👤"
     },
     {
       "rank": 5,
       "name": "Tyler Gaffalione",
-      "sub": "Starts: 1,332 • Wins: 204 (15%)",
-      "cash": "$27,507,824",
+      "sub": "Starts: 1,336 • Wins: 204 (15%)",
+      "cash": "$27,530,094",
       "flag": "👤"
     },
     {
       "rank": 6,
       "name": "Luis Saez",
-      "sub": "Starts: 1,270 • Wins: 222 (17%)",
-      "cash": "$25,618,695",
+      "sub": "Starts: 1,277 • Wins: 224 (18%)",
+      "cash": "$25,680,785",
       "flag": "👤"
     },
     {
       "rank": 7,
       "name": "John R. Velazquez",
-      "sub": "Starts: 844 • Wins: 137 (16%)",
-      "cash": "$22,847,509",
+      "sub": "Starts: 847 • Wins: 137 (16%)",
+      "cash": "$22,865,349",
       "flag": "👤"
     },
     {
       "rank": 8,
       "name": "Junior Alvarado",
-      "sub": "Starts: 749 • Wins: 109 (15%)",
-      "cash": "$19,054,945",
+      "sub": "Starts: 751 • Wins: 109 (15%)",
+      "cash": "$19,069,985",
       "flag": "👤"
     },
     {
       "rank": 9,
       "name": "Paco Lopez",
-      "sub": "Starts: 1,484 • Wins: 354 (24%)",
-      "cash": "$16,538,668",
+      "sub": "Starts: 1,490 • Wins: 354 (24%)",
+      "cash": "$16,554,593",
       "flag": "👤"
     },
     {
@@ -592,15 +592,15 @@
     {
       "rank": 11,
       "name": "Kendrick Carmouche",
-      "sub": "Starts: 881 • Wins: 136 (15%)",
-      "cash": "$13,043,023",
+      "sub": "Starts: 887 • Wins: 137 (15%)",
+      "cash": "$13,119,543",
       "flag": "👤"
     },
     {
       "rank": 12,
       "name": "Javier Castellano",
-      "sub": "Starts: 736 • Wins: 119 (16%)",
-      "cash": "$12,418,313",
+      "sub": "Starts: 737 • Wins: 119 (16%)",
+      "cash": "$12,420,123",
       "flag": "👤"
     },
     {
@@ -620,8 +620,8 @@
     {
       "rank": 15,
       "name": "Mychel J. Sanchez",
-      "sub": "Starts: 1,291 • Wins: 289 (22%)",
-      "cash": "$11,045,367",
+      "sub": "Starts: 1,294 • Wins: 291 (22%)",
+      "cash": "$11,076,127",
       "flag": "👤"
     }
   ],
