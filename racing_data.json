@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 21, 2026 - 09:00 PM",
+  "last_updated": "December 21, 2026 - 11:00 PM",
   "year": 2026,
   "races": [
     {
@@ -627,6 +627,10 @@
   ],
   "recent_results": [
     {
+      "title": "Delta Downs, Race 8, AOC",
+      "details": "Delta Downs, Race 8, AOC Delta Downs , Monday, December 21, 2026, Race 8 AOC 5 furlongs $38,000 Fillies and Mares 3 yo's up Dirt FT Whisper Me a Smile Carpe Diem - Bold Question Nana's Corn Muffin Oscar Performance - Nothing But Netta D's a Rock Bustin Stones - Sutra View Details"
+    },
+    {
       "title": "Mahoning Valley Racecourse, Race 8, MSW",
       "details": "Mahoning Valley Racecourse, Race 8, MSW MAHONING VALLEY RACECOURSE , Monday, December 21, 2026, Race 8 MSW 6 furlongs $31,800 Fillies 2 yo Dirt MY Kaley Ironwood - Cuoco Baroness One Sided - Cowboy's Princess Niebla Indy Wind - Cape Fog View Details"
     },
@@ -681,10 +685,6 @@
     {
       "title": "Belmont Park, Race 3, MCL",
       "details": "Belmont Park, Race 3, MCL Belmont Park , Sunday, December 20, 2026, Race 3 MCL 1 1/16 miles $51,000 3 yo's up All Weather Track FT Knowledge Sharing Maclean's Music - Mabsota Orgonite Liam's Map - Hessonite Languid Army Mule - Tiz Atlantis View Details Watch Replay"
-    },
-    {
-      "title": "Fair Grounds, Race 8, MSW",
-      "details": "Fair Grounds, Race 8, MSW Fair Grounds , Sunday, December 20, 2026, Race 8 MSW 1 mile 70 Yards $52,000 Fillies 2 yo Dirt FT Maranello Not This Time - Stave Clever Miss Gun Runner - Untapable Veles Twirling Candy - Study Hard View Details"
     }
   ]
 }
