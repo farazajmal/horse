@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 22, 2026 - 05:00 PM",
+  "last_updated": "December 22, 2026 - 07:00 PM",
   "year": 2026,
   "races": [
     {
@@ -406,6 +406,30 @@
       "dist": "1 mile (Turf)",
       "purse": "$100,000",
       "date": "12/27",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Orleans S.",
+      "raw_name": "Orleans S.",
+      "track": "Delta Downs",
+      "grade": "Stakes",
+      "dist": "5 furlongs (Dirt)",
+      "purse": "$100,000",
+      "date": "12/29",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "My Trusty Cat S.",
+      "raw_name": "My Trusty Cat S.",
+      "track": "Delta Downs",
+      "grade": "Stakes",
+      "dist": "7 furlongs (Dirt)",
+      "purse": "$100,000",
+      "date": "12/29",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
