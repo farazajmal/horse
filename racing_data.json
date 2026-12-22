@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 22, 2026 - 09:00 PM",
+  "last_updated": "December 22, 2026 - 11:00 PM",
   "year": 2026,
   "races": [
     {
@@ -651,6 +651,10 @@
   ],
   "recent_results": [
     {
+      "title": "Boyd Rewards S.",
+      "details": "Boyd Rewards S. Delta Downs , Tuesday, December 22, 2026, Race 8 STK 7 1/2 furlongs $125,000 3 yo's up Dirt WF Kenmore West West Coast - It's Been Nice Mogumbeaux Mo Tom - Fiftyshadesofnay Sounds Like Power Power Jam - Street Sounds View Details"
+    },
+    {
       "title": "Delta Downs, Race 3, MCL",
       "details": "Delta Downs, Race 3, MCL Delta Downs , Tuesday, December 22, 2026, Race 3 MCL 5 furlongs $39,000 3 yo's up Dirt WF First Samaritan Good Samaritan - Laine's Song He's Wicked Bobby's Wicked One - Rosalba Maria (VEN) Mypartner Mean Season - Dixie Brees View Details"
     },
@@ -669,6 +673,10 @@
     {
       "title": "Mahoning Valley Racecourse, Race 6, MSW",
       "details": "Mahoning Valley Racecourse, Race 6, MSW MAHONING VALLEY RACECOURSE , Tuesday, December 22, 2026, Race 6 MSW 1 mile $24,300 3, 4, 5 6 yo's Dirt GD Steel Golden Gun Runner - Zia's Song Army Fever Army Mule - Fighting Market Talldrinkofwater Temple City - Plein Air View Details"
+    },
+    {
+      "title": "Parx Racing, Race 9, STR",
+      "details": "Parx Racing, Race 9, STR Parx Racing , Tuesday, December 22, 2026, Race 9 STR 1 1/16 miles $40,000 3 yo's up Dirt FT Hey Porter Upstart - Freedom Town Electric Eel Sea Wizard - She's Hot Wired Hurry Hurry Accelerate - Grassy Nellie View Details"
     },
     {
       "title": "Parx Racing, Race 8, MSW",
@@ -701,10 +709,6 @@
     {
       "title": "Parx Racing, Race 7, MSW",
       "details": "Parx Racing, Race 7, MSW Parx Racing , Monday, December 21, 2026, Race 7 MSW 1 mile $60,000 3 yo's up Dirt FT Resolute Tapit - Conquest (IRE) Winfred Winchill - Borino Sam's Glory Uptowncharlybrown - Courtage View Details Watch Replay"
-    },
-    {
-      "title": "Parx Racing, Race 4, MCL",
-      "details": "Parx Racing, Race 4, MCL Parx Racing , Monday, December 21, 2026, Race 4 MCL 6 1/2 furlongs $26,000 2 yo Dirt FT Judge Caprio Capo Kane - Tiz a Date Awesome Moment Tonalist - Her Big Moment Daves Command Post Command Post - Shaunna Alexandra View Details Watch Replay"
     }
   ]
 }
