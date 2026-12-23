@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 23, 2026 - 07:00 PM",
+  "last_updated": "December 23, 2026 - 09:00 PM",
   "year": 2026,
   "races": [
     {
@@ -433,6 +433,66 @@
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
+    },
+    {
+      "name": "Jean Lafitte S.",
+      "raw_name": "Jean Lafitte S.",
+      "track": "Delta Downs",
+      "grade": "Stakes",
+      "dist": "7 furlongs (Dirt)",
+      "purse": "$100,000",
+      "date": "12/30",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Sam's Town S.",
+      "raw_name": "Sam's Town S.",
+      "track": "Delta Downs",
+      "grade": "Stakes",
+      "dist": "5 furlongs (Dirt)",
+      "purse": "$100,000",
+      "date": "12/30",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Kris Kringle S.",
+      "raw_name": "Kris Kringle S.",
+      "track": "Parx Racing",
+      "grade": "Stakes",
+      "dist": "1 1/16 miles (Dirt)",
+      "purse": "$75,000",
+      "date": "12/31",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Blitzen S.",
+      "raw_name": "Blitzen S.",
+      "track": "Parx Racing",
+      "grade": "Stakes",
+      "dist": "7 furlongs (Dirt)",
+      "purse": "$75,000",
+      "date": "12/31",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Mrs. Claus S.",
+      "raw_name": "Mrs. Claus S.",
+      "track": "Parx Racing",
+      "grade": "Stakes",
+      "dist": "7 furlongs (Dirt)",
+      "purse": "$75,000",
+      "date": "12/31",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
     }
   ],
   "horses": [
@@ -651,8 +711,20 @@
   ],
   "recent_results": [
     {
+      "title": "Delta Downs, Race 3, MCL",
+      "details": "Delta Downs, Race 3, MCL Delta Downs , Wednesday, December 23, 2026, Race 3 MCL 5 furlongs $39,000 Fillies and Mares 3 yo's up Dirt FT Perfect Tempo Apriority - Tenpins Tempo Itty Bitty Kitty Unified - Coteau Kitten Bandit's Escape Time Bandit - Dejoke's Song View Details"
+    },
+    {
       "title": "Mahoning Valley Racecourse, Race 1, MSW",
       "details": "Mahoning Valley Racecourse, Race 1, MSW MAHONING VALLEY RACECOURSE , Wednesday, December 23, 2026, Race 1 MSW 6 furlongs $31,800 Fillies and Mares 3, 4, 5 6 yo's Dirt SY O Sugar Sugar Air Strike - Family Cause Fabulous Song Itsthesameoldsong - Made in His Image Stoptalkingsarah Snag - Chain Yanker View Details"
+    },
+    {
+      "title": "Parx Racing, Race 7, STR",
+      "details": "Parx Racing, Race 7, STR Parx Racing , Wednesday, December 23, 2026, Race 7 STR 6 1/2 furlongs $40,000 Fillies and Mares 3 yo's up Dirt FT Miss Anna Bella Outwork - Sweet Lady Cash the Check Gunnevera - Commissio Lady Zeta Midshipman - Lemon Patch View Details"
+    },
+    {
+      "title": "Parx Racing, Race 6, MCL",
+      "details": "Parx Racing, Race 6, MCL Parx Racing , Wednesday, December 23, 2026, Race 6 MCL 6 1/2 furlongs $26,000 Fillies 2 yo Dirt FT Bless Your Soul Essential Quality - De la Soul Sorrengail Lookin At Lucky - Gwendolyn R J's Girl Epicenter - Cableknit View Details"
     },
     {
       "title": "Parx Racing, Race 3, MSW",
