@@ -1,19 +1,7 @@
 {
-  "last_updated": "December 23, 2026 - 03:00 AM",
+  "last_updated": "December 23, 2026 - 05:00 AM",
   "year": 2026,
   "races": [
-    {
-      "name": "Boyd Rewards S.",
-      "raw_name": "Boyd Rewards S.",
-      "track": "Delta Downs",
-      "grade": "Stakes",
-      "dist": "7 1/2 furlongs (Dirt)",
-      "purse": "$125,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
     {
       "name": "Rosewater S.",
       "raw_name": "Rosewater S.",
@@ -21,7 +9,7 @@
       "grade": "Stakes",
       "dist": "7 1/2 furlongs (Dirt)",
       "purse": "$125,000",
-      "date": "12/23",
+      "date": "Today",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -685,30 +673,6 @@
     {
       "title": "Parx Racing, Race 6, MSW",
       "details": "Parx Racing, Race 6, MSW Parx Racing , Tuesday, December 22, 2026, Race 6 MSW 6 furlongs $60,000 2 yo Dirt FT My Pretty Boy Volatile - True Yankee Chef Sparrow Maximus Mischief - Bouquet of Gold Penniless Pauly Eastwood - Streak of Kitten View Details Watch Replay"
-    },
-    {
-      "title": "Delta Downs, Race 8, AOC",
-      "details": "Delta Downs, Race 8, AOC Delta Downs , Monday, December 21, 2026, Race 8 AOC 5 furlongs $38,000 Fillies and Mares 3 yo's up Dirt FT Whisper Me a Smile Carpe Diem - Bold Question Nana's Corn Muffin Oscar Performance - Nothing But Netta D's a Rock Bustin Stones - Sutra View Details Watch Replay"
-    },
-    {
-      "title": "Mahoning Valley Racecourse, Race 8, MSW",
-      "details": "Mahoning Valley Racecourse, Race 8, MSW MAHONING VALLEY RACECOURSE , Monday, December 21, 2026, Race 8 MSW 6 furlongs $31,800 Fillies 2 yo Dirt MY Kaley Ironwood - Cuoco Baroness One Sided - Cowboy's Princess Niebla Indy Wind - Cape Fog View Details"
-    },
-    {
-      "title": "Mahoning Valley Racecourse, Race 7, ALW",
-      "details": "Mahoning Valley Racecourse, Race 7, ALW MAHONING VALLEY RACECOURSE , Monday, December 21, 2026, Race 7 ALW 1 mile $33,700 3 yo's up Dirt MY Camp Perry Fort Larned - Still Shea to Me El Canelo One Dynamic Racer - Ameribelle Music Mo Dreamliner - Mo Margarita View Details"
-    },
-    {
-      "title": "Mahoning Valley Racecourse, Race 6, ALW",
-      "details": "Mahoning Valley Racecourse, Race 6, ALW MAHONING VALLEY RACECOURSE , Monday, December 21, 2026, Race 6 ALW 1 mile $26,400 Fillies and Mares 3 yo's up Dirt MY State Charmer Silver State - Cloud Charmer Carmel Rose Cinco Charlie - Beautiful Wife Lu's Redemption Catholic Boy - Bajan Beach View Details"
-    },
-    {
-      "title": "Parx Racing, Race 8, ALW",
-      "details": "Parx Racing, Race 8, ALW Parx Racing , Monday, December 21, 2026, Race 8 ALW 6 furlongs $50,000 Fillies and Mares 3 yo's up Dirt FT Prayed for Girl American Pharoah - Linda Mimi Central to Success Central Banker - Cimbria Don't Listen Will Take Charge - Game Trail View Details Watch Replay"
-    },
-    {
-      "title": "Parx Racing, Race 7, MSW",
-      "details": "Parx Racing, Race 7, MSW Parx Racing , Monday, December 21, 2026, Race 7 MSW 1 mile $60,000 3 yo's up Dirt FT Resolute Tapit - Conquest (IRE) Winfred Winchill - Borino Sam's Glory Uptowncharlybrown - Courtage View Details Watch Replay"
     }
   ]
 }
