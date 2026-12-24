@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 24, 2026 - 09:00 PM",
+  "last_updated": "December 24, 2026 - 11:00 PM",
   "year": 2026,
   "races": [
     {
@@ -699,6 +699,14 @@
   ],
   "recent_results": [
     {
+      "title": "Dania Beach S. (BT)",
+      "details": "Dania Beach S. (BT) Gulfstream Park , Thursday, December 24, 2026, Race 10 STK 1 mile $150,000 2 yo Turf FM Liam's Law Colonel Liam - Quickasakitten Coast Highway Corniche - Lemoncita Jaded Olympiad - Lady Pewitt View Details"
+    },
+    {
+      "title": "Gulfstream Park, Race 9, AOC",
+      "details": "Gulfstream Park, Race 9, AOC Gulfstream Park , Thursday, December 24, 2026, Race 9 AOC 1 1/16 miles $58,000 2 yo Dirt FT Start the Disco Upstart - Disco Barbie Donegal Luster City of Light - Rehearsed Flight Command Flightline - Stonetonic View Details"
+    },
+    {
       "title": "Cash Run S. (BT)",
       "details": "Cash Run S. (BT) Gulfstream Park , Thursday, December 24, 2026, Race 7 STK 1 mile $150,000 Fillies 2 yo Dirt FT R Island Jewel Awesome Slew - Hello Juliet Peppermint Quill Jack Christopher - Ladies Night Scottish Lass McKinzie - Tapicat View Details"
     },
@@ -709,6 +717,10 @@
     {
       "title": "Gulfstream Park, Race 4, AOC",
       "details": "Gulfstream Park, Race 4, AOC Gulfstream Park , Thursday, December 24, 2026, Race 4 AOC 1 1/16 miles $59,000 Fillies and Mares 3 yo's up Turf FM Veil (BRZ) Can the Man - Vestida de Noiva (BRZ) City Minute Not This Time - E Built This City Ramsey Pond Divisidero - Surfs Edge View Details"
+    },
+    {
+      "title": "Tampa Bay Downs, Race 8, MSW",
+      "details": "Tampa Bay Downs, Race 8, MSW Tampa Bay Downs , Thursday, December 24, 2026, Race 8 MSW 7 furlongs $56,000 Fillies 2 yo Dirt FT Coherent Speaker's Corner - Handbelle Anchor Tenant Epicenter - Ria Munk Empress Warrior Jackie's Warrior - Princessof the Nyl View Details"
     },
     {
       "title": "Tampa Bay Downs, Race 6, AOC",
@@ -745,18 +757,6 @@
     {
       "title": "Parx Racing, Race 6, MCL",
       "details": "Parx Racing, Race 6, MCL Parx Racing , Wednesday, December 23, 2026, Race 6 MCL 6 1/2 furlongs $26,000 Fillies 2 yo Dirt FT Bless Your Soul Essential Quality - De la Soul Sorrengail Lookin At Lucky - Gwendolyn R J's Girl Epicenter - Cableknit View Details Watch Replay"
-    },
-    {
-      "title": "Parx Racing, Race 3, MSW",
-      "details": "Parx Racing, Race 3, MSW Parx Racing , Wednesday, December 23, 2026, Race 3 MSW 6 furlongs $60,000 Fillies and Mares 3 yo's up Dirt FT The Chub Express Hey Chub - Legal Redemption Punch and Judy Wicked Strong - Punch Maryland Slash Alley Empire Way - Sean's Creation View Details Watch Replay"
-    },
-    {
-      "title": "Tampa Bay Downs, Race 8, AOC",
-      "details": "Tampa Bay Downs, Race 8, AOC Tampa Bay Downs , Wednesday, December 23, 2026, Race 8 AOC 1 mile 40 Yards $56,000 3 yo's up Dirt FT Globes Brethren - Pink Poppy Tifosi Practical Joke - Wheatfield Bold Stand Curlin - Indulgent View Details Watch Replay"
-    },
-    {
-      "title": "Tampa Bay Downs, Race 3, AOC",
-      "details": "Tampa Bay Downs, Race 3, AOC Tampa Bay Downs , Wednesday, December 23, 2026, Race 3 AOC 1 mile 40 Yards $56,000 Fillies and Mares 3 yo's up Dirt FT Episodic Uncle Mo - Uno Duo Wits and Wagers Union Rags - Mines and Magic Thea Temple City - Caney Creek View Details Watch Replay"
     }
   ]
 }
