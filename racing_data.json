@@ -1,55 +1,7 @@
 {
-  "last_updated": "December 25, 2026 - 03:00 AM",
+  "last_updated": "December 25, 2026 - 05:00 AM",
   "year": 2026,
   "races": [
-    {
-      "name": "Cash Run S.",
-      "raw_name": "Cash Run S.",
-      "track": "Gulfstream Park",
-      "grade": "Stakes",
-      "dist": "1 mile (Dirt)",
-      "purse": "$150,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Dania Beach S.",
-      "raw_name": "Dania Beach S.",
-      "track": "Gulfstream Park",
-      "grade": "Stakes",
-      "dist": "1 mile (Turf)",
-      "purse": "$150,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Parx Future Stars Filly Division S.",
-      "raw_name": "Parx Future Stars Filly Division S.",
-      "track": "Parx Racing",
-      "grade": "Stakes",
-      "dist": "7 furlongs (Dirt)",
-      "purse": "$75,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "Parx Future Stars S.",
-      "raw_name": "Parx Future Stars S.",
-      "track": "Parx Racing",
-      "grade": "Stakes",
-      "dist": "7 furlongs (Dirt)",
-      "purse": "$75,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
     {
       "name": "Clasico Navidad S. (G1)",
       "raw_name": "Clasico Navidad S. (G1)",
@@ -57,7 +9,7 @@
       "grade": "Grade 1",
       "dist": "1 1/16 miles (Dirt)",
       "purse": "$75,000",
-      "date": "12/25",
+      "date": "Today",
       "country": "Puerto Rico",
       "flag": "🇵🇷",
       "isUsa": false
@@ -741,34 +693,6 @@
     {
       "title": "Tampa Bay Downs, Race 5, AOC",
       "details": "Tampa Bay Downs, Race 5, AOC Tampa Bay Downs , Thursday, December 24, 2026, Race 5 AOC 6 1/2 furlongs $56,000 2 yo Dirt FT Pinpoint Not This Time - Magic Circle Into Music Mutasaabeq - My Sister's Keeper Uncle Kef Uncle Chuck - Alexandra Kay View Details Watch Replay"
-    },
-    {
-      "title": "Rosewater S.",
-      "details": "Rosewater S. Delta Downs , Wednesday, December 23, 2026, Race 8 STK 7 1/2 furlongs $125,000 Fillies and Mares 3 yo's up Dirt FT Serious Rock Rock Your World - Serious Steam Moonie Pie Dialed In - Heatseeker Sharon Saved by Grace Star Guitar - Graceful Request View Details Watch Replay View Stakes Recap"
-    },
-    {
-      "title": "Delta Downs, Race 3, MCL",
-      "details": "Delta Downs, Race 3, MCL Delta Downs , Wednesday, December 23, 2026, Race 3 MCL 5 furlongs $39,000 Fillies and Mares 3 yo's up Dirt FT Perfect Tempo Apriority - Tenpins Tempo Itty Bitty Kitty Unified - Coteau Kitten Bandit's Escape Time Bandit - Dejoke's Song View Details Watch Replay"
-    },
-    {
-      "title": "Mahoning Valley Racecourse, Race 1, MSW",
-      "details": "Mahoning Valley Racecourse, Race 1, MSW MAHONING VALLEY RACECOURSE , Wednesday, December 23, 2026, Race 1 MSW 6 furlongs $31,800 Fillies and Mares 3, 4, 5 6 yo's Dirt SY O Sugar Sugar Air Strike - Family Cause Fabulous Song Itsthesameoldsong - Made in His Image Stoptalkingsarah Snag - Chain Yanker View Details"
-    },
-    {
-      "title": "Parx Racing, Race 10, STR",
-      "details": "Parx Racing, Race 10, STR Parx Racing , Wednesday, December 23, 2026, Race 10 STR 6 1/2 furlongs $40,000 3 yo's up Dirt FT War Master Mastery - Sexy Reasons (ARG) Commingling Social Inclusion - Rhyme N Rhythm Bourbon Aficionado Bourbon Courage - Barouchka View Details Watch Replay"
-    },
-    {
-      "title": "Parx Racing, Race 9, AOC",
-      "details": "Parx Racing, Race 9, AOC Parx Racing , Wednesday, December 23, 2026, Race 9 AOC 6 furlongs $52,000 Fillies and Mares 3 yo's up Dirt FT West of Lex Practical Joke - Classydame Volleyballprincess Mo Town - Prom Dress Missy Sixtysix Hoppertunity - Sixtysix Margaux View Details Watch Replay"
-    },
-    {
-      "title": "Parx Racing, Race 7, STR",
-      "details": "Parx Racing, Race 7, STR Parx Racing , Wednesday, December 23, 2026, Race 7 STR 6 1/2 furlongs $40,000 Fillies and Mares 3 yo's up Dirt FT Miss Anna Bella Outwork - Sweet Lady Cash the Check Gunnevera - Commissio Lady Zeta Midshipman - Lemon Patch View Details Watch Replay"
-    },
-    {
-      "title": "Parx Racing, Race 6, MCL",
-      "details": "Parx Racing, Race 6, MCL Parx Racing , Wednesday, December 23, 2026, Race 6 MCL 6 1/2 furlongs $26,000 Fillies 2 yo Dirt FT Bless Your Soul Essential Quality - De la Soul Sorrengail Lookin At Lucky - Gwendolyn R J's Girl Epicenter - Cableknit View Details Watch Replay"
     }
   ]
 }
