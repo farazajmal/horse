@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 26, 2026 - 09:00 PM",
+  "last_updated": "December 26, 2026 - 11:00 PM",
   "year": 2026,
   "races": [
     {
@@ -433,6 +433,18 @@
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
+    },
+    {
+      "name": "Gowell S.",
+      "raw_name": "Gowell S.",
+      "track": "Turfway Park",
+      "grade": "Stakes",
+      "dist": "6 furlongs (All Weather Track)",
+      "purse": "$125,000",
+      "date": "1/1",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
     }
   ],
   "horses": [
@@ -651,6 +663,18 @@
   ],
   "recent_results": [
     {
+      "title": "Belmont Park, Race 11, AOC",
+      "details": "Belmont Park, Race 11, AOC Belmont Park , Saturday, December 26, 2026, Race 11 AOC 1 1/16 miles $87,000 3 yo's up All Weather Track FT Fateful Lightning Tapit - Gamble's Ghost Leon Blue Mo Town - Alana's Allure Urgency Knicks Go - Janetstickettocats View Details"
+    },
+    {
+      "title": "Saratoga Dew S. (BT)",
+      "details": "Saratoga Dew S. (BT) Belmont Park , Saturday, December 26, 2026, Race 10 STK 1 1/16 miles $200,000 Fillies 2 yo All Weather Track FT Glorious Gem Tonalist - Like a Gem Sunday Finery Mystic Guide - Aunty Mo Belmont Street Corniche - Battle Charge View Details"
+    },
+    {
+      "title": "Gander S. (BT)",
+      "details": "Gander S. (BT) Belmont Park , Saturday, December 26, 2026, Race 9 STK 1 1/16 miles $200,000 2 yo All Weather Track FT Jordan the Caddy Charlatan - Miss Mo Mentum Big Handsome City of Light - Assertive Style Canada Medaglia d'Oro - Season Ticket View Details"
+    },
+    {
       "title": "Bar Of Gold S. (BT)",
       "details": "Bar Of Gold S. (BT) Belmont Park , Saturday, December 26, 2026, Race 8 STK 6 furlongs $200,000 Fillies 2 yo All Weather Track FT Luck Penny McKinzie - Compulsion Lamirada Army Mule - Sister Nova Cattrall Corniche - Decor View Details"
     },
@@ -683,32 +707,20 @@
       "details": "Belmont Park, Race 1, MSW Belmont Park , Saturday, December 26, 2026, Race 1 MSW 1 1/16 miles $85,000 2 yo All Weather Track FT Tinian Omaha Beach - American Lynx Ed Charles Keepmeinmind - Kaiserin Cuylle Independence Hall - Zindra View Details"
     },
     {
-      "title": "Fair Grounds, Race 4, ALW",
-      "details": "Fair Grounds, Race 4, ALW Fair Grounds , Saturday, December 26, 2026, Race 4 ALW 1 mile 70 Yards $54,000 3 yo's up Dirt FT Preside Tiz the Law - Georgian Dancer Cajun Moviestar Astrology - Rich Rezultz Remi Goldencents - Hyper Piper View Details"
+      "title": "Fair Grounds, Race 8, MSW",
+      "details": "Fair Grounds, Race 8, MSW Fair Grounds , Saturday, December 26, 2026, Race 8 MSW 6 furlongs $52,000 3 yo's up Dirt FT Circle Me Kantharos - Flat Out Charming Jazz Man Uncle Mo - Gaelic Tales Builder's Remedy Liam's Map - Mistical Plan View Details"
     },
     {
-      "title": "Gulfstream Park, Race 6, AOC",
-      "details": "Gulfstream Park, Race 6, AOC Gulfstream Park , Saturday, December 26, 2026, Race 6 AOC 1 1/16 miles $58,000 Fillies and Mares 3 yo's up Turf FM Alibi Munnings - Fools Gold Gum Twirling Candy - Spellbind (GB) Cryingintherain (GB) Havana Grey (GB) - Midnight Dance (IRE) View Details"
+      "title": "Woodchopper S. (BT)",
+      "details": "Woodchopper S. (BT) Fair Grounds , Saturday, December 26, 2026, Race 7 STK 1 1/16 miles $100,000 3 yo Turf YL Chambersville Twirling Candy - Reef Point Touch of Fire Constitution - Mexican Gold Supercharger Constitution - She's Our Charm View Details"
     },
     {
-      "title": "Gulfstream Park, Race 4, AOC",
-      "details": "Gulfstream Park, Race 4, AOC Gulfstream Park , Saturday, December 26, 2026, Race 4 AOC 1 1/16 miles $59,000 3 yo's up Turf FM Pitkin Nyquist - Walkabout McRavin Uncle Mo - Photograph Tenacious Leader Not This Time - Diamonds and Rust View Details"
+      "title": "Fair Grounds, Race 6, ALW",
+      "details": "Fair Grounds, Race 6, ALW Fair Grounds , Saturday, December 26, 2026, Race 6 ALW 1 1/16 miles $53,000 3 yo's up Dirt FT Bourbon Flight McKinzie - Darkwingsoverdubai Pied Piper Take Charge Indy - Maho Bay King of Ashes Street Sense - Causeforcommotion View Details"
     },
     {
-      "title": "Gulfstream Park, Race 1, MSW",
-      "details": "Gulfstream Park, Race 1, MSW Gulfstream Park , Saturday, December 26, 2026, Race 1 MSW 1 mile $57,000 Fillies 2 yo Turf FM Cornichiwa Corniche - Chaybaby Peaceably Epicenter - Peaceful Special Butterfly Flightline - Special Me View Details"
-    },
-    {
-      "title": "Juvenile S. (BT)",
-      "details": "Juvenile S. (BT) Laurel Park , Saturday, December 26, 2026, Race 8 STK 7 furlongs $125,000 2 yo Dirt FT Monster Mitch Great Notion - Las Setas Prince of Peace Cairo Prince - Jewell's Song Remembertheword Thousand Words - Requesting View Details"
-    },
-    {
-      "title": "Juvenile Filly S. (BT)",
-      "details": "Juvenile Filly S. (BT) Laurel Park , Saturday, December 26, 2026, Race 7 STK 7 furlongs $125,000 Fillies 2 yo Dirt FT Just Gia Army Mule - Hello Now Nial and Pray Catholic Boy - Church Perpetual Notion Great Notion - Elusory View Details"
-    },
-    {
-      "title": "Laurel Park, Race 6, ALW",
-      "details": "Laurel Park, Race 6, ALW Laurel Park , Saturday, December 26, 2026, Race 6 ALW 6 furlongs $52,020 Fillies and Mares 3 yo's up Dirt FT Supplier Gun Runner - Best Performance Collective Bargain Maxfield - Unionduesincluded Why Tacitus - What What What View Details"
+      "title": "Fair Grounds, Race 5, MSW",
+      "details": "Fair Grounds, Race 5, MSW Fair Grounds , Saturday, December 26, 2026, Race 5 MSW 5 1/2 furlongs $52,000 2 yo Turf YL Gold Eagle Golden Pal - Kitty Bullet Mims Maclean's Music - Jewel in the Crown Larmore Oscar Performance - Lady Astola View Details"
     }
   ]
 }
