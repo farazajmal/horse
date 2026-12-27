@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 27, 2026 - 09:00 PM",
+  "last_updated": "December 27, 2026 - 11:00 PM",
   "year": 2026,
   "races": [
     {
@@ -219,6 +219,30 @@
       "isUsa": true
     },
     {
+      "name": "Janus S.",
+      "raw_name": "Janus S.",
+      "track": "Gulfstream Park",
+      "grade": "Stakes",
+      "dist": "5 furlongs (Turf)",
+      "purse": "$125,000",
+      "date": "1/2",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Mr. Prospector S. (G3)",
+      "raw_name": "Mr. Prospector S. (G3)",
+      "track": "Gulfstream Park",
+      "grade": "Grade 3",
+      "dist": "7 furlongs (Dirt)",
+      "purse": "$150,000",
+      "date": "1/2",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
       "name": "Astral Spa Overnight S.",
       "raw_name": "Astral Spa Overnight S.",
       "track": "Oaklawn Park",
@@ -237,6 +261,18 @@
       "grade": "Stakes",
       "dist": "1 1/16 miles (Dirt)",
       "purse": "$250,000",
+      "date": "1/2",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Turfway Prevue S.",
+      "raw_name": "Turfway Prevue S.",
+      "track": "Turfway Park",
+      "grade": "Stakes",
+      "dist": "6 1/2 furlongs (All Weather Track)",
+      "purse": "$125,000",
       "date": "1/2",
       "country": "USA",
       "flag": "🇺🇸",
@@ -459,6 +495,14 @@
   ],
   "recent_results": [
     {
+      "title": "Belmont Park, Race 10, MCL",
+      "details": "Belmont Park, Race 10, MCL Belmont Park , Sunday, December 27, 2026, Race 10 MCL 5 1/2 furlongs $32,000 3 yo's up All Weather Track FT Bourbon Hangover Bourbon Courage - Hey Laura Notion in Motion Great Notion - Emma'sdiamonddiva Engraved Kantharos - Corner Three View Details"
+    },
+    {
+      "title": "Belmont Park, Race 9, AOC",
+      "details": "Belmont Park, Race 9, AOC Belmont Park , Sunday, December 27, 2026, Race 9 AOC 1 1/16 miles $87,000 Fillies and Mares 3 yo's up All Weather Track FT Miss Twitter Not This Time - Tigress Tale Great Mates (GB) Massaat (IRE) - Kune Kune (GB) Ellesmere Island Frosted - Island Reward View Details"
+    },
+    {
       "title": "Belmont Park, Race 8, AOC",
       "details": "Belmont Park, Race 8, AOC Belmont Park , Sunday, December 27, 2026, Race 8 AOC 6 furlongs $91,000 3 yo's up All Weather Track FT Repentless Violence - Song Sung True Chasing Liberty Constitution - Peaceful Mission Improbable Improbable - Pay Off View Details"
     },
@@ -479,6 +523,18 @@
       "details": "Belmont Park, Race 1, MSW Belmont Park , Sunday, December 27, 2026, Race 1 MSW 1 1/16 miles $85,000 Fillies and Mares 3 yo's up All Weather Track FT New Moon Volatile - Temple Moon Mendee Mendelssohn - Reva Full of Tact Tacitus - Fontanne View Details"
     },
     {
+      "title": "Fair Grounds, Race 7, MSW",
+      "details": "Fair Grounds, Race 7, MSW Fair Grounds , Sunday, December 27, 2026, Race 7 MSW 1 1/16 miles $52,000 3 yo's up Turf YL Royal's Pride (GB) Dubawi (IRE) - Delta's Royalty (IRE) Obelus Divisidero - Happy Accident Prince of Grace Into Mischief - Graceful Princess View Details"
+    },
+    {
+      "title": "Fair Grounds, Race 5, STR",
+      "details": "Fair Grounds, Race 5, STR Fair Grounds , Sunday, December 27, 2026, Race 5 STR 1 1/16 miles $35,000 3 yo's up Turf YL Systemic Change Ghostzapper - Majestic River E Lion Clearly Now - King's Ghost Awesome Ruta Mendelssohn - Awesome Prayer View Details"
+    },
+    {
+      "title": "Mucho Macho Man S. (BT)",
+      "details": "Mucho Macho Man S. (BT) Gulfstream Park , Sunday, December 27, 2026, Race 9 STK 1 mile $150,000 2 yo Dirt FT Golden Peak Jack Christopher - Color Me Flying Conviction Tiz the Law - Deep Trouble Tatters Girvin - Shandy View Details"
+    },
+    {
       "title": "Ginger Brew S. (BT)",
       "details": "Ginger Brew S. (BT) Gulfstream Park , Sunday, December 27, 2026, Race 7 STK 1 mile $150,000 Fillies 2 yo Turf FM Inflect Uncle Mo - Marceline Elegante Miz Golden Pal - Miz Ida Lucky Bernadine Tapit - Spritz View Details"
     },
@@ -487,36 +543,16 @@
       "details": "Gulfstream Park, Race 1, MSW Gulfstream Park , Sunday, December 27, 2026, Race 1 MSW 1 mile $57,000 2 yo Turf FM Criticly Acclaimed Oscar Performance - Ginger Kitty Con's the Man (IRE) Mehmas (IRE) - Champagne Or Water (IRE) Special Warfare Violence - In a Hurry View Details"
     },
     {
+      "title": "Sam Houston Race Park, Race 6, MSW",
+      "details": "Sam Houston Race Park, Race 6, MSW Sam Houston Race Park , Sunday, December 27, 2026, Race 6 MSW 5 furlongs $34,000 Fillies 2 yo Turf FM Nashville News Nashville - New Narration Date Queen Speightstown - Kinchen (IRE) Mi Bella Reina Tapiture - Gdansking Queen View Details"
+    },
+    {
+      "title": "Sam Houston Race Park, Race 5, MSW",
+      "details": "Sam Houston Race Park, Race 5, MSW Sam Houston Race Park , Sunday, December 27, 2026, Race 5 MSW 6 furlongs $34,000 3, 4, 5 yo's Dirt FT Black Star Independence Hall - Waltzing The Ritz Ghostzapper - Katie's Keepsake I Am On the List City of Light - Dance Club View Details"
+    },
+    {
       "title": "Sam Houston Race Park, Race 4, ALW",
       "details": "Sam Houston Race Park, Race 4, ALW Sam Houston Race Park , Sunday, December 27, 2026, Race 4 ALW 6 furlongs $35,000 3 yo's up Dirt FT El Rojo Vivo Redesdale - Devious Chic Potentiator Win Win Win - Additional Prayer Flashout Flat Out - Bin Quiet View Details"
-    },
-    {
-      "title": "Sam Houston Race Park, Race 3, MSW",
-      "details": "Sam Houston Race Park, Race 3, MSW Sam Houston Race Park , Sunday, December 27, 2026, Race 3 MSW 5 1/2 furlongs $34,000 Fillies 2 yo Dirt FT Tactical Gamble Tacitus - Alana's Allure She Ran Honor Code - Rancor Copper Pearl Copper Bullet - Unonative View Details"
-    },
-    {
-      "title": "Laurel Park, Race 8, ALW",
-      "details": "Laurel Park, Race 8, ALW Laurel Park , Sunday, December 27, 2026, Race 8 ALW 6 furlongs $50,020 3 yo's up Dirt FT Winning Trip Win Win Win - Lucky Trip N. Y. Finest Connect - Pammi Dearest Keep On Coming Khozan - Look At Me Go View Details"
-    },
-    {
-      "title": "Laurel Park, Race 5, MCL",
-      "details": "Laurel Park, Race 5, MCL Laurel Park , Sunday, December 27, 2026, Race 5 MCL 5 1/2 furlongs $46,255 Fillies 2 yo Dirt FT Shooter Girl Bourbon Courage - Fullerene Ronnarock Mosler - It's a Doozy Sao Siam Uncle Lino - Double First View Details"
-    },
-    {
-      "title": "Mahoning Valley Racecourse, Race 8, MSW",
-      "details": "Mahoning Valley Racecourse, Race 8, MSW MAHONING VALLEY RACECOURSE , Sunday, December 27, 2026, Race 8 MSW 6 furlongs $31,800 Fillies and Mares 3, 4, 5 6 yo's Dirt GD Composition Audible - Go Go Tammy Rabbi Rosette Vino Rosso - Proper Discretion Cupids Cavalier Cupid - Timefadesthepages View Details"
-    },
-    {
-      "title": "Mahoning Valley Racecourse, Race 7, ALW",
-      "details": "Mahoning Valley Racecourse, Race 7, ALW MAHONING VALLEY RACECOURSE , Sunday, December 27, 2026, Race 7 ALW 6 furlongs $26,400 Fillies and Mares 3 yo's up Dirt GD Cowgirl Chic Klimt - Portend Critikal Sense Street Sense - Bajan Spill the Sugar Candy Ride (ARG) - Tell All View Details"
-    },
-    {
-      "title": "Mahoning Valley Racecourse, Race 1, MSW",
-      "details": "Mahoning Valley Racecourse, Race 1, MSW MAHONING VALLEY RACECOURSE , Sunday, December 27, 2026, Race 1 MSW 6 furlongs $31,800 2 yo Dirt GD Full of Malice Da Big Hoss - Callmebella Whiskey River Run Rivers Run Deep - Hampton Dancer Sekekama Notional - Yes She's a Lady View Details"
-    },
-    {
-      "title": "Oaklawn Park, Race 4, STR",
-      "details": "Oaklawn Park, Race 4, STR Oaklawn Park , Sunday, December 27, 2026, Race 4 STR 1 mile $60,000 Fillies and Mares 3 yo's up Dirt FT Dozen Diamonds Mendelssohn - Twelve Jewels Rando Vino Rosso - Gas Station Sushi Mad About Marie Game Winner - Media Madness View Details"
     }
   ]
 }
