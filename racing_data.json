@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 28, 2026 - 09:00 PM",
+  "last_updated": "December 28, 2026 - 11:00 PM",
   "year": 2026,
   "races": [
     {
@@ -459,12 +459,28 @@
   ],
   "recent_results": [
     {
+      "title": "Delta Downs, Race 8, AOC",
+      "details": "Delta Downs, Race 8, AOC Delta Downs , Monday, December 28, 2026, Race 8 AOC 7 1/2 furlongs $37,000 Fillies and Mares 3 yo's up Dirt FT Jewlz Bee Jersey - Bourbon Gleam Best Performer Oscar Performance - Kinsley Pure Breeze Global Campaign - Pure Value View Details"
+    },
+    {
       "title": "Delta Downs, Race 3, MSW",
       "details": "Delta Downs, Race 3, MSW Delta Downs , Monday, December 28, 2026, Race 3 MSW 5 furlongs $43,000 Fillies 2 yo Dirt FT Yaupon Or Mine Yaupon - Mermaid of Honor Korner Stomp No Parole - Throbbin' Heart Charming Gail Speaker's Corner - Oh Kay See View Details"
     },
     {
       "title": "Delta Downs, Race 2, MSW",
       "details": "Delta Downs, Race 2, MSW Delta Downs , Monday, December 28, 2026, Race 2 MSW 7 1/2 furlongs $43,000 3 yo's up Dirt FT Tears for Thee Catalina Cruiser - Awesome Truth Alotlikechocolate Tapiture - Mykindalady Electric Man Star Guitar - Facey's Sister View Details"
+    },
+    {
+      "title": "Fair Grounds, Race 7, ALW",
+      "details": "Fair Grounds, Race 7, ALW Fair Grounds , Monday, December 28, 2026, Race 7 ALW 1 mile $53,000 2 yo Turf GD Hemingway Constitution - Havana Dream Credit Curlin - Sapphire Pendant (IRE) Diviner Mystic Guide - Rue de Cry View Details"
+    },
+    {
+      "title": "Fair Grounds, Race 6, AOC",
+      "details": "Fair Grounds, Race 6, AOC Fair Grounds , Monday, December 28, 2026, Race 6 AOC 6 furlongs $55,000 3 yo's up Dirt FT Carpis Star Guitar - Lemon Grove Smash It Star Guitar - Hennesey Smash Hay Jude Aurelius Maximus - Sweet Alice Benbow View Details"
+    },
+    {
+      "title": "Fair Grounds, Race 5, MSW",
+      "details": "Fair Grounds, Race 5, MSW Fair Grounds , Monday, December 28, 2026, Race 5 MSW 5 1/2 furlongs $52,000 3 yo's up Turf GD Orange Road Quality Road - Evocative Soulman Tapwrit - Lady Soul Bascom Hall Quality Road - May Lily View Details"
     },
     {
       "title": "Mahoning Valley Racecourse, Race 8, MSW",
@@ -501,22 +517,6 @@
     {
       "title": "Belmont Park, Race 5, MCL",
       "details": "Belmont Park, Race 5, MCL Belmont Park , Sunday, December 27, 2026, Race 5 MCL 6 furlongs $46,000 2 yo All Weather Track FT Borago Honest Mischief - Greeley Greeley DH- Mitofury Mitole - Colonizer DH- Rockin Red Rock Your World - Bluegrass Ellie View Details Watch Replay"
-    },
-    {
-      "title": "Belmont Park, Race 3, MCL",
-      "details": "Belmont Park, Race 3, MCL Belmont Park , Sunday, December 27, 2026, Race 3 MCL 1 1/16 miles $32,000 Fillies and Mares 3 yo's up All Weather Track FT Camber Gun Runner - Moyo Honey Suited Connectors Tonalist - Quiet Ending Kat Stormy Get Stormy - Bodega Kat View Details Watch Replay"
-    },
-    {
-      "title": "Belmont Park, Race 1, MSW",
-      "details": "Belmont Park, Race 1, MSW Belmont Park , Sunday, December 27, 2026, Race 1 MSW 1 1/16 miles $85,000 Fillies and Mares 3 yo's up All Weather Track FT New Moon Volatile - Temple Moon Mendee Mendelssohn - Reva Full of Tact Tacitus - Fontanne View Details Watch Replay"
-    },
-    {
-      "title": "Fair Grounds, Race 7, MSW",
-      "details": "Fair Grounds, Race 7, MSW Fair Grounds , Sunday, December 27, 2026, Race 7 MSW 1 1/16 miles $52,000 3 yo's up Turf YL Royal's Pride (GB) Dubawi (IRE) - Delta's Royalty (IRE) Obelus Divisidero - Happy Accident Prince of Grace Into Mischief - Graceful Princess View Details"
-    },
-    {
-      "title": "Fair Grounds, Race 5, STR",
-      "details": "Fair Grounds, Race 5, STR Fair Grounds , Sunday, December 27, 2026, Race 5 STR 1 1/16 miles $35,000 3 yo's up Turf YL Systemic Change Ghostzapper - Majestic River E Lion Clearly Now - King's Ghost Awesome Ruta Mendelssohn - Awesome Prayer View Details"
     }
   ]
 }
