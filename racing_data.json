@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 29, 2026 - 05:00 PM",
+  "last_updated": "December 29, 2026 - 07:00 PM",
   "year": 2026,
   "races": [
     {
@@ -238,6 +238,30 @@
       "dist": "6 1/2 furlongs (All Weather Track)",
       "purse": "$125,000",
       "date": "1/2",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Parx Future Stars Filly Division S.",
+      "raw_name": "Parx Future Stars Filly Division S.",
+      "track": "Parx Racing",
+      "grade": "Stakes",
+      "dist": "7 furlongs (Dirt)",
+      "purse": "$75,000",
+      "date": "1/4",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Parx Future Stars S.",
+      "raw_name": "Parx Future Stars S.",
+      "track": "Parx Racing",
+      "grade": "Stakes",
+      "dist": "7 furlongs (Dirt)",
+      "purse": "$75,000",
+      "date": "1/4",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
