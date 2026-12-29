@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 29, 2026 - 09:00 PM",
+  "last_updated": "December 29, 2026 - 11:00 PM",
   "year": 2026,
   "races": [
     {
@@ -483,12 +483,28 @@
   ],
   "recent_results": [
     {
+      "title": "Orleans S. (BT)",
+      "details": "Orleans S. (BT) Delta Downs , Tuesday, December 29, 2026, Race 7 STK 5 furlongs $100,000 Fillies and Mares 3 yo's up Dirt FT Six String Star Guitar - Oh Whata Holiday Sassi Strutter Sassicaia - She's Prado's Idol Bet Towinit Star Guitar - Giagiajoe View Details"
+    },
+    {
+      "title": "Mahoning Valley Racecourse, Race 8, MSW",
+      "details": "Mahoning Valley Racecourse, Race 8, MSW MAHONING VALLEY RACECOURSE , Tuesday, December 29, 2026, Race 8 MSW 6 furlongs $31,800 3, 4, 5 6 yo's Dirt FT River Captain Rivers Run Deep - Chanson d'Amour Cleatus Drill - Vaquerita Spring River Rivers Run Deep - Spring City Gal View Details"
+    },
+    {
       "title": "Mahoning Valley Racecourse, Race 7, ALW",
       "details": "Mahoning Valley Racecourse, Race 7, ALW MAHONING VALLEY RACECOURSE , Tuesday, December 29, 2026, Race 7 ALW 5 1/2 furlongs $25,900 3 yo's up Dirt FT Captain Carney War of Will - Mia Pharaoh Joker Went Wild Practical Joke - Intimate Obsession Run David Run By My Standards - True Boots View Details"
     },
     {
       "title": "Mahoning Valley Racecourse, Race 4, MSW",
       "details": "Mahoning Valley Racecourse, Race 4, MSW MAHONING VALLEY RACECOURSE , Tuesday, December 29, 2026, Race 4 MSW 6 furlongs $24,300 3, 4, 5 6 yo's Dirt FT Usain Th (URU) T. H. Approval - Nothing Hill Lp (URU) Game Day Game Winner - Curry Cat Exodus Not This Time - Moon Medal View Details"
+    },
+    {
+      "title": "Parx Racing, Race 10, SOC",
+      "details": "Parx Racing, Race 10, SOC Parx Racing , Tuesday, December 29, 2026, Race 10 SOC 6 1/2 furlongs $50,000 Fillies and Mares 3 yo's up Dirt MY Lady Annabelle Golddigger's Boy - Cartier Lady Warda Valiant Minister - La Nonna Sheherhers Divining Rod - Basedonatruestory View Details"
+    },
+    {
+      "title": "Parx Racing, Race 9, ALW",
+      "details": "Parx Racing, Race 9, ALW Parx Racing , Tuesday, December 29, 2026, Race 9 ALW 7 furlongs $50,000 3 yo's up Dirt MY Nikki's Charm Weigelia - Nikki's Bad Smoke Wagon Gun Runner - Criminal Mischief Try Harder Oscar Performance - Never Give Up View Details"
     },
     {
       "title": "Parx Racing, Race 8, AOC",
@@ -501,6 +517,10 @@
     {
       "title": "Parx Racing, Race 5, MSW",
       "details": "Parx Racing, Race 5, MSW Parx Racing , Tuesday, December 29, 2026, Race 5 MSW 6 furlongs $50,000 3 yo's up Dirt MY Easy Pick Not This Time - Judy In Disguise (GB) Mediterranean Sea Into Mischief - Quick Flip Renton Candy Ride (ARG) - More Moonshine View Details"
+    },
+    {
+      "title": "Arizona Juvenile Fillies S.",
+      "details": "Arizona Juvenile Fillies S. Turf Paradise , Tuesday, December 29, 2026, Race 6 STK 6 1/2 furlongs $31,750 Fillies 2 yo Dirt FT Beechwood's Best Global Campaign - Danyelli Spicy Coronarita Coast Guard - Perfect Promise Act Naturally Uh Oh Bango - Sashaying Sis View Details"
     },
     {
       "title": "Delta Downs, Race 8, AOC",
@@ -521,26 +541,6 @@
     {
       "title": "Fair Grounds, Race 6, AOC",
       "details": "Fair Grounds, Race 6, AOC Fair Grounds , Monday, December 28, 2026, Race 6 AOC 6 furlongs $55,000 3 yo's up Dirt FT Carpis Star Guitar - Lemon Grove Smash It Star Guitar - Hennesey Smash Hay Jude Aurelius Maximus - Sweet Alice Benbow View Details"
-    },
-    {
-      "title": "Fair Grounds, Race 5, MSW",
-      "details": "Fair Grounds, Race 5, MSW Fair Grounds , Monday, December 28, 2026, Race 5 MSW 5 1/2 furlongs $52,000 3 yo's up Turf GD Orange Road Quality Road - Evocative Soulman Tapwrit - Lady Soul Bascom Hall Quality Road - May Lily View Details"
-    },
-    {
-      "title": "Mahoning Valley Racecourse, Race 8, MSW",
-      "details": "Mahoning Valley Racecourse, Race 8, MSW MAHONING VALLEY RACECOURSE , Monday, December 28, 2026, Race 8 MSW 6 furlongs $31,800 2 yo Dirt GD Flashy Idol Idol - Flashy G Town Boss Mucho Macho Man - Cross Town Rival Snitch Honor Code - Paid Informant View Details"
-    },
-    {
-      "title": "Mahoning Valley Racecourse, Race 7, ALW",
-      "details": "Mahoning Valley Racecourse, Race 7, ALW MAHONING VALLEY RACECOURSE , Monday, December 28, 2026, Race 7 ALW 6 furlongs $35,100 3 yo's up Dirt GD Estoico Goldencents - Cape Fog Jacobi National Flag - Grandma Dottie Wisley Always Dreaming - Great Goin Rose View Details"
-    },
-    {
-      "title": "Mahoning Valley Racecourse, Race 6, ALW",
-      "details": "Mahoning Valley Racecourse, Race 6, ALW MAHONING VALLEY RACECOURSE , Monday, December 28, 2026, Race 6 ALW 1 mile $26,400 3 yo's up Dirt GD Ronnis Second Wind Indy Wind - Ronni's Secret Runningforjoy Gun Runner - Joy Filled Water Into Wine Always Dreaming - Intercoastal View Details"
-    },
-    {
-      "title": "Mahoning Valley Racecourse, Race 2, ALW",
-      "details": "Mahoning Valley Racecourse, Race 2, ALW MAHONING VALLEY RACECOURSE , Monday, December 28, 2026, Race 2 ALW 6 furlongs $25,900 2 yo Dirt GD Battle Ready Army Mule - Drillit Rap Sheet Lookin At Lucky - Rithm and Rap Roses Thunder War of Will - Thunder Rose View Details"
     }
   ]
 }
