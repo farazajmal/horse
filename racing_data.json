@@ -1,31 +1,7 @@
 {
-  "last_updated": "December 30, 2026 - 03:00 AM",
+  "last_updated": "December 30, 2026 - 05:00 AM",
   "year": 2026,
   "races": [
-    {
-      "name": "Orleans S.",
-      "raw_name": "Orleans S.",
-      "track": "Delta Downs",
-      "grade": "Stakes",
-      "dist": "5 furlongs (Dirt)",
-      "purse": "$100,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
-    {
-      "name": "My Trusty Cat S.",
-      "raw_name": "My Trusty Cat S.",
-      "track": "Delta Downs",
-      "grade": "Stakes",
-      "dist": "7 furlongs (Dirt)",
-      "purse": "$100,000",
-      "date": "Today",
-      "country": "USA",
-      "flag": "🇺🇸",
-      "isUsa": true
-    },
     {
       "name": "Jean Lafitte S.",
       "raw_name": "Jean Lafitte S.",
@@ -33,7 +9,7 @@
       "grade": "Stakes",
       "dist": "7 furlongs (Dirt)",
       "purse": "$100,000",
-      "date": "12/30",
+      "date": "Today",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -45,7 +21,7 @@
       "grade": "Stakes",
       "dist": "5 furlongs (Dirt)",
       "purse": "$100,000",
-      "date": "12/30",
+      "date": "Today",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -541,18 +517,6 @@
     {
       "title": "Arizona Juvenile Fillies S.",
       "details": "Arizona Juvenile Fillies S. Turf Paradise , Tuesday, December 29, 2026, Race 6 STK 6 1/2 furlongs $31,750 Fillies 2 yo Dirt FT Beechwood's Best Global Campaign - Danyelli Spicy Coronarita Coast Guard - Perfect Promise Act Naturally Uh Oh Bango - Sashaying Sis View Details Watch Replay"
-    },
-    {
-      "title": "Delta Downs, Race 8, AOC",
-      "details": "Delta Downs, Race 8, AOC Delta Downs , Monday, December 28, 2026, Race 8 AOC 7 1/2 furlongs $37,000 Fillies and Mares 3 yo's up Dirt FT Jewlz Bee Jersey - Bourbon Gleam Best Performer Oscar Performance - Kinsley Pure Breeze Global Campaign - Pure Value View Details Watch Replay"
-    },
-    {
-      "title": "Delta Downs, Race 3, MSW",
-      "details": "Delta Downs, Race 3, MSW Delta Downs , Monday, December 28, 2026, Race 3 MSW 5 furlongs $43,000 Fillies 2 yo Dirt FT Yaupon Or Mine Yaupon - Mermaid of Honor Korner Stomp No Parole - Throbbin' Heart Charming Gail Speaker's Corner - Oh Kay See View Details Watch Replay"
-    },
-    {
-      "title": "Delta Downs, Race 2, MSW",
-      "details": "Delta Downs, Race 2, MSW Delta Downs , Monday, December 28, 2026, Race 2 MSW 7 1/2 furlongs $43,000 3 yo's up Dirt FT Tears for Thee Catalina Cruiser - Awesome Truth Alotlikechocolate Tapiture - Mykindalady Electric Man Star Guitar - Facey's Sister View Details Watch Replay"
     }
   ]
 }
