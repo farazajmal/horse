@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 31, 2026 - 09:00 PM",
+  "last_updated": "December 31, 2026 - 11:00 PM",
   "year": 2026,
   "races": [
     {
@@ -202,6 +202,18 @@
       "dist": "6 1/2 furlongs (All Weather Track)",
       "purse": "$125,000",
       "date": "1/2",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
+    },
+    {
+      "name": "Santa Ynez S.",
+      "raw_name": "Santa Ynez S.",
+      "track": "Santa Anita Park",
+      "grade": "Stakes",
+      "dist": "7 furlongs (Dirt)",
+      "purse": "$100,000",
+      "date": "1/3",
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
@@ -471,6 +483,10 @@
   ],
   "recent_results": [
     {
+      "title": "Belmont Park, Race 9, AOC",
+      "details": "Belmont Park, Race 9, AOC Belmont Park , Thursday, December 31, 2026, Race 9 AOC 1 1/16 miles $87,000 Fillies and Mares 3 yo's up All Weather Track FT Keepthedreamalive Into Mischief - It Tiz Well Trail of Gold Solomini - Bene Pista Prime Connection Into Mischief - Berned View Details"
+    },
+    {
       "title": "Belmont Park, Race 8, AOC",
       "details": "Belmont Park, Race 8, AOC Belmont Park , Thursday, December 31, 2026, Race 8 AOC 1 5/8 miles $89,000 3 yo's up All Weather Track FT Eff Thirty Five Yoshida (JPN) - Newstouse Pay the Piper Twirling Candy - Lipstick City Kid Cairo Cairo Prince - Sweet Lady View Details"
     },
@@ -491,44 +507,40 @@
       "details": "Belmont Park, Race 2, MSW Belmont Park , Thursday, December 31, 2026, Race 2 MSW 6 furlongs $85,000 2 yo All Weather Track FT Domestic Problems Charlatan - Winning Envelope Sonoran Storm Lotsa Mischief - Daddy's Melody Derby Camm Yaupon - Golden Star Lady View Details"
     },
     {
+      "title": "Fair Grounds, Race 8, AOC",
+      "details": "Fair Grounds, Race 8, AOC Fair Grounds , Thursday, December 31, 2026, Race 8 AOC 1 1/16 miles $54,000 3 yo's up Turf FM Theismann Quality Road - Brielle's Appeal Tough Little Nut Palace Malice - Celestial Kitten Breakaway Candy Ride (ARG) - Papa's Forest View Details"
+    },
+    {
+      "title": "Fair Grounds, Race 7, ALW",
+      "details": "Fair Grounds, Race 7, ALW Fair Grounds , Thursday, December 31, 2026, Race 7 ALW 6 furlongs $53,000 3 yo's up Dirt FT Jozempic Practical Joke - Taylor A. Little J Gallivant Into Mischief - Fancy Dress Party Towner Too Enticed - Waveland View Details"
+    },
+    {
+      "title": "Fair Grounds, Race 6, MSW",
+      "details": "Fair Grounds, Race 6, MSW Fair Grounds , Thursday, December 31, 2026, Race 6 MSW 1 mile $52,000 2 yo Dirt FT Warrior's Flight Maximum Security - Warrior Maid Pistol Petey Imperial Hint - Fair Regis Golden Mojo Modernist - Decorated for Gold View Details"
+    },
+    {
+      "title": "Fair Grounds, Race 5, MSW",
+      "details": "Fair Grounds, Race 5, MSW Fair Grounds , Thursday, December 31, 2026, Race 5 MSW 5 1/2 furlongs $52,000 Fillies 2 yo Turf FM American Reign American Pharoah - You Caught My Eye Mega Fame Hard Spun - Fame Feather Cuttin' Up Cyberknife - Strip It Down View Details"
+    },
+    {
+      "title": "Fair Grounds, Race 4, AOC",
+      "details": "Fair Grounds, Race 4, AOC Fair Grounds , Thursday, December 31, 2026, Race 4 AOC 6 furlongs $54,000 3 yo's up Dirt FT Caldo Candy Candy Ride (ARG) - Tanglewood Tale Hogie the Player Omaha Beach - In Jail Kavod Lea - Weekend Connection View Details"
+    },
+    {
+      "title": "Sugar Swirl S. (BT)",
+      "details": "Sugar Swirl S. (BT) Gulfstream Park , Thursday, December 31, 2026, Race 9 STK 6 furlongs $125,000 Fillies and Mares 3 yo's up Dirt FT Kerry's Kiss Vino Rosso - Abuntia Yellow Feathers Bayern - Big Release Atarah Bolt d'Oro - Sky o' Blue View Details"
+    },
+    {
+      "title": "Gulfstream Park, Race 8, AOC",
+      "details": "Gulfstream Park, Race 8, AOC Gulfstream Park , Thursday, December 31, 2026, Race 8 AOC 5 furlongs $59,000 3 yo's up All Weather Track FT Thought Control Gun Runner - In It for the Gold Takecareofbusiness Bucchero - Simpatia Learntodiscover (GB) Havana Grey (GB) - Our Gal (GB) View Details"
+    },
+    {
       "title": "Gulfstream Park, Race 5, MSW",
       "details": "Gulfstream Park, Race 5, MSW Gulfstream Park , Thursday, December 31, 2026, Race 5 MSW 5 furlongs $57,000 Fillies 2 yo All Weather Track FT Aloha Lani Aloha West - Thepartyneverends Tompkins Bend Drain the Clock - Amazing Peyton Rosabella Gold Golden Pal - Private Suite View Details"
     },
     {
       "title": "Gulfstream Park, Race 2, AOC",
       "details": "Gulfstream Park, Race 2, AOC Gulfstream Park , Thursday, December 31, 2026, Race 2 AOC 5 furlongs $59,000 Fillies and Mares 3 yo's up All Weather Track FT La Dolce Vita Not This Time - Pretty Owl Adios Tootsie Cajun Breeze - Adios Trippi Flowko Brethren - Vino de Pago View Details"
-    },
-    {
-      "title": "Blitzen S. (BT)",
-      "details": "Blitzen S. (BT) Parx Racing , Thursday, December 31, 2026, Race 8 STK 7 furlongs $75,000 3 yo's up Dirt GD Point Dume Into Mischief - Maya Malibu Howgreatisnate Speightster - Bee Dees Bid Great Richie M Fast Anna - Great Emmy M View Details"
-    },
-    {
-      "title": "Kris Kringle S. (BT)",
-      "details": "Kris Kringle S. (BT) Parx Racing , Thursday, December 31, 2026, Race 7 STK 1 1/16 miles $75,000 3 yo's up Dirt GD Warp Nine Hightail - Powertap Offaly Cool Kantharos - Assured Silhoutte Cove Warrior's Reward - Silhoutte Island View Details"
-    },
-    {
-      "title": "Sam's Town S. (BT)",
-      "details": "Sam's Town S. (BT) Delta Downs , Wednesday, December 30, 2026, Race 8 STK 5 furlongs $100,000 3 yo's up Dirt FT Achromedoutcat Peppered Cat - Lilly Reich Red Roadster Lord Nelson - Ridgester Street Warrior Barbados - Some Silver Gal View Details Watch Replay View Stakes Recap"
-    },
-    {
-      "title": "Jean Lafitte S. (BT)",
-      "details": "Jean Lafitte S. (BT) Delta Downs , Wednesday, December 30, 2026, Race 4 STK 7 furlongs $100,000 2 yo Dirt FT Forever Chapin Vekoma - Forevernoa Kingside Upstart - Mitigate Wave Maker Jack Christopher - Wave Pattern View Details Watch Replay View Stakes Recap"
-    },
-    {
-      "title": "Delta Downs, Race 3, MSW",
-      "details": "Delta Downs, Race 3, MSW Delta Downs , Wednesday, December 30, 2026, Race 3 MSW 5 furlongs $43,000 2 yo Dirt FT My Friend Heath Shotski - Explosively Hot Seriously Wicked Bobby's Wicked One - Steph'sfullasugar Real Grass Cupid - Always Here Too View Details Watch Replay"
-    },
-    {
-      "title": "Delta Downs, Race 2, AOC",
-      "details": "Delta Downs, Race 2, AOC Delta Downs , Wednesday, December 30, 2026, Race 2 AOC 6 1/2 furlongs $46,000 3 yo's up Dirt FT Tdzshininluckystar Star Guitar - Tdz Mandycorrienda Saint Gabriel Daaher - La Belle Bear Cosmic Train Klimt - Cosmic Emergency View Details Watch Replay"
-    },
-    {
-      "title": "Delta Downs, Race 1, MSW",
-      "details": "Delta Downs, Race 1, MSW Delta Downs , Wednesday, December 30, 2026, Race 1 MSW 6 1/2 furlongs $35,000 Fillies 2 yo Dirt FT Deuce 'n a Quarter American Pharoah - Cotton Lane Little Miss Mo Mo Tom - Littlestone Global Warrior Jackie's Warrior - Friends Pro View Details Watch Replay"
-    },
-    {
-      "title": "Mahoning Valley Racecourse, Race 9, ALW",
-      "details": "Mahoning Valley Racecourse, Race 9, ALW MAHONING VALLEY RACECOURSE , Wednesday, December 30, 2026, Race 9 ALW 6 furlongs $25,900 3 yo's up Dirt FT Jac's Doe Maker Jac's Fact - Empire of Doe Trouble in Motown World of Trouble - Boxford Belle Illini Heart to Heart - Allons Danser View Details"
     }
   ]
 }
