@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 31, 2026 - 05:00 PM",
+  "last_updated": "December 31, 2026 - 07:00 PM",
   "year": 2026,
   "races": [
     {
@@ -241,6 +241,18 @@
       "country": "USA",
       "flag": "🇺🇸",
       "isUsa": true
+    },
+    {
+      "name": "Delta Mile S.",
+      "raw_name": "Delta Mile S.",
+      "track": "Delta Downs",
+      "grade": "Stakes",
+      "dist": "1 mile (Dirt)",
+      "purse": "$100,000",
+      "date": "1/9",
+      "country": "USA",
+      "flag": "🇺🇸",
+      "isUsa": true
     }
   ],
   "horses": [
@@ -459,6 +471,18 @@
   ],
   "recent_results": [
     {
+      "title": "Belmont Park, Race 4, MSW",
+      "details": "Belmont Park, Race 4, MSW Belmont Park , Thursday, December 31, 2026, Race 4 MSW 6 furlongs $85,000 Fillies 2 yo All Weather Track FT Waltzing Home Flightline - Come Dancing Mysticious Mitole - Kit Keller Mariska Knicks Go - Kylee Rose View Details"
+    },
+    {
+      "title": "Belmont Park, Race 2, MSW",
+      "details": "Belmont Park, Race 2, MSW Belmont Park , Thursday, December 31, 2026, Race 2 MSW 6 furlongs $85,000 2 yo All Weather Track FT Domestic Problems Charlatan - Winning Envelope Sonoran Storm Lotsa Mischief - Daddy's Melody Derby Camm Yaupon - Golden Star Lady View Details"
+    },
+    {
+      "title": "Gulfstream Park, Race 2, AOC",
+      "details": "Gulfstream Park, Race 2, AOC Gulfstream Park , Thursday, December 31, 2026, Race 2 AOC 5 furlongs $59,000 Fillies and Mares 3 yo's up All Weather Track FT La Dolce Vita Not This Time - Pretty Owl Adios Tootsie Cajun Breeze - Adios Trippi Flowko Brethren - Vino de Pago View Details"
+    },
+    {
       "title": "Sam's Town S. (BT)",
       "details": "Sam's Town S. (BT) Delta Downs , Wednesday, December 30, 2026, Race 8 STK 5 furlongs $100,000 3 yo's up Dirt FT Achromedoutcat Peppered Cat - Lilly Reich Red Roadster Lord Nelson - Ridgester Street Warrior Barbados - Some Silver Gal View Details Watch Replay View Stakes Recap"
     },
@@ -505,18 +529,6 @@
     {
       "title": "Parx Racing, Race 6, SOC",
       "details": "Parx Racing, Race 6, SOC Parx Racing , Wednesday, December 30, 2026, Race 6 SOC 1 1/16 miles $50,000 3 yo's up Dirt SY Cowboy Mike Smiling Tiger - Lutess Striking Sparks Accelerate - Gas Total (BRZ) Dreaming of Gerry Liam's Map - Nothing to Declare View Details Watch Replay"
-    },
-    {
-      "title": "Tampa Bay Downs, Race 9, AOC",
-      "details": "Tampa Bay Downs, Race 9, AOC Tampa Bay Downs , Wednesday, December 30, 2026, Race 9 AOC 5 furlongs $56,000 3 yo's up Turf GD Jamalamadingdong Cajun Breeze - La Di Da Laura Banker's Jet Classic Empire - Poppy's Baby Girl (GB) Beach Beamer Omaha Beach - Beamish View Details Watch Replay"
-    },
-    {
-      "title": "Tampa Bay Downs, Race 7, ALW",
-      "details": "Tampa Bay Downs, Race 7, ALW Tampa Bay Downs , Wednesday, December 30, 2026, Race 7 ALW 1 mile $56,000 3 yo's up Turf GD Brooklyn Styles Munnings - Responsibleforlove (IRE) Instability (IRE) Lope de Vega (IRE) - Miss Katie Mae (IRE) Navigation Liam's Map - Traipsing View Details Watch Replay"
-    },
-    {
-      "title": "Tampa Bay Downs, Race 6, AOC",
-      "details": "Tampa Bay Downs, Race 6, AOC Tampa Bay Downs , Wednesday, December 30, 2026, Race 6 AOC 7 furlongs $57,000 3 yo's up Dirt FT Baxter Mendelssohn - Theperfectvow Raging Fury Ami's Flatter - Bridlewise State Conceal Silver State - Calypsa View Details Watch Replay"
     }
   ]
 }
