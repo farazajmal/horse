@@ -1,5 +1,5 @@
 {
-  "last_updated": "January 01, 2027 - 09:00 PM",
+  "last_updated": "January 01, 2027 - 11:00 PM",
   "year": 2027,
   "races": [
     {
@@ -435,6 +435,14 @@
   ],
   "recent_results": [
     {
+      "title": "Belmont Park, Race 10, MCL",
+      "details": "Belmont Park, Race 10, MCL Belmont Park , Friday, January 01, 2027, Race 10 MCL 1 1/16 miles $46,000 Fillies and Mares 4 yo's up All Weather Track FT Raynham Hall Independence Hall - Cloud Jumper Ms Nikki D War Dancer - Ms. Sylvia A. Rockstar Babe King for a Day - Very Accomplished View Details"
+    },
+    {
+      "title": "Ladies S. (BT)",
+      "details": "Ladies S. (BT) Belmont Park , Friday, January 01, 2027, Race 9 STK 1 1/16 miles $150,000 Fillies and Mares 4 yo's up All Weather Track FT Seat At the Table The Factor - Table for Six Starship Athena Street Sense - Callmethesqueeze Candy Rockette Constitution - Moana View Details"
+    },
+    {
       "title": "Belmont Park, Race 4, MCL",
       "details": "Belmont Park, Race 4, MCL Belmont Park , Friday, January 01, 2027, Race 4 MCL 6 furlongs $46,000 3 yo All Weather Track FT Jetty Up Jimmy Creed - Mama Knows Best Saratoga Tea Yaupon - Out of Orbit A Lot of Gold Bolt d'Oro - Sarah's Pleasure View Details"
     },
@@ -447,8 +455,32 @@
       "details": "Belmont Park, Race 1, MSW Belmont Park , Friday, January 01, 2027, Race 1 MSW 1 1/16 miles $85,000 Fillies 3 yo All Weather Track FT Delta Sun Cairo Prince - Ursulina Timeless Grace Not This Time - Leslie's Harmony Benediction Into Mischief - Dunbar Road View Details"
     },
     {
+      "title": "Fair Grounds, Race 6, AOC",
+      "details": "Fair Grounds, Race 6, AOC Fair Grounds , Friday, January 01, 2027, Race 6 AOC 6 furlongs $54,000 Fillies and Mares 4 yo's up Dirt FT Pahoehoe d'Oro Medaglia d'Oro - Miss Exclusive Tum Tap Tapiture - Lil Rum Tum Moon Mystique Malibu Moon - Mrs. Boss (BRZ) View Details"
+    },
+    {
+      "title": "Fair Grounds, Race 3, MSW",
+      "details": "Fair Grounds, Race 3, MSW Fair Grounds , Friday, January 01, 2027, Race 3 MSW 5 1/2 furlongs $52,000 Fillies and Mares 3 yo's up Turf FM Spirit of America American Pharoah - Red Barchetta Stellar Knickie Knicks Go - Money Inthe Starrs Reckless Ride Clubhouse Ride - Staff Sgt Reckless View Details"
+    },
+    {
+      "title": "Abundantia S. (BT)",
+      "details": "Abundantia S. (BT) Gulfstream Park , Friday, January 01, 2027, Race 9 STK 5 furlongs $125,000 Fillies and Mares 4 yo's up Turf FM Obstreperous Sky Mesa - Introspective Laigina Leinster - Patriotic Brother Coco Abarrio Yoshida (JPN) - Rattataptap View Details"
+    },
+    {
+      "title": "Rampart S. (BT)",
+      "details": "Rampart S. (BT) Gulfstream Park , Friday, January 01, 2027, Race 8 STK 1 mile $125,000 Fillies and Mares 4 yo's up Dirt FT Maria Louise Gun Runner - Stopchargingmaria Cassiar City of Light - Nellie Cashman Fede Adios Charlie - Rainfall View Details"
+    },
+    {
       "title": "Gulfstream Park, Race 5, MSW",
       "details": "Gulfstream Park, Race 5, MSW Gulfstream Park , Friday, January 01, 2027, Race 5 MSW 5 furlongs $80,000 3 yo Turf FM Nevermore Twirling Candy - Storm Raven Music City Man City of Light - Saffron Spirit Surveil Omaha Beach - Juenesse Doree View Details"
+    },
+    {
+      "title": "Oaklawn Park, Race 7, STR",
+      "details": "Oaklawn Park, Race 7, STR Oaklawn Park , Friday, January 01, 2027, Race 7 STR 6 furlongs $62,000 4 yo's up Dirt FT Two Seven O Dialed In - Boreale Proprietary Trade Practical Joke - Mo's Song Show Time Into Mischief - Flautist View Details"
+    },
+    {
+      "title": "Oaklawn Park, Race 6, MCL",
+      "details": "Oaklawn Park, Race 6, MCL Oaklawn Park , Friday, January 01, 2027, Race 6 MCL 6 furlongs $54,000 3 yo Dirt FT Flanker Game Winner - Lady Suebee Choctaw Max Maximus Mischief - Blessed Again Quick Silla Upstart - Silla Manila View Details"
     },
     {
       "title": "Oaklawn Park, Race 4, STR",
@@ -461,38 +493,6 @@
     {
       "title": "Tampa Bay Downs, Race 6, MSW",
       "details": "Tampa Bay Downs, Race 6, MSW Tampa Bay Downs , Friday, January 01, 2027, Race 6 MSW 1 mile 40 Yards $56,000 3 yo Dirt FT Louden Gun Runner - Lake Avenue First Formation Curlin - Minnie Macy Candy Gambler Twirling Candy - Blood Curdling View Details"
-    },
-    {
-      "title": "Belmont Park, Race 9, AOC",
-      "details": "Belmont Park, Race 9, AOC Belmont Park , Thursday, December 31, 2026, Race 9 AOC 1 1/16 miles $87,000 Fillies and Mares 3 yo's up All Weather Track FT Keepthedreamalive Into Mischief - It Tiz Well Trail of Gold Solomini - Bene Pista Prime Connection Into Mischief - Berned View Details Watch Replay"
-    },
-    {
-      "title": "Belmont Park, Race 8, AOC",
-      "details": "Belmont Park, Race 8, AOC Belmont Park , Thursday, December 31, 2026, Race 8 AOC 1 5/8 miles $89,000 3 yo's up All Weather Track FT Eff Thirty Five Yoshida (JPN) - Newstouse Pay the Piper Twirling Candy - Lipstick City Kid Cairo Cairo Prince - Sweet Lady View Details Watch Replay"
-    },
-    {
-      "title": "Belmont Park, Race 7, STR",
-      "details": "Belmont Park, Race 7, STR Belmont Park , Thursday, December 31, 2026, Race 7 STR 1 1/8 miles $70,000 3 yo's up All Weather Track FT Vintage Vino Vino Rosso - Molly O'Shea Masayoshi Authentic - Wine Princess Light Cav Twirling Candy - Light and Variable View Details Watch Replay"
-    },
-    {
-      "title": "Belmont Park, Race 6, MSW",
-      "details": "Belmont Park, Race 6, MSW Belmont Park , Thursday, December 31, 2026, Race 6 MSW 1 1/16 miles $85,000 3 yo's up All Weather Track FT Wall Street Mogul Practical Joke - Aurora's Ride All Cylinders Gun Runner - Off Limits (IRE) Old Time Rocknroll Maclean's Music - Sevnteeneightysevn View Details Watch Replay"
-    },
-    {
-      "title": "Belmont Park, Race 4, MSW",
-      "details": "Belmont Park, Race 4, MSW Belmont Park , Thursday, December 31, 2026, Race 4 MSW 6 furlongs $85,000 Fillies 2 yo All Weather Track FT Waltzing Home Flightline - Come Dancing Mysticious Mitole - Kit Keller Mariska Knicks Go - Kylee Rose View Details Watch Replay"
-    },
-    {
-      "title": "Belmont Park, Race 2, MSW",
-      "details": "Belmont Park, Race 2, MSW Belmont Park , Thursday, December 31, 2026, Race 2 MSW 6 furlongs $85,000 2 yo All Weather Track FT Domestic Problems Charlatan - Winning Envelope Sonoran Storm Lotsa Mischief - Daddy's Melody Derby Camm Yaupon - Golden Star Lady View Details Watch Replay"
-    },
-    {
-      "title": "Fair Grounds, Race 8, AOC",
-      "details": "Fair Grounds, Race 8, AOC Fair Grounds , Thursday, December 31, 2026, Race 8 AOC 1 1/16 miles $54,000 3 yo's up Turf FM Theismann Quality Road - Brielle's Appeal Tough Little Nut Palace Malice - Celestial Kitten Breakaway Candy Ride (ARG) - Papa's Forest View Details"
-    },
-    {
-      "title": "Fair Grounds, Race 7, ALW",
-      "details": "Fair Grounds, Race 7, ALW Fair Grounds , Thursday, December 31, 2026, Race 7 ALW 6 furlongs $53,000 3 yo's up Dirt FT Jozempic Practical Joke - Taylor A. Little J Gallivant Into Mischief - Fancy Dress Party Towner Too Enticed - Waveland View Details"
     }
   ]
 }
