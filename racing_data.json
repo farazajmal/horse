@@ -1,5 +1,5 @@
 {
-  "last_updated": "January 02, 2027 - 09:00 AM",
+  "last_updated": "January 02, 2027 - 11:00 AM",
   "year": 2027,
   "races": [
     {
@@ -174,214 +174,214 @@
   "horses": [
     {
       "rank": 1,
-      "name": "Golden Tempo",
-      "sub": "Starts: 7 • Wins: 3 • Places: - • Shows: 3",
-      "cash": "$4,890,000",
+      "name": "Seat At the Table",
+      "sub": "Starts: 1 • Wins: 1 • Places: - • Shows: -",
+      "cash": "$82,500",
       "flag": "🏇"
     },
     {
       "rank": 2,
-      "name": "Sovereignty",
-      "sub": "Starts: 4 • Wins: 2 • Places: 1 • Shows: 1",
-      "cash": "$4,681,250",
+      "name": "Maria Louise",
+      "sub": "Starts: 1 • Wins: 1 • Places: - • Shows: -",
+      "cash": "$77,500",
       "flag": "🏇"
     },
     {
       "rank": 3,
-      "name": "Benvenuto Cellini (IRE)",
+      "name": "Obstreperous",
       "sub": "Starts: 1 • Wins: 1 • Places: - • Shows: -",
-      "cash": "$2,600,000",
+      "cash": "$75,950",
       "flag": "🏇"
     },
     {
       "rank": 4,
-      "name": "Renegade",
-      "sub": "Starts: 6 • Wins: 3 • Places: 1 • Shows: 1",
-      "cash": "$2,435,000",
+      "name": "Gal Pal",
+      "sub": "Starts: 1 • Wins: 1 • Places: - • Shows: -",
+      "cash": "$74,520",
       "flag": "🏇"
     },
     {
       "rank": 5,
-      "name": "The Puma",
-      "sub": "Starts: 8 • Wins: 2 • Places: 3 • Shows: 1",
-      "cash": "$2,312,280",
+      "name": "Doublecents",
+      "sub": "Starts: 1 • Wins: 1 • Places: - • Shows: -",
+      "cash": "$70,200",
       "flag": "🏇"
     },
     {
       "rank": 6,
-      "name": "Skippylongstocking",
-      "sub": "Starts: 5 • Wins: 2 • Places: 1 • Shows: 2",
-      "cash": "$2,247,400",
+      "name": "Hush It Honey",
+      "sub": "Starts: 1 • Wins: 1 • Places: - • Shows: -",
+      "cash": "$70,200",
       "flag": "🏇"
     },
     {
       "rank": 7,
-      "name": "Deterministic",
-      "sub": "Starts: 5 • Wins: 4 • Places: 1 • Shows: -",
-      "cash": "$2,242,924",
+      "name": "Rose Alabama",
+      "sub": "Starts: 1 • Wins: 1 • Places: - • Shows: -",
+      "cash": "$61,446",
       "flag": "🏇"
     },
     {
       "rank": 8,
-      "name": "Nitrogen",
-      "sub": "Starts: 7 • Wins: 4 • Places: 2 • Shows: 1",
-      "cash": "$2,061,750",
+      "name": "Our Patricia Ann",
+      "sub": "Starts: 1 • Wins: 1 • Places: - • Shows: -",
+      "cash": "$59,192",
       "flag": "🏇"
     },
     {
       "rank": 9,
-      "name": "Kathynmarissa",
-      "sub": "Starts: 5 • Wins: 4 • Places: - • Shows: 1",
-      "cash": "$1,980,560",
+      "name": "By Her Decree",
+      "sub": "Starts: 1 • Wins: 1 • Places: - • Shows: -",
+      "cash": "$58,842",
       "flag": "🏇"
     },
     {
       "rank": 10,
-      "name": "Knightsbridge",
-      "sub": "Starts: 7 • Wins: 4 • Places: 1 • Shows: 1",
-      "cash": "$1,863,610",
+      "name": "Delta Sun",
+      "sub": "Starts: 1 • Wins: 1 • Places: - • Shows: -",
+      "cash": "$46,750",
       "flag": "🏇"
     },
     {
       "rank": 11,
-      "name": "Further Ado",
-      "sub": "Starts: 7 • Wins: 3 • Places: 2 • Shows: -",
-      "cash": "$1,861,255",
+      "name": "Blooming Sally (IRE)",
+      "sub": "Starts: 1 • Wins: 1 • Places: - • Shows: -",
+      "cash": "$41,250",
       "flag": "🏇"
     },
     {
       "rank": 12,
-      "name": "Napoleon Solo",
-      "sub": "Starts: 6 • Wins: 1 • Places: 2 • Shows: -",
-      "cash": "$1,761,520",
+      "name": "Nevermore",
+      "sub": "Starts: 1 • Wins: 1 • Places: - • Shows: -",
+      "cash": "$39,600",
       "flag": "🏇"
     },
     {
       "rank": 13,
-      "name": "Counting Stars",
-      "sub": "Starts: 8 • Wins: 3 • Places: 2 • Shows: 2",
-      "cash": "$1,632,000",
+      "name": "Miss Arlington",
+      "sub": "Starts: 1 • Wins: 1 • Places: - • Shows: -",
+      "cash": "$39,000",
       "flag": "🏇"
     },
     {
       "rank": 14,
-      "name": "Rhetorical",
-      "sub": "Starts: 6 • Wins: 2 • Places: - • Shows: 1",
-      "cash": "$1,623,780",
+      "name": "Two Seven O",
+      "sub": "Starts: 1 • Wins: 1 • Places: - • Shows: -",
+      "cash": "$37,200",
       "flag": "🏇"
     },
     {
       "rank": 15,
-      "name": "T O Elvis",
-      "sub": "Starts: 2 • Wins: 2 • Places: - • Shows: -",
-      "cash": "$1,570,100",
+      "name": "Gold Sweep",
+      "sub": "Starts: 1 • Wins: 1 • Places: - • Shows: -",
+      "cash": "$36,000",
       "flag": "🏇"
     }
   ],
   "jockeys": [
     {
       "rank": 1,
-      "name": "Flavien Prat",
-      "sub": "Starts: 1,342 • Wins: 330 (25%)",
-      "cash": "$46,300,219",
+      "name": "Tyler Gaffalione",
+      "sub": "Starts: 6 • Wins: 4 (67%)",
+      "cash": "$173,700",
       "flag": "👤"
     },
     {
       "rank": 2,
-      "name": "Jose L. Ortiz",
-      "sub": "Starts: 1,411 • Wins: 321 (23%)",
-      "cash": "$45,383,795",
+      "name": "Christopher Elliott",
+      "sub": "Starts: 5 • Wins: 2 (40%)",
+      "cash": "$139,109",
       "flag": "👤"
     },
     {
       "rank": 3,
-      "name": "Manuel Franco",
-      "sub": "Starts: 1,462 • Wins: 310 (21%)",
-      "cash": "$28,595,699",
+      "name": "Tyler W. Bacon",
+      "sub": "Starts: 2 • Wins: 2 (100%)",
+      "cash": "$109,200",
       "flag": "👤"
     },
     {
       "rank": 4,
-      "name": "Irad Ortiz, Jr.",
-      "sub": "Starts: 963 • Wins: 227 (24%)",
-      "cash": "$28,345,929",
+      "name": "Antonio Fresu",
+      "sub": "Starts: 6 • Wins: 3 (50%)",
+      "cash": "$102,685",
       "flag": "👤"
     },
     {
       "rank": 5,
-      "name": "Tyler Gaffalione",
-      "sub": "Starts: 1,350 • Wins: 206 (15%)",
-      "cash": "$27,819,564",
+      "name": "Julien R. Leparoux",
+      "sub": "Starts: 4 • Wins: 1 (25%)",
+      "cash": "$97,240",
       "flag": "👤"
     },
     {
       "rank": 6,
-      "name": "Luis Saez",
-      "sub": "Starts: 1,298 • Wins: 229 (18%)",
-      "cash": "$25,869,385",
+      "name": "Gerardo Corrales",
+      "sub": "Starts: 5 • Wins: 2 (40%)",
+      "cash": "$93,846",
       "flag": "👤"
     },
     {
       "rank": 7,
       "name": "John R. Velazquez",
-      "sub": "Starts: 866 • Wins: 138 (16%)",
-      "cash": "$23,098,484",
+      "sub": "Starts: 4 • Wins: 1 (25%)",
+      "cash": "$89,535",
       "flag": "👤"
     },
     {
       "rank": 8,
-      "name": "Junior Alvarado",
-      "sub": "Starts: 761 • Wins: 109 (14%)",
-      "cash": "$19,254,325",
+      "name": "Victor R. Carrasco",
+      "sub": "Starts: 3 • Wins: 1 (33%)",
+      "cash": "$82,412",
       "flag": "👤"
     },
     {
       "rank": 9,
-      "name": "Paco Lopez",
-      "sub": "Starts: 1,523 • Wins: 360 (24%)",
-      "cash": "$16,912,923",
+      "name": "Albin Jimenez",
+      "sub": "Starts: 3 • Wins: 2 (67%)",
+      "cash": "$77,275",
       "flag": "👤"
     },
     {
       "rank": 10,
-      "name": "Kendrick Carmouche",
-      "sub": "Starts: 904 • Wins: 139 (15%)",
-      "cash": "$13,321,862",
+      "name": "Francisco Arrieta",
+      "sub": "Starts: 8 • Wins: 2 (25%)",
+      "cash": "$72,345",
       "flag": "👤"
     },
     {
       "rank": 11,
-      "name": "Ricardo Santana, Jr.",
-      "sub": "Starts: 933 • Wins: 140 (15%)",
-      "cash": "$13,260,905",
+      "name": "Marcelino Pedroza, Jr.",
+      "sub": "Starts: 7 • Wins: 2 (29%)",
+      "cash": "$72,060",
       "flag": "👤"
     },
     {
       "rank": 12,
-      "name": "Javier Castellano",
-      "sub": "Starts: 748 • Wins: 121 (16%)",
-      "cash": "$12,580,123",
+      "name": "Walter A. Rodriguez",
+      "sub": "Starts: 5 • Wins: 1 (20%)",
+      "cash": "$68,640",
       "flag": "👤"
     },
     {
       "rank": 13,
-      "name": "Juan J. Hernandez",
-      "sub": "Starts: 683 • Wins: 153 (22%)",
-      "cash": "$12,399,977",
+      "name": "Ben Curtis",
+      "sub": "Starts: 5 • Wins: 2 (40%)",
+      "cash": "$62,400",
       "flag": "👤"
     },
     {
       "rank": 14,
-      "name": "Joel Rosario",
-      "sub": "Starts: 834 • Wins: 145 (17%)",
-      "cash": "$11,734,781",
+      "name": "Ramon A. Vazquez",
+      "sub": "Starts: 6 • Wins: 1 (17%)",
+      "cash": "$59,125",
       "flag": "👤"
     },
     {
       "rank": 15,
-      "name": "Mychel J. Sanchez",
-      "sub": "Starts: 1,335 • Wins: 299 (22%)",
-      "cash": "$11,378,815",
+      "name": "Jaime Rodriguez",
+      "sub": "Starts: 4 • Wins: 1 (25%)",
+      "cash": "$53,676",
       "flag": "👤"
     }
   ],
